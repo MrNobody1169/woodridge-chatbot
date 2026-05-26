@@ -103,7 +103,7 @@ export default function App() {
           <div style={{ 
             background: 'linear-gradient(135deg, #433205 0%, #5a4408 100%)', 
             color: 'white', 
-            padding: '12px 20px', 
+            padding: '8px 20px', 
             fontWeight: 'bold', 
             fontFamily: 'sans-serif',
             fontSize: '16px',
@@ -111,24 +111,25 @@ export default function App() {
             alignItems: 'center',
             justifyContent: 'space-between',
             borderBottom: '3px solid #dd952d',
-            minHeight: '64px'
+            minHeight: '72px'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
               <div style={{ 
-                width: '40px', 
-                height: '40px', 
+                width: '50px', 
+                height: '50px', 
                 display: 'flex', 
                 alignItems: 'center', 
                 justifyContent: 'center',
                 flexShrink: 0,
                 background: 'rgba(221, 149, 45, 0.2)',
                 borderRadius: '8px',
-                border: '2px solid #dd952d'
+                border: '2px solid #dd952d',
+                padding: '0'
               }}>
                 <img 
                   src="https://www.woodridge.co.za/Woodridge%20Favicon%201.png"
                   alt="Woodridge Crest" 
-                  style={{ width: '32px', height: '32px', objectFit: 'contain' }}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '6px' }}
                 />
               </div>
               <span>Woodridge Assistant</span>
