@@ -7,19 +7,26 @@ const ALLOWED_ORIGINS = [
   'https://www.woodridge.co.za',
   'https://woodridge.co.za',
   'https://woodridge-chatbot.vercel.app',
-  'https://woodridge-chatbot-ma4s1radi-mrnobody1169s-projects.vercel.app',
 ];
 
 const MAX_MESSAGES = 15;
 const MAX_MESSAGE_LENGTH = 500;
 
 export default async function handler(req, res) {
-  // CORS check
+  // Dynamic CORS check
   const origin = req.headers.origin;
-  if (origin && !ALLOWED_ORIGINS.includes(origin)) {
-    return res.status(403).json({ error: 'Forbidden' });
+  
+  if (origin) {
+    const isAllowedLocalOrProd = ALLOWED_ORIGINS.includes(origin);
+    const isVercelPreview = origin.endsWith(".vercel.app") && origin.includes("mrnobody1169");
+
+    if (isAllowedLocalOrProd || isVercelPreview) {
+      res.setHeader('Access-Control-Allow-Origin', origin);
+    } else {
+      return res.status(403).json({ error: 'Forbidden' });
+    }
   }
-  if (origin) res.setHeader('Access-Control-Allow-Origin', origin);
+
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
