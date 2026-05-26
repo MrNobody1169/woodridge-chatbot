@@ -74,16 +74,13 @@ export default function App() {
         }}
         title="Chat with Woodridge"
       >
-        <svg width="28" height="28" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-          <g transform="translate(50, 50)">
-            <ellipse cx="0" cy="0" rx="30" ry="35" fill="none" stroke="white" strokeWidth="4"/>
-            <rect x="-35" y="-8" width="12" height="16" rx="6" fill="white"/>
-            <rect x="23" y="-8" width="12" height="16" rx="6" fill="white"/>
-            <circle cx="0" cy="20" r="4" fill="white"/>
-            <circle cx="-10" cy="-5" r="3" fill="white"/>
-            <circle cx="0" cy="-5" r="3" fill="white"/>
-            <circle cx="10" cy="-5" r="3" fill="white"/>
-          </g>
+        <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white">
+          {/* Chat bubble body */}
+          <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+          {/* Three dots */}
+          <circle cx="7" cy="12" r="1.5" fill="#dd952d"/>
+          <circle cx="12" cy="12" r="1.5" fill="#dd952d"/>
+          <circle cx="17" cy="12" r="1.5" fill="#dd952d"/>
         </svg>
       </button>
 
@@ -106,22 +103,35 @@ export default function App() {
           <div style={{ 
             background: 'linear-gradient(135deg, #433205 0%, #5a4408 100%)', 
             color: 'white', 
-            padding: '16px', 
+            padding: '12px 20px', 
             fontWeight: 'bold', 
             fontFamily: 'sans-serif',
-            fontSize: '14px',
+            fontSize: '16px',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            borderBottom: '3px solid #dd952d'
+            borderBottom: '3px solid #dd952d',
+            minHeight: '64px'
           }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <img 
-                src="https://www.woodridge.co.za/Woodridge%20Favicon%201.png"
-                alt="Woodridge Crest" 
-                style={{ width: '24px', height: '24px' }}
-              />
-              Woodridge Assistant
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <div style={{ 
+                width: '40px', 
+                height: '40px', 
+                display: 'flex', 
+                alignItems: 'center', 
+                justifyContent: 'center',
+                flexShrink: 0,
+                background: 'rgba(221, 149, 45, 0.2)',
+                borderRadius: '8px',
+                border: '2px solid #dd952d'
+              }}>
+                <img 
+                  src="https://www.woodridge.co.za/Woodridge%20Favicon%201.png"
+                  alt="Woodridge Crest" 
+                  style={{ width: '32px', height: '32px', objectFit: 'contain' }}
+                />
+              </div>
+              <span>Woodridge Assistant</span>
             </div>
             <button
               onClick={() => setIsOpen(false)}
@@ -129,14 +139,15 @@ export default function App() {
                 background: 'none',
                 border: 'none',
                 color: 'white',
-                fontSize: '20px',
+                fontSize: '24px',
                 cursor: 'pointer',
                 padding: '0',
-                width: '24px',
-                height: '24px',
+                width: '32px',
+                height: '32px',
                 display: 'flex',
                 alignItems: 'center',
-                justifyContent: 'center'
+                justifyContent: 'center',
+                flexShrink: 0
               }}
             >
               ✕
