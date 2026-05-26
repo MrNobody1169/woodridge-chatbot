@@ -6,11 +6,10 @@ const ALLOWED_ORIGINS = [
   'http://localhost:3000',
   'https://www.woodridge.co.za',
   'https://woodridge.co.za',
-  // Update this after first Vercel deploy:
-  // 'https://woodridge-chat.vercel.app',
+  'https://woodridge-chatbot.vercel.app',
 ];
 
-const MAX_MESSAGES = 20;
+const MAX_MESSAGES = 15;
 const MAX_MESSAGE_LENGTH = 500;
 
 export default async function handler(req, res) {
