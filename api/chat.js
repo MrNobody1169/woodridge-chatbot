@@ -7,6 +7,7 @@ const ALLOWED_ORIGINS = [
   'https://www.woodridge.co.za',
   'https://woodridge.co.za',
   'https://woodridge-chatbot.vercel.app',
+  'https://woodridge-chatbot-ma4s1radi-mrnobody1169s-projects.vercel.app',
 ];
 
 const MAX_MESSAGES = 15;
