@@ -1,0 +1,171 @@
+import { useState } from 'react';
+import ChatWindow from './components/ChatWindow';
+import InputBar from './components/InputBar';
+
+const MAX_MESSAGES = 20;
+
+export default function App() {
+  const [messages, setMessages] = useState([
+    { role: 'assistant', content: "Hi! I'm the Woodridge College assistant. Ask me anything about admissions, fees, boarding, or academics!" }
+  ]);
+  const [input, setInput] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+
+  const isLimitReached = messages.length >= MAX_MESSAGES;
+
+  const sendMessage = async () => {
+    if (!input.trim() || loading || isLimitReached) return;
+
+    const userMessage = { role: 'user', content: input };
+    const updatedMessages = [...messages, userMessage];
+
+    setMessages(updatedMessages);
+    setInput('');
+    setLoading(true);
+
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: updatedMessages })
+      });
+      const data = await res.json();
+      if (data.error) {
+        setMessages(prev => [...prev, { role: 'assistant', content: `Error: ${data.error}` }]);
+      } else {
+        setMessages(prev => [...prev, { role: 'assistant', content: data.reply }]);
+      }
+    } catch (err) {
+      setMessages(prev => [...prev, { role: 'assistant', content: 'Connection error. Please refresh and try again.' }]);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  };
+
+  return (
+    <>
+      <button 
+        onClick={() => setIsOpen(!isOpen)} 
+        style={{ 
+          position: 'fixed', 
+          bottom: '24px', 
+          right: '24px', 
+          width: '56px', 
+          height: '56px', 
+          background: '#dd952d',
+          color: 'white', 
+          borderRadius: '50%', 
+          border: 'none', 
+          cursor: 'pointer', 
+          boxShadow: '0 4px 16px rgba(221, 149, 45, 0.3)',
+          zIndex: 9998,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          padding: '0'
+        }}
+        title="Chat with Woodridge"
+      >
+        <svg width="28" height="28" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(50, 50)">
+            <ellipse cx="0" cy="0" rx="30" ry="35" fill="none" stroke="white" strokeWidth="4"/>
+            <rect x="-35" y="-8" width="12" height="16" rx="6" fill="white"/>
+            <rect x="23" y="-8" width="12" height="16" rx="6" fill="white"/>
+            <circle cx="0" cy="20" r="4" fill="white"/>
+            <circle cx="-10" cy="-5" r="3" fill="white"/>
+            <circle cx="0" cy="-5" r="3" fill="white"/>
+            <circle cx="10" cy="-5" r="3" fill="white"/>
+          </g>
+        </svg>
+      </button>
+
+      {isOpen && (
+        <div style={{ 
+          position: 'fixed', 
+          bottom: '100px', 
+          right: '24px', 
+          width: '360px', 
+          height: '500px', 
+          background: 'white', 
+          borderRadius: '16px', 
+          boxShadow: '0 10px 40px rgba(221, 149, 45, 0.2)', 
+          display: 'flex', 
+          flexDirection: 'column', 
+          overflow: 'hidden', 
+          border: '2px solid #dd952d',
+          zIndex: 9999
+        }}>
+          <div style={{ 
+            background: 'linear-gradient(135deg, #433205 0%, #5a4408 100%)', 
+            color: 'white', 
+            padding: '16px', 
+            fontWeight: 'bold', 
+            fontFamily: 'sans-serif',
+            fontSize: '14px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            borderBottom: '3px solid #dd952d'
+          }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+              <img 
+                src="https://www.woodridge.co.za/Woodridge%20Favicon%201.png"
+                alt="Woodridge Crest" 
+                style={{ width: '24px', height: '24px' }}
+              />
+              Woodridge Assistant
+            </div>
+            <button
+              onClick={() => setIsOpen(false)}
+              style={{
+                background: 'none',
+                border: 'none',
+                color: 'white',
+                fontSize: '20px',
+                cursor: 'pointer',
+                padding: '0',
+                width: '24px',
+                height: '24px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
+              ✕
+            </button>
+          </div>
+          <ChatWindow messages={messages} loading={loading} />
+          {isLimitReached ? (
+            <div style={{
+              padding: '12px',
+              background: '#fef3e6',
+              textAlign: 'center',
+              fontSize: '13px',
+              color: '#433205',
+              borderTop: '2px solid #dd952d'
+            }}>
+              <p style={{ margin: '0 0 8px 0', fontWeight: 'bold' }}>Conversation limit reached</p>
+              <p style={{ margin: 0 }}>To continue, please contact the school directly at <strong>info@woodridge.co.za</strong> or call <strong>042 XXX XXXX</strong></p>
+            </div>
+          ) : (
+            <InputBar 
+              input={input} 
+              setInput={setInput} 
+              onSend={sendMessage} 
+              onKeyDown={handleKeyDown} 
+              disabled={loading} 
+            />
+          )}
+        </div>
+      )}
+    </>
+  );
+}
