@@ -115,21 +115,20 @@ export default function App() {
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
               <div style={{ 
-                width: '50px', 
-                height: '50px', 
+                width: '52px', 
+                height: '52px', 
                 display: 'flex', 
                 alignItems: 'center', 
                 justifyContent: 'center',
                 flexShrink: 0,
-                background: 'rgba(221, 149, 45, 0.2)',
+                background: 'rgba(255, 255, 255, 0.08)',
                 borderRadius: '8px',
-                border: '2px solid #dd952d',
-                padding: '0'
+                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.2)'
               }}>
                 <img 
-                  src="https://www.woodridge.co.za/Woodridge%20Favicon%201.png"
+                  src="/woodridge logo.svg" 
                   alt="Woodridge Crest" 
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '6px' }}
+                  style={{ width: '95%', height: '95%', objectFit: 'contain' }}
                 />
               </div>
               <span>Woodridge Assistant</span>
