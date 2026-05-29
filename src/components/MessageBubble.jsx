@@ -3,35 +3,92 @@ export default function MessageBubble({ message }) {
 
   const formatMessage = (text) => {
     const lines = text.split('\n');
+    const result = [];
+    let i = 0;
 
-    return lines.map((line, lineIdx) => {
-      const isBullet = line.trim().startsWith('•') || line.trim().startsWith('-') || line.trim().startsWith('*');
-      const isBoldHeading = line.includes('**') && line.trim().startsWith('**');
+    while (i < lines.length) {
+      const line = lines[i];
+      const trimmed = line.trim();
 
-      if (isBoldHeading) {
-        const boldText = line.replace(/\*\*/g, '');
-        return (
-          <div key={lineIdx} style={{ fontWeight: 'bold', marginTop: lineIdx > 0 ? '8px' : '0', marginBottom: '4px' }}>
+      // Skip empty lines
+      if (!trimmed) {
+        i++;
+        continue;
+      }
+
+      // Check for bullet point
+      if (trimmed.startsWith('•') || trimmed.startsWith('-') || trimmed.startsWith('*')) {
+        const bulletText = trimmed.replace(/^[\s•\-*]+/, '').trim();
+        const textWithBold = bulletText.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
+          idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
+        );
+        
+        result.push(
+          <div key={`bullet-${i}`} style={{ 
+            display: 'flex', 
+            gap: '10px', 
+            marginBottom: '8px',
+            alignItems: 'flex-start'
+          }}>
+            <span style={{ color: '#dd952d', fontWeight: 'bold', minWidth: '6px' }}>●</span>
+            <span>{textWithBold}</span>
+          </div>
+        );
+      }
+      // Check for numbered list (1. 2. 3. etc)
+      else if (/^\d+\.\s/.test(trimmed)) {
+        const match = trimmed.match(/^(\d+)\.\s(.+)/);
+        if (match) {
+          const num = match[1];
+          const itemText = match[2];
+          const textWithBold = itemText.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
+            idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
+          );
+          
+          result.push(
+            <div key={`list-${i}`} style={{ 
+              display: 'flex', 
+              gap: '10px', 
+              marginBottom: '8px',
+              alignItems: 'flex-start'
+            }}>
+              <span style={{ color: '#dd952d', fontWeight: 'bold', minWidth: '20px' }}>{num}.</span>
+              <span>{textWithBold}</span>
+            </div>
+          );
+        }
+      }
+      // Check for bold heading (starts with **)
+      else if (trimmed.startsWith('**') && trimmed.endsWith('**')) {
+        const boldText = trimmed.replace(/\*\*/g, '');
+        result.push(
+          <div key={`heading-${i}`} style={{ 
+            fontWeight: 'bold', 
+            marginTop: result.length > 0 ? '12px' : '0', 
+            marginBottom: '8px',
+            color: '#dd952d',
+            fontSize: '14px'
+          }}>
             {boldText}
           </div>
         );
       }
-
-      if (isBullet) {
-        const bulletText = line.replace(/^[\s•\-*]+/, '').trim();
-        return (
-          <div key={lineIdx} style={{ marginLeft: '12px', marginBottom: '4px' }}>
-            • {bulletText}
+      // Regular text with bold support
+      else {
+        const textWithBold = trimmed.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
+          idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
+        );
+        result.push(
+          <div key={`text-${i}`} style={{ marginBottom: '6px' }}>
+            {textWithBold}
           </div>
         );
       }
 
-      return (
-        <div key={lineIdx} style={{ marginBottom: lineIdx < lines.length - 1 ? '4px' : '0' }}>
-          {line}
-        </div>
-      );
-    });
+      i++;
+    }
+
+    return result;
   };
 
   return (
