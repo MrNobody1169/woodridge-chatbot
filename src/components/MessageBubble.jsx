@@ -16,12 +16,22 @@ export default function MessageBubble({ message }) {
         continue;
       }
 
+      // Helper function to parse bold text and remove stray **
+      const parseBold = (str) => {
+        return str.split(/(\*\*[^*]+\*\*)/g).map((part, idx) => {
+          // Handle wrapped **text**
+          if (part.startsWith('**') && part.endsWith('**')) {
+            return <strong key={idx}>{part.slice(2, -2)}</strong>;
+          }
+          // Remove any stray ** characters
+          return part.replace(/\*\*/g, '');
+        });
+      };
+
       // Check for bullet point
       if (trimmed.startsWith('•') || trimmed.startsWith('-') || trimmed.startsWith('*')) {
         const bulletText = trimmed.replace(/^[\s•\-*]+/, '').trim();
-        const textWithBold = bulletText.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
-          idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
-        );
+        const textWithBold = parseBold(bulletText);
         
         result.push(
           <div key={`bullet-${i}`} style={{ 
@@ -41,9 +51,7 @@ export default function MessageBubble({ message }) {
         if (match) {
           const num = match[1];
           const itemText = match[2];
-          const textWithBold = itemText.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
-            idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
-          );
+          const textWithBold = parseBold(itemText);
           
           result.push(
             <div key={`list-${i}`} style={{ 
@@ -60,7 +68,7 @@ export default function MessageBubble({ message }) {
       }
       // Check for bold heading (starts with **)
       else if (trimmed.startsWith('**') && trimmed.endsWith('**')) {
-        const boldText = trimmed.replace(/\*\*/g, '');
+        const boldText = trimmed.slice(2, -2);
         result.push(
           <div key={`heading-${i}`} style={{ 
             fontWeight: 'bold', 
@@ -75,9 +83,7 @@ export default function MessageBubble({ message }) {
       }
       // Regular text with bold support
       else {
-        const textWithBold = trimmed.split(/\*\*(.*?)\*\*/g).map((part, idx) => 
-          idx % 2 === 1 ? <strong key={idx}>{part}</strong> : part
-        );
+        const textWithBold = parseBold(trimmed);
         result.push(
           <div key={`text-${i}`} style={{ marginBottom: '6px' }}>
             {textWithBold}
