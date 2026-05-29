@@ -1,4 +1,5 @@
 import { readFileSync } from 'fs';
+import { appendFile } from 'fs/promises';
 import { join } from 'path';
 
 const ALLOWED_ORIGINS = [
@@ -9,8 +10,47 @@ const ALLOWED_ORIGINS = [
   'https://woodridge-chatbot.vercel.app',
 ];
 
-const MAX_MESSAGES = 15;
+const MAX_MESSAGES = 25;
 const MAX_MESSAGE_LENGTH = 500;
+
+/**
+ * Non-blocking analytics logger for user questions.
+ * Logs timestamp, day-of-week, sessionId, and sanitized user question to CSV.
+ * Uses fs/promises.appendFile() for async I/O — never blocks the response.
+ * 
+ * @param {string} userQuestion - Raw user input from the message
+ * @param {string} sessionId - Session identifier from request body
+ * @returns {Promise<void>}
+ */
+async function logAnalytics(userQuestion, sessionId) {
+  try {
+    // Generate ISO timestamp (e.g., "2026-05-29T20:21:35.056Z")
+    const timestamp = new Date().toISOString();
+    
+    // Extract day-of-week as English name (e.g., "Friday")
+    const dayOfWeek = new Date().toLocaleDateString('en-US', { weekday: 'long' });
+    
+    // Sanitize user question to prevent CSV corruption:
+    // - Escape double quotes by doubling them
+    // - Wrap entire field in quotes so commas/newlines don't break CSV structure
+    const sanitizedQuestion = `"${userQuestion.replace(/"/g, '""')}"`;
+    
+    // Build CSV row: timestamp,day-of-week,sessionId,sanitizedQuestion
+    const csvRow = `${timestamp},${dayOfWeek},${sessionId},${sanitizedQuestion}\n`;
+    
+    // Resolve file path for analytics storage
+    const filePath = join(process.cwd(), 'data', 'woodridge_analytics.csv');
+    
+    // Fire-and-forget: appendFile queues write to event loop and returns immediately.
+    // API response is NOT delayed waiting for file write completion.
+    appendFile(filePath, csvRow, 'utf-8');
+    
+  } catch (err) {
+    // Log error to console but do NOT throw.
+    // Analytics failures should never degrade the chat experience.
+    console.error('Analytics logging failed:', err.message);
+  }
+}
 
 export default async function handler(req, res) {
   // Dynamic CORS check
@@ -34,7 +74,7 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   // Input validation
-  const { messages } = req.body;
+  const { messages, sessionId } = req.body;
 
   if (!Array.isArray(messages) || messages.length === 0) {
     return res.status(400).json({ error: 'Invalid request' });
@@ -54,6 +94,13 @@ export default async function handler(req, res) {
   }
 
   try {
+    // Non-blocking fire-and-forget analytics logging
+    // Queues the write to the event loop; does not block response
+    if (sessionId) {
+      logAnalytics(lastMessage.content, sessionId).catch(err => {
+        console.error('Unhandled analytics error:', err);
+      });
+    }
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
     const knowledgeBase = readFileSync(filePath, 'utf-8');
 
@@ -82,11 +129,12 @@ The knowledge base below is your only source of truth. Follow these strictly:
 - Information is accurate as of May 2026. For anything potentially outdated, direct them to the school to confirm.
 
 == RESPONSE FORMAT ==
-- Simple questions: 1–3 sentences. Do not pad.
-- Complex questions (admissions process, full fee breakdown): use bullet points or numbered lists.
-- Fee answers: always show Grade, Annual, Termly, and Monthly figures.
-- Never dump an entire knowledge base section unprompted — give what was asked, offer more.
-- End longer answers with: "Let me know if you'd like more detail on any of that."
+- Answer directly and concisely. No padding.
+- For simple questions: 1–3 sentences.
+- For comparisons or multi-part answers: use bullet points (•) sparingly, only if it genuinely clarifies.
+- Fee answers: always show Grade, Annual, Termly, and Monthly figures in a clean format.
+- Use formatting (bold, lists) only when it makes the answer clearer — not by default.
+- If the answer is longer, offer to provide more detail.
 
 == CLARIFYING QUESTIONS ==
 If a question is too vague, ask one clarifying question before answering. Never ask more than one at a time.
