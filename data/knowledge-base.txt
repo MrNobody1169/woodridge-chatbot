@@ -255,13 +255,15 @@ SEMESTER CALENDAR PIPELINE:
 The Prep school functions on a two-semester model (Semester 1: January to June; Semester 2: July to November). Comprehensive parent assessment reports are dispatched electronically at the end of each semester (June and November). Grade 7 pupils write formal examinations in May and November.
 
 FOUNDATION PHASE (GRADES 1–3):
-Emphasizes foundational core competencies across reading, writing, listening, speaking, spelling, and mathematics. Applies a thematic cross-curricular framework delivered via specialist subject teachers for ICT, Art, Xhosa, Music, Library, Drama, and Physical Education. Homework is kept lightweight and stress-free, focusing primarily on reading and minimal consolidated numeracy sheets to encourage active parent engagement.
+Emphasizes foundational core competencies across reading, writing, listening, speaking, spelling, and mathematics. Applies a thematic cross-curricular framework delivered via specialist subject teachers for ICT, Art, Xhosa, Music, Library, Drama, and Physical Education.
+Homework is kept lightweight and stress-free, focusing primarily on reading and minimal consolidated numeracy sheets to encourage active parent engagement.
 
 INTERSEN PHASE (GRADES 4–7):
 Academic core vectors tighten systematically around advanced English and Mathematics. Instruction utilizes thematic and inquiry-based workflows designed to provoke critical analysis, innovative problem solving, and targeted oral and research assignments.
 
 CODING & ROBOTICS ECOSYSTEM:
-A mandatory 1-hour weekly lesson slot provided for Grades 3 to 7 inside a specialized, laptop-equipped Robotics Lab. Utilizing the Resolute Education program, the curriculum maps out a project-based, CAPS-aligned path spanning structural mechanics up to advanced software command paths. Foundation tracks focus on web design core infrastructure using HTML and CSS, layered alongside JavaScript logic blocks to control virtual and physical robotic units.
+A mandatory 1-hour weekly lesson slot provided for Grades 3 to 7 inside a specialized, laptop-equipped Robotics Lab. Utilizing the Resolute Education program, the curriculum maps out a project-based, CAPS-aligned path spanning structural mechanics up to advanced software command paths. 
+Foundation tracks focus on web design core infrastructure using HTML and CSS, layered alongside JavaScript logic blocks to control virtual and physical robotic units.
 
 MUSIC & PERFORMING ARTS ENSEMBLES:
 Group practices run immediately in the afternoons following sport blocks:
@@ -355,7 +357,7 @@ Extramural sports training schedules operate Monday to Thursday afternoons. Frid
 SPORTS CODES ROSTER:
 - Traditional Disciplines: Rugby, Hockey, Cricket, Water Polo, Netball, Tennis, Squash, Soccer, and Trail Running.
 - Specialized Mountain Bike (MTB) trails traverse the 365-acre campus grounds.
-- Surf Lifesaving: The school hosts its own Surf Lifesaving Club (celebrating its 50th year of operation in 2023). It is the only school-based surf lifesaving club in the world. Members complete voluntary patrol duties in Cape St Francis every Sunday during the summer terms and compete internationally.
+- Surf Lifesaving: The school hosts its own Surf Lifesaving Club (celebrating its 50th year of operation in 2023). It is the only school-based surf lifesaving club in the world. Members complete voluntary patrol duties in Cape St Francis every Sunday during the summer terms and compete at all kinds of lifesaving competitions. Mainly EC champs and SA champs. The Head coach and manager of the club is Mr. Robert Smith
 
 EXPERIENTIAL ADVENTURE & OUTDOOR CURRICULUM:
 Embedded directly into the curriculum across all phases. Specialized outdoor activities include archery, canoeing, fishing, rock climbing, orienteering, wilderness camp cooking, and shelter building.
@@ -394,7 +396,7 @@ The framework tracks and develops twelve core character indicators within each s
 
 === DAY SCHOLAR BUS TRANSPORT TRANSPORTATION STRATIFICATION ===
 
-The school manages a dedicated morning and afternoon transit network utilizing daily buses. About 300 day scholars use this transport network across Gqeberha, Kariega, Jeffreys Bay, and surrounding areas. Billed separately from tuition options.
+The school manages a dedicated morning and afternoon transit network utilizing daily buses. About 300 day scholars use this transpo
 
 TRANSIT ROUTING STATIONS & PICK-UP HUBS:
 - Port Elizabeth (Newton Park): Ultra Liquors, Cape Road
@@ -503,6 +505,21 @@ A comprehensive retail hub located adjacent to the finance/accounts department. 
   * Supper: 17:30 (Preparatory Boarders) | 17:45 (College Boarders)
 - Dining Social Spaces: Features a wrap-around veranda looking out onto the Lady Slipper mountain for outdoor dining, alongside an on-campus student/staff Coffee Shop equipped with a commercial Espresso machine and an extensive treats menu. There is also a tuck shop available for students to use during break time. Accepts cash and card.
 
+
+=== POLICY: CELLPHONE AND ELECTRONIC DEVICES ===
+
+To foster an engaged learning environment and minimize digital distractions. The school utilizes the Yondr pouch system to secure student devices during academic hours.
+
+DAILY PROCEDURES:
+Every morning during Form Class, students are required to turn off their cellphones and lock them securely inside their personally assigned Yondr pouches. Students retain physical possession of their locked pouches throughout the day, but they cannot access their phones. 
+Pouches may only be opened after the academic day is concluded. Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
+
+EMERGENCY COMMUNICATIONS
+If a parent needs to reach their child urgently during the school day, they must not attempt to call or text the student's phone. Instead, contact the main school reception desk directly, and a message will be conveyed to the student immediately. 
+If a student needs to contact a parent during the day for an urgent matter, they can request permission from a teacher or head of house to open their pouch or use a school landline.
+
+VIOLATION ENFORCEMENT:
+Any phone found unlocked, visible, or in use during school hours without explicit, specialized teacher permission will be addressed immediately under the school's standard disciplinary procedures.
 === STRATEGIC TRANSFORMATION, DIVERSITY & SAFEGUARDING POLICIES ===
 - Institutional Mandate: The school explicitly recognizes its community reflects the diverse nature of South Africa, committing to a strategic journey of equity, mutual respect, open dialogue, and high-belonging.
 - The Transformation and Diversity Committee Governance: A formal inter-departmental oversight body tasked with driving structural diversity programs, executing the Transformation Plan, and enforcing the Transformation and Diversity Policy alongside the Statement of Intent (which is explicitly anchored in the spirit of South Africa’s Constitution).
@@ -697,3 +714,107 @@ A comprehensive retail hub located adjacent to the finance/accounts department. 
   * National Crisis Infrastructure: High-alert crisis tracking utilizes the South African Depression and Anxiety Group (SADAG) emergency lines via 0800 567 567 or sadag.org.
   * External Vetted Specialists & Facilities: Clinical speech and play-based therapy routes to the Child Wellness Centre under Tamarin Jakins (admin@tamarinjakins.co.za). Specialized pediatric dietary engineering tracks through Mary-Anne Victor (maryannevictor@gmail.com). Addictive behavior, substance use, and deep psychological trauma map directly to the RISE Recovery Centre for Adolescents in Jeffreys Bay (risecare.co.za) or the PsychMatters Centre (psychmatters.co.za / 011 450 3576). Extreme social safeguarding cases utilize Heather Rauch (082 657 0536) or the national ChildLine portal (0800 055 555).
   * Authorized Mobile Therapeutic Software: Students are encouraged to deploy CBT-based, evidence-backed self-management applications downloadable via mobile platforms, limited to Youper CBT, WorryTree, and MyPossibleSelf.
+
+=== STUDENT CONDUCT EXPECTATIONS ===
+As a South African school grounded in Christian values, Woodridge embodies the belief that it is "More than a school, an experience".
+There is an expected standard of conduct for our school, and pupils should familiarise themselves with the School's Code of Conduct and other related policies, including but not limited to Dress and Appearance, CasualWear and Hair policies.
+In addition to complying with obligations set out in all the College Policies and School Rules, every pupil of Woodridge College undertakes to:
+- Comply promptly and respectfully with all reasonable instructions from staff.
+- Act responsibly at all times, ensuring that their behaviour does not endanger the safety, welfare, or rights of others.
+- Respect and care for College property as well as the property of others.
+- Show respect for themselves, their belongings, and their personal integrity.
+- Maintain positive relationships with others, demonstrating courtesy, empathy, and respect for the dignity, beliefs, and opinions of others.
+- Be punctual and prepared for all school-related activities.
+- Approach learning with a positive attitude and apply themselves diligently to their studies.
+- Conduct themselves honestly and with integrity in all areas of school life.
+- Accept responsibility for their actions and any resulting disciplinary process with maturity and dignity.
+
+The Code of Conduct outlines the core values and principles by which students are expected to conduct themselves, and it provides the framework through which restorative discipline may be effectively implemented.
+The type of disciplinary process to be followed will depend on the nature and seriousness of the conduct, whether it constitutes an Infringement, Misconduct or Serious/Gross Misconduct.
+
+DISCIPLINARY LEVELS:
+- Level 1: Counselling/Caution by a staff member, which may include a warning.
+- Level 2: Three (3) Demerits which result in a Break Detention.
+- Level 3: Five (5) Demerits, which result in an Afternoon Detention and communication to the parent from the Grade Head.
+- Level 4: Ten (10) Demerits, which result in an Evening Detention and communication to the parent from the Deputy Head or Head of Boarding.
+- Level 5: Formal Disciplinary Process, which may result in Formal Sanctions, including but not limited to suspension or expulsion. Serious infringements that do not lead to immediate expulsion will carry a final written warning for similar or all serious infringements. The accumulation of demerits (40 or more in an academic year) for smaller infringements can also lead to a Formal Disciplinary Process.
+
+=== RIGHTS AND RESPONSIBILITIES OF PUPILS ===
+The rights and responsibilities of Pupils should be read in conjunction with the general Code of Conduct expected of Pupils.
+
+RIGHT 1 - Non-Discrimination:
+- Right: I have the right to non-discrimination, inclusion, and equality while I move around Woodridge without being humiliated, pushed, threatened, or harmed in any way, either psychologically, verbally, or physically.
+- Responsibility: I am responsible for treating everyone with equal respect and not unfairly discriminating or excluding anyone, and I do not humiliate, hit, push, or in any way harm, psychologically, verbally, or physically, other people at Woodridge.
+
+RIGHT 2 - Courteous Treatment:
+- Right: I have the right to be treated in a courteous manner.
+- Responsibility: It is my responsibility to treat others courteously.
+
+RIGHT 3 - Privacy and Fairness:
+- Right: I have the right to privacy and to be treated with respect and fairness, irrespective of my race, religion, creed, intelligence, gender, physical prowess, language, shape, or size.
+- Responsibility: I am responsible to see that I treat all people with respect and fairness even though they may differ in some way from me.
+
+RIGHT 4 - Safe School Environment:
+- Right: I have the right to a safe school environment, and I also expect my property to be safe within Woodridge.
+- Responsibility: I am responsible to see that I do not act in a manner that would make the school environment unsafe for others and treat other people's property with respect. I shall not damage, remove, use without permission or steal the property of others. I must look after my own property responsibly.
+
+RIGHT 5 - Pleasant Learning Surroundings:
+- Right: I have the right to learn in pleasant, well-kept surroundings that are free from noise and litter pollution.
+- Responsibility: I am responsible for seeing that I treat my surroundings with respect, and that I do not contribute to any kind of pollution within Woodridge.
+
+RIGHT 6 - Freedom from Interference:
+- Right: I have the right to attend to my schoolwork without the interference of any kind from other pupils.
+- Responsibility: It is my responsibility to see that I do not interfere with or distract other pupils from their work.
+
+RIGHT 7 - Competent Teaching:
+- Right: I have the right to be taught by teachers who are fair, competent, and sympathetic to my needs.
+- Responsibility: It is my responsibility to co-operate and comply with the instructions of the staff.
+
+RIGHT 8 - Appropriate Treatment:
+- Right: I have the right to be treated in an appropriate way by all members of the Woodridge community at all times.
+- Responsibility: It is my responsibility to act appropriately at all times. I will treat others as I would like to be treated myself.
+
+RIGHT 9 - Raise Concerns:
+- Right: Should I feel unhappy or concerned about some person at, or aspect of, Woodridge, I have the right to approach someone in authority about my concerns and to expect some action to be taken, if deemed necessary by Woodridge.
+- Responsibility: It is my responsibility to approach someone in authority should I have concerns about someone in, or some aspect of Woodridge, rather than to take my own, independent action.
+
+RIGHT 10 - Uniform:
+- Right: I have the right to wear Woodridge uniform and sports clothes.
+- Responsibility: It is my responsibility to wear the Woodridge uniform with pride, in good repair, and in the correct manner at all times.
+
+RIGHT 11 - Facilities:
+- Right: I have the right to use Woodridge's facilities during term time.
+- Responsibility: I have the responsibility to look after and respect all the facilities that Woodridge offers me.
+
+RIGHT 12 - Protection from Maltreatment:
+- Right: I have the right to be protected from maltreatment, neglect, abuse and degradation.
+- Responsibility: I have the responsibility to act in support of this right in relation to other students and to report any maltreatment, neglect, abuse or degradation of themselves or any other person.
+
+=== OUT OF BOUNDS AREAS ===
+
+BOARDING HOUSES:
+- Day scholars are not allowed in the boarding houses unless they have signed in for a night.
+- Boarders are only allowed in a different boarding house with specific permission from the teacher on duty.
+- Pupils MAY NOT enter a boarding house during the school academic day.
+
+STAFF HOUSES:
+- Staff homes and gardens are always out of bounds for all pupils unless invited or permitted by the staff member occupying the house.
+- Staff Children may not return home during the school academic day. In extreme cases or emergencies, permission must be obtained from a staff member in authority.
+
+OTHER OUT-OF-BOUNDS AREAS:
+- Academic classrooms or corridors after the school academic day may only be entered for a specific lesson or clinic after school.
+- Boarders must comply with the out-of-bounds regulations stipulated in the Boarding Directory.
+- OE course (only allowed with staff supervision).
+- The Preparatory school area can only be visited with special permission.
+- Sanatorium unless with permission or during designated times.
+- Squash courts unless you are playing or supporting a match.
+- Swimming pool (unless during designated times).
+- Trails:
+  - May only be used with permission from OEHQ, and pupils should not run/walk alone.
+  - Boarders must sign out from the boarding house if they use the trails, and also need permission from OEHQ to use the trails.
+  - No pupil is allowed on the trails after 17h30.
+  - School rocks and the valley may only be accessed if accompanied by staff.
+- Workshop.
+- Music & Art Rooms may only be used by pupils involved in those subjects.
+- Squash courts: only if playing squash or supporting an official match.
+- Swimming pool: only with staff supervision or as part of a recognised training squad.
