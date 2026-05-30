@@ -1,6 +1,7 @@
 import { readFileSync } from 'fs';
 import { appendFile } from 'fs/promises';
 import { join } from 'path';
+import { fileURLToPath } from 'url';
 
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
@@ -12,6 +13,10 @@ const ALLOWED_ORIGINS = [
 
 const MAX_MESSAGES = 25;
 const MAX_MESSAGE_LENGTH = 500;
+
+// Get __dirname equivalent in ES modules
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = join(__filename, '..');
 
 /**
  * Non-blocking analytics logger for user questions.
@@ -38,8 +43,10 @@ async function logAnalytics(userQuestion, sessionId) {
     // Build CSV row: timestamp,day-of-week,sessionId,sanitizedQuestion
     const csvRow = `${timestamp},${dayOfWeek},${sessionId},${sanitizedQuestion}\n`;
     
-    // Resolve file path for analytics storage
-    const filePath = join(process.cwd(), 'data', 'woodridge_analytics.csv');
+    // Resolve file path for analytics storage (relative to api directory)
+    // On Vercel, this resolves to /var/task/data/
+    // Locally, this resolves to project/data/
+    const filePath = join(__dirname, '..', 'data', 'woodridge_analytics.csv');
     
     // Fire-and-forget: appendFile queues write to event loop and returns immediately.
     // API response is NOT delayed waiting for file write completion.
