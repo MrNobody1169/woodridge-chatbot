@@ -2,7 +2,7 @@ import { useState } from 'react';
 import ChatWindow from './components/ChatWindow';
 import InputBar from './components/InputBar';
 
-const MAX_MESSAGES = 20;
+const MAX_MESSAGES = 25;
 
 export default function App() {
   const [messages, setMessages] = useState([
@@ -11,8 +11,6 @@ export default function App() {
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
-  // Generate unique session ID on component mount
-  const [sessionId] = useState(() => `session-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`);
 
   const isLimitReached = messages.length >= MAX_MESSAGES;
 
@@ -30,7 +28,7 @@ export default function App() {
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: updatedMessages, sessionId })
+        body: JSON.stringify({ messages: updatedMessages })
       });
       const data = await res.json();
       if (data.error) {
@@ -156,27 +154,14 @@ export default function App() {
             </button>
           </div>
           <ChatWindow messages={messages} loading={loading} />
-          {isLimitReached ? (
-            <div style={{
-              padding: '12px',
-              background: '#fef3e6',
-              textAlign: 'center',
-              fontSize: '13px',
-              color: '#433205',
-              borderTop: '2px solid #dd952d'
-            }}>
-              <p style={{ margin: '0 0 8px 0', fontWeight: 'bold' }}>Conversation limit reached</p>
-              <p style={{ margin: 0 }}>To continue, please contact the school directly at <strong>info@woodridge.co.za</strong> or call <strong>042 XXX XXXX</strong></p>
-            </div>
-          ) : (
-            <InputBar 
-              input={input} 
-              setInput={setInput} 
-              onSend={sendMessage} 
-              onKeyDown={handleKeyDown} 
-              disabled={loading} 
-            />
-          )}
+          <InputBar
+            input={input}
+            setInput={setInput}
+            onSend={sendMessage}
+            onKeyDown={handleKeyDown}
+            disabled={loading}
+            isLimitReached={isLimitReached}
+          />
         </div>
       )}
     </>

@@ -2,17 +2,19 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
   if (isLimitReached) {
     return (
       <div style={{
-        padding: '16px',
-        borderTop: '2px solid #dd952d',
-        fontSize: '13px', 
-        color: '#433205', 
-        textAlign: 'center',
-        fontFamily: 'sans-serif',
+        padding: '12px',
         background: '#fef3e6',
-        lineHeight: '1.4',
-        fontWeight: '500'
+        textAlign: 'center',
+        fontSize: '13px',
+        color: '#433205',
+        borderTop: '2px solid #dd952d',
+        fontFamily: 'sans-serif',
       }}>
-        To continue your enquiry, please contact the school directly on 041 492 0005.
+        <p style={{ margin: '0 0 8px 0', fontWeight: 'bold' }}>Conversation limit reached</p>
+        <p style={{ margin: 0 }}>
+          To continue, please contact the school directly at{' '}
+          <strong>marketing@woodridge.co.za</strong> or call <strong>041 492 0005</strong>
+        </p>
       </div>
     );
   }
