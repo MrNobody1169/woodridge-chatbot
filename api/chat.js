@@ -5,11 +5,40 @@ import { fileURLToPath } from 'url';
 
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
+  'http://127.0.0.1:5173',
   'http://localhost:3000',
   'https://www.woodridge.co.za',
   'https://woodridge.co.za',
+  'https://woodridge-chat.vercel.app',
   'https://woodridge-chatbot.vercel.app',
 ];
+
+/** @param {string | undefined} origin */
+function isOriginAllowed(origin, req) {
+  if (!origin) return true;
+  if (ALLOWED_ORIGINS.includes(origin)) return true;
+
+  // Same deployment host (production + preview aliases)
+  const host = req.headers['x-forwarded-host'] || req.headers.host;
+  if (host) {
+    const httpsOrigin = `https://${host.split(',')[0].trim()}`;
+    if (origin === httpsOrigin || origin === `http://${host.split(',')[0].trim()}`) {
+      return true;
+    }
+  }
+
+  // Any Vercel URL for this project (woodridge-chat*, preview branches)
+  try {
+    const { hostname } = new URL(origin);
+    if (hostname.endsWith('.vercel.app') && hostname.includes('woodridge-chat')) {
+      return true;
+    }
+  } catch {
+    /* invalid origin URL */
+  }
+
+  return false;
+}
 
 const MAX_MESSAGES = 25;
 const MAX_MESSAGE_LENGTH = 500;
@@ -64,12 +93,10 @@ export default async function handler(req, res) {
   const origin = req.headers.origin;
   
   if (origin) {
-    const isAllowedLocalOrProd = ALLOWED_ORIGINS.includes(origin);
-    const isVercelPreview = origin.endsWith(".vercel.app") && origin.includes("mrnobody1169");
-
-    if (isAllowedLocalOrProd || isVercelPreview) {
+    if (isOriginAllowed(origin, req)) {
       res.setHeader('Access-Control-Allow-Origin', origin);
     } else {
+      console.warn('CORS rejected origin:', origin);
       return res.status(403).json({ error: 'Forbidden' });
     }
   }
