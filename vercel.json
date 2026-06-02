@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self' https://woodridge.co.za https://www.woodridge.co.za https://*.woodridge.co.za http://localhost:* http://127.0.0.1:*"
+        }
+      ]
+    }
+  ]
+}
