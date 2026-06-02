@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import ChatWindow from './components/ChatWindow';
 import InputBar from './components/InputBar';
+import PrivacyNote from './components/PrivacyNote';
 import useIsMobile from './hooks/useIsMobile';
 import { CONNECTION_ERROR_MESSAGE, getAssistantErrorMessage } from './utils/chatErrors';
 
@@ -178,6 +179,7 @@ export default function App() {
             isLimitReached={isLimitReached}
             isMobile={isMobile}
           />
+          <PrivacyNote isMobile={isMobile} />
         </div>
       )}
     </div>

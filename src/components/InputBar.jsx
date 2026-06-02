@@ -21,7 +21,7 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
 
   return (
     <div style={{
-      padding: isMobile ? '10px 12px max(10px, env(safe-area-inset-bottom))' : '14px 16px',
+      padding: isMobile ? '10px 12px 8px' : '14px 16px 10px',
       borderTop: '2px solid #dd952d',
       display: 'flex',
       gap: '8px',
