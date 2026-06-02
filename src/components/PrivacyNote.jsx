@@ -3,11 +3,11 @@ export default function PrivacyNote({ isMobile }) {
     <p
       style={{
         margin: 0,
-        padding: isMobile ? '2px 12px 6px' : '2px 16px 8px',
-        paddingBottom: isMobile ? 'max(6px, env(safe-area-inset-bottom))' : '8px',
-        fontSize: '10px',
-        lineHeight: 1.35,
-        color: '#a6947d',
+        padding: isMobile ? '0 12px 4px' : '0 16px 6px',
+        paddingBottom: isMobile ? 'max(4px, env(safe-area-inset-bottom))' : '6px',
+        fontSize: '9px',
+        lineHeight: 1.3,
+        color: '#b8a998',
         textAlign: 'center',
         fontFamily: 'sans-serif',
         background: '#faf8f5',
