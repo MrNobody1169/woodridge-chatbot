@@ -1,4 +1,4 @@
-export default function InputBar({ input, setInput, onSend, onKeyDown, disabled, isLimitReached }) {
+export default function InputBar({ input, setInput, onSend, onKeyDown, disabled, isLimitReached, isMobile }) {
   if (isLimitReached) {
     return (
       <div style={{
@@ -21,12 +21,13 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
 
   return (
     <div style={{
-      padding: '14px 16px', 
+      padding: isMobile ? '10px 12px max(10px, env(safe-area-inset-bottom))' : '14px 16px',
       borderTop: '2px solid #dd952d',
-      display: 'flex', 
-      gap: '10px',
+      display: 'flex',
+      gap: '8px',
       alignItems: 'center',
-      background: '#faf8f5'
+      background: '#faf8f5',
+      flexShrink: 0,
     }}>
       <input
         value={input}
@@ -34,38 +35,35 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
         onKeyDown={onKeyDown}
         disabled={disabled}
         placeholder="Type your question..."
+        className="woodridge-input"
         style={{
-          flex: 1, 
-          padding: '12px 16px',
-          borderRadius: '24px', 
+          flex: 1,
+          minWidth: 0,
+          padding: isMobile ? '12px 14px' : '12px 16px',
+          borderRadius: '24px',
           border: '2px solid #dd952d',
-          fontSize: '14px', 
           fontFamily: 'sans-serif',
           outline: 'none',
           background: '#ffffff',
           color: '#433205',
-          transition: 'border-color 0.2s ease'
         }}
-        onFocus={(e) => e.target.style.borderColor = '#c97a1f'}
-        onBlur={(e) => e.target.style.borderColor = '#dd952d'}
       />
       <button
+        type="button"
         onClick={onSend}
         disabled={disabled}
         style={{
-          padding: '12px 20px',
+          padding: isMobile ? '12px 16px' : '12px 20px',
           background: disabled ? '#ccc' : 'linear-gradient(135deg, #dd952d 0%, #c97a1f 100%)',
           color: '#ffffff',
-          border: 'none', 
+          border: 'none',
           borderRadius: '24px',
           cursor: disabled ? 'not-allowed' : 'pointer',
           fontSize: '14px',
           fontWeight: '600',
           fontFamily: 'sans-serif',
-          transition: 'transform 0.2s ease, box-shadow 0.2s ease'
+          flexShrink: 0,
         }}
-        onMouseEnter={(e) => !disabled && (e.target.style.transform = 'scale(1.05)', e.target.style.boxShadow = '0 4px 12px rgba(221, 149, 45, 0.3)')}
-        onMouseLeave={(e) => !disabled && (e.target.style.transform = 'scale(1)', e.target.style.boxShadow = 'none')}
       >
         Send
       </button>

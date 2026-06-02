@@ -2,6 +2,7 @@ import { readFileSync } from 'fs';
 import { join } from 'path';
 import { classifyTopic, detectKbGap } from './lib/analyticsHelpers.js';
 import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
+import { jsonError, messageForGeminiStatus } from './lib/userFacingErrors.js';
 
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
@@ -52,7 +53,7 @@ export default async function handler(req, res) {
       res.setHeader('Access-Control-Allow-Origin', origin);
     } else {
       console.warn('CORS rejected origin:', origin);
-      return res.status(403).json({ error: 'Forbidden' });
+      return jsonError(res, 403, 'forbidden');
     }
   }
 
@@ -60,26 +61,26 @@ export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
   if (req.method === 'OPTIONS') return res.status(200).end();
-  if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
+  if (req.method !== 'POST') return jsonError(res, 405, 'method');
 
   // Input validation
   const { messages, sessionId: rawSessionId } = req.body;
 
   if (!Array.isArray(messages) || messages.length === 0) {
-    return res.status(400).json({ error: 'Invalid request' });
+    return jsonError(res, 400, 'invalid');
   }
 
   if (messages.length > MAX_MESSAGES) {
-    return res.status(400).json({ error: 'Conversation limit reached' });
+    return jsonError(res, 400, 'limit');
   }
 
   const lastMessage = messages[messages.length - 1];
   if (!lastMessage?.content?.trim()) {
-    return res.status(400).json({ error: 'Empty message' });
+    return jsonError(res, 400, 'empty');
   }
 
   if (lastMessage.content.length > MAX_MESSAGE_LENGTH) {
-    return res.status(400).json({ error: 'Message too long' });
+    return jsonError(res, 400, 'tooLong');
   }
 
   const sessionId = normalizeSessionId(rawSessionId);
@@ -230,24 +231,37 @@ Conversation limit reached: "We've covered a lot of ground! For anything further
 KNOWLEDGE BASE:
 ${knowledgeBase}`;
 
-    const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`,
-      {
+    const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`;
+    const geminiBody = JSON.stringify({
+      systemInstruction: { parts: [{ text: systemPrompt }] },
+      contents: messages.map(m => ({
+        role: m.role === 'assistant' ? 'model' : 'user',
+        parts: [{ text: m.content }],
+      })),
+    });
+
+    let response;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      response = await fetch(geminiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: systemPrompt }] },
-          contents: messages.map(m => ({
-            role: m.role === 'assistant' ? 'model' : 'user',
-            parts: [{ text: m.content }]
-          }))
-        })
-      }
-    );
+        body: geminiBody,
+      });
 
-    if (!response.ok) {
-      console.error('Gemini API error:', response.status, await response.text());
-      return res.status(500).json({ error: 'API Error' });
+      if (response.ok) break;
+
+      const retryable = [429, 502, 503, 504].includes(response.status);
+      if (attempt === 0 && retryable) {
+        console.warn('Gemini API retry after status:', response.status);
+        await new Promise((r) => setTimeout(r, 1500));
+        continue;
+      }
+
+      const errBody = await response.text();
+      console.error('Gemini API error:', response.status, errBody);
+      const message = messageForGeminiStatus(response.status);
+      const code = response.status === 429 || response.status === 503 ? 'busy' : 'unavailable';
+      return res.status(503).json({ error: code, message });
     }
 
     const data = await response.json();
@@ -274,6 +288,6 @@ ${knowledgeBase}`;
     return res.status(200).json({ reply });
   } catch (err) {
     console.error('Server error:', err);
-    return res.status(500).json({ error: 'Server Error' });
+    return jsonError(res, 500, 'unavailable');
   }
 }

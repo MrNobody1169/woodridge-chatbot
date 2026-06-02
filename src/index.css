@@ -1,3 +1,79 @@
 body {
   margin: 0;
 }
+
+.woodridge-widget-root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.woodridge-launcher {
+  position: fixed;
+  z-index: 9998;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: 56px;
+  height: 56px;
+  background: #dd952d;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(221, 149, 45, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.woodridge-launcher--hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.woodridge-panel {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: white;
+  border: 2px solid #dd952d;
+  box-shadow: 0 10px 40px rgba(221, 149, 45, 0.25);
+}
+
+.woodridge-panel--desktop {
+  right: max(24px, env(safe-area-inset-right));
+  bottom: 100px;
+  width: 360px;
+  height: 500px;
+  max-height: calc(100dvh - 120px);
+  border-radius: 16px;
+}
+
+.woodridge-panel--mobile {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: 100dvh;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.woodridge-chat-scroll {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.woodridge-input {
+  font-size: 16px;
+}
+
+@media (min-width: 640px) {
+  .woodridge-input {
+    font-size: 14px;
+  }
+}

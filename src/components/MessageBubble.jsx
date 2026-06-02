@@ -97,6 +97,8 @@ export default function MessageBubble({ message }) {
     return result;
   };
 
+  const isNotice = message.isNotice;
+
   return (
     <div style={{ 
       display: 'flex', 
@@ -104,20 +106,21 @@ export default function MessageBubble({ message }) {
       marginBottom: '8px'
     }}>
       <div style={{
-        maxWidth: '85%', 
-        padding: '14px 16px',
+        maxWidth: '92%',
+        padding: '12px 14px',
         borderRadius: isUser ? '18px 18px 4px 18px' : '18px 18px 18px 4px',
-        background: isUser ? '#dd952d' : '#ffffff',
+        background: isUser ? '#dd952d' : isNotice ? '#fef3e6' : '#ffffff',
         color: isUser ? '#ffffff' : '#433205',
-        fontSize: '13px', 
+        fontSize: '14px',
         fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
-        lineHeight: '1.6',
+        lineHeight: '1.55',
         whiteSpace: isUser ? 'pre-line' : 'normal',
+        wordBreak: 'break-word',
         boxShadow: isUser ? '0 2px 8px rgba(221, 149, 45, 0.2)' : '0 1px 3px rgba(67, 50, 5, 0.1)',
         letterSpacing: '0.2px',
-        border: isUser ? 'none' : '1px solid #dd952d'
+        border: isUser ? 'none' : isNotice ? '1px solid #e8c99a' : '1px solid #dd952d',
       }}>
-        {isUser ? message.content : formatMessage(message.content)}
+        {isUser || isNotice ? message.content : formatMessage(message.content)}
       </div>
     </div>
   );

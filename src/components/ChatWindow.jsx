@@ -9,15 +9,16 @@ export default function ChatWindow({ messages, loading }) {
   }, [messages, loading]);
 
   return (
-    <div style={{
-      flex: 1, 
-      overflowY: 'auto',
-      padding: '20px 16px', 
-      display: 'flex',
-      flexDirection: 'column', 
-      gap: '14px',
-      background: '#faf8f5'
-    }}>
+    <div
+      className="woodridge-chat-scroll"
+      style={{
+        padding: '16px 12px',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '12px',
+        background: '#faf8f5',
+      }}
+    >
       {messages.map((msg, i) => (
         <MessageBubble key={i} message={msg} />
       ))}
