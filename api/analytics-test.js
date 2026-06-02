@@ -8,8 +8,18 @@ export default async function handler(req, res) {
   const expectedSecret = process.env.ANALYTICS_TEST_SECRET?.trim();
   const providedSecret = typeof req.query.secret === 'string' ? req.query.secret : '';
 
-  if (!expectedSecret || providedSecret !== expectedSecret) {
-    return res.status(403).json({ error: 'Forbidden' });
+  if (!expectedSecret) {
+    return res.status(503).json({
+      error: 'ANALYTICS_TEST_SECRET is not set on Vercel',
+      hint: 'Add ANALYTICS_TEST_SECRET in Vercel env vars, redeploy, then open /api/analytics-test?secret=YOUR_VALUE',
+    });
+  }
+
+  if (providedSecret !== expectedSecret) {
+    return res.status(403).json({
+      error: 'Wrong secret',
+      hint: 'The ?secret= value in the URL must exactly match ANALYTICS_TEST_SECRET on Vercel',
+    });
   }
 
   const status = getAnalyticsConfigStatus();
