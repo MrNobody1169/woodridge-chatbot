@@ -3,6 +3,20 @@ import ChatWindow from './components/ChatWindow';
 import InputBar from './components/InputBar';
 
 const MAX_MESSAGES = 25;
+const SESSION_STORAGE_KEY = 'woodridge_chat_session_id';
+
+function getSessionId() {
+  try {
+    let id = sessionStorage.getItem(SESSION_STORAGE_KEY);
+    if (!id) {
+      id = crypto.randomUUID();
+      sessionStorage.setItem(SESSION_STORAGE_KEY, id);
+    }
+    return id;
+  } catch {
+    return crypto.randomUUID();
+  }
+}
 
 export default function App() {
   const [messages, setMessages] = useState([
@@ -28,7 +42,7 @@ export default function App() {
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: updatedMessages })
+        body: JSON.stringify({ messages: updatedMessages, sessionId: getSessionId() })
       });
       const data = await res.json();
       if (data.error) {

@@ -1,5 +1,6 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
 
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
@@ -61,7 +62,7 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   // Input validation
-  const { messages } = req.body;
+  const { messages, sessionId: rawSessionId } = req.body;
 
   if (!Array.isArray(messages) || messages.length === 0) {
     return res.status(400).json({ error: 'Invalid request' });
@@ -79,6 +80,18 @@ export default async function handler(req, res) {
   if (lastMessage.content.length > MAX_MESSAGE_LENGTH) {
     return res.status(400).json({ error: 'Message too long' });
   }
+
+  const sessionId = normalizeSessionId(rawSessionId);
+  const logOrigin = origin || 'direct';
+
+  logQuestionToSheet({
+    timestamp: new Date().toISOString(),
+    sessionId,
+    question: lastMessage.content.trim(),
+    origin: logOrigin,
+  }).catch((err) => {
+    console.error('Analytics logging failed:', err.message);
+  });
 
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
