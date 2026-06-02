@@ -84,14 +84,16 @@ export default async function handler(req, res) {
   const sessionId = normalizeSessionId(rawSessionId);
   const logOrigin = origin || 'direct';
 
-  logQuestionToSheet({
-    timestamp: new Date().toISOString(),
-    sessionId,
-    question: lastMessage.content.trim(),
-    origin: logOrigin,
-  }).catch((err) => {
-    console.error('Analytics logging failed:', err.message);
-  });
+  try {
+    await logQuestionToSheet({
+      timestamp: new Date().toISOString(),
+      sessionId,
+      question: lastMessage.content.trim(),
+      origin: logOrigin,
+    });
+  } catch (err) {
+    console.error('[Analytics] Logging failed:', err.message, err.stack);
+  }
 
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');

@@ -10,26 +10,59 @@ export function normalizeSessionId(sessionId) {
   return 'unknown';
 }
 
+function parseServiceAccountCredentials() {
+  const json = process.env.GOOGLE_SERVICE_ACCOUNT_JSON?.trim();
+  if (json) {
+    try {
+      const credentials = JSON.parse(json);
+      if (credentials.private_key) {
+        credentials.private_key = credentials.private_key.replace(/\\n/g, '\n');
+      }
+      return credentials;
+    } catch (err) {
+      console.error('[Analytics] GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON:', err.message);
+      return null;
+    }
+  }
+
+  const clientEmail = process.env.GOOGLE_CLIENT_EMAIL?.trim();
+  const privateKey = process.env.GOOGLE_PRIVATE_KEY?.trim();
+  if (clientEmail && privateKey) {
+    return {
+      client_email: clientEmail,
+      private_key: privateKey.replace(/\\n/g, '\n'),
+    };
+  }
+
+  return null;
+}
+
+export function getAnalyticsConfigStatus() {
+  const spreadsheetId = process.env.GOOGLE_SHEETS_SPREADSHEET_ID?.trim();
+  const credentials = parseServiceAccountCredentials();
+  const sheetName = process.env.GOOGLE_SHEETS_TAB_NAME?.trim() || 'Sheet1';
+
+  return {
+    spreadsheetIdSet: Boolean(spreadsheetId),
+    credentialsSet: Boolean(credentials),
+    sheetName,
+    ready: Boolean(spreadsheetId && credentials),
+  };
+}
+
 /**
  * Append one question row to Google Sheets. No-op if env vars are missing.
  * @param {{ timestamp: string, sessionId: string, question: string, origin: string }} row
  */
 export async function logQuestionToSheet({ timestamp, sessionId, question, origin }) {
-  const spreadsheetId = process.env.GOOGLE_SHEETS_SPREADSHEET_ID;
-  const serviceAccountJson = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
-  const sheetName = process.env.GOOGLE_SHEETS_TAB_NAME || 'Sheet1';
+  const spreadsheetId = process.env.GOOGLE_SHEETS_SPREADSHEET_ID?.trim();
+  const sheetName = process.env.GOOGLE_SHEETS_TAB_NAME?.trim() || 'Sheet1';
+  const credentials = parseServiceAccountCredentials();
 
-  if (!spreadsheetId || !serviceAccountJson) {
-    console.warn('Analytics skipped: GOOGLE_SHEETS_SPREADSHEET_ID or GOOGLE_SERVICE_ACCOUNT_JSON not set');
-    return;
-  }
-
-  let credentials;
-  try {
-    credentials = JSON.parse(serviceAccountJson);
-  } catch {
-    console.error('Analytics failed: GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON');
-    return;
+  if (!spreadsheetId || !credentials) {
+    const status = getAnalyticsConfigStatus();
+    console.warn('[Analytics] Skipped — not configured:', status);
+    return { ok: false, reason: 'not_configured', status };
   }
 
   const auth = new google.auth.GoogleAuth({
@@ -48,4 +81,7 @@ export async function logQuestionToSheet({ timestamp, sessionId, question, origi
       values: [[timestamp, sessionId, question, origin]],
     },
   });
+
+  console.log('[Analytics] Row logged to sheet:', sheetName);
+  return { ok: true };
 }
