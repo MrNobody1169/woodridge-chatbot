@@ -36,8 +36,12 @@ export default async function handler(req, res) {
     const result = await logQuestionToSheet({
       timestamp: new Date().toISOString(),
       sessionId: '00000000-0000-0000-0000-000000000001',
+      messageNumber: 1,
       question: 'Analytics test row — safe to delete',
+      reply: 'Test reply — safe to delete',
       origin: 'analytics-test',
+      topic: 'general',
+      kbGap: false,
     });
 
     return res.status(200).json({

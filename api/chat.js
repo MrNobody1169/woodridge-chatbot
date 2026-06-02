@@ -1,5 +1,6 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { classifyTopic, detectKbGap } from './lib/analyticsHelpers.js';
 import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
 
 const ALLOWED_ORIGINS = [
@@ -83,17 +84,10 @@ export default async function handler(req, res) {
 
   const sessionId = normalizeSessionId(rawSessionId);
   const logOrigin = origin || 'direct';
-
-  try {
-    await logQuestionToSheet({
-      timestamp: new Date().toISOString(),
-      sessionId,
-      question: lastMessage.content.trim(),
-      origin: logOrigin,
-    });
-  } catch (err) {
-    console.error('[Analytics] Logging failed:', err.message, err.stack);
-  }
+  const messageNumber = messages.filter((m) => m.role === 'user').length;
+  const userQuestions = messages
+    .filter((m) => m.role === 'user')
+    .map((m) => m.content.trim());
 
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
@@ -224,6 +218,25 @@ ${knowledgeBase}`;
 
     const data = await response.json();
     const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || 'I am processing your request.';
+
+    const topic = classifyTopic(lastMessage.content.trim(), userQuestions);
+    const kbGap = detectKbGap(reply);
+
+    try {
+      await logQuestionToSheet({
+        timestamp: new Date().toISOString(),
+        sessionId,
+        messageNumber,
+        question: lastMessage.content.trim(),
+        reply,
+        origin: logOrigin,
+        topic,
+        kbGap,
+      });
+    } catch (err) {
+      console.error('[Analytics] Logging failed:', err.message, err.stack);
+    }
+
     return res.status(200).json({ reply });
   } catch (err) {
     console.error('Server error:', err);

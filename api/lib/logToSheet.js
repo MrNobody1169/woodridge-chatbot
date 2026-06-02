@@ -1,4 +1,5 @@
 import { google } from 'googleapis';
+import { truncateForSheet } from './analyticsHelpers.js';
 
 /** @param {string | undefined} sessionId */
 export function normalizeSessionId(sessionId) {
@@ -51,10 +52,28 @@ export function getAnalyticsConfigStatus() {
 }
 
 /**
- * Append one question row to Google Sheets. No-op if env vars are missing.
- * @param {{ timestamp: string, sessionId: string, question: string, origin: string }} row
+ * Append one chat exchange row to Google Sheets.
+ * @param {{
+ *   timestamp: string,
+ *   sessionId: string,
+ *   messageNumber: number,
+ *   question: string,
+ *   reply: string,
+ *   origin: string,
+ *   topic: string,
+ *   kbGap: boolean,
+ * }} row
  */
-export async function logQuestionToSheet({ timestamp, sessionId, question, origin }) {
+export async function logQuestionToSheet({
+  timestamp,
+  sessionId,
+  messageNumber,
+  question,
+  reply,
+  origin,
+  topic,
+  kbGap,
+}) {
   const spreadsheetId = process.env.GOOGLE_SHEETS_SPREADSHEET_ID?.trim();
   const sheetName = process.env.GOOGLE_SHEETS_TAB_NAME?.trim() || 'Sheet1';
   const credentials = parseServiceAccountCredentials();
@@ -74,14 +93,23 @@ export async function logQuestionToSheet({ timestamp, sessionId, question, origi
 
   await sheets.spreadsheets.values.append({
     spreadsheetId,
-    range: `${sheetName}!A:D`,
+    range: `${sheetName}!A:H`,
     valueInputOption: 'RAW',
     insertDataOption: 'INSERT_ROWS',
     requestBody: {
-      values: [[timestamp, sessionId, question, origin]],
+      values: [[
+        timestamp,
+        sessionId,
+        messageNumber,
+        question,
+        truncateForSheet(reply),
+        origin,
+        topic,
+        kbGap ? 'yes' : 'no',
+      ]],
     },
   });
 
-  console.log('[Analytics] Row logged to sheet:', sheetName);
+  console.log('[Analytics] Row logged to sheet:', sheetName, { topic, kbGap });
   return { ok: true };
 }
