@@ -3,7 +3,7 @@ import ChatWindow from './components/ChatWindow';
 import InputBar from './components/InputBar';
 import PrivacyNote from './components/PrivacyNote';
 import useIsMobile from './hooks/useIsMobile';
-import { ASSISTANT_HEADER, ASSISTANT_NAME } from './constants/branding';
+import { ASSISTANT_HEADER, WELCOME_MESSAGE } from './constants/branding';
 import { CONNECTION_ERROR_MESSAGE, getAssistantErrorMessage } from './utils/chatErrors';
 
 const MAX_MESSAGES = 25;
@@ -27,8 +27,7 @@ export default function App() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      content:
-        `Hi! I'm the ${ASSISTANT_NAME}. Ask me anything about admissions, fees, boarding, or academics!`,
+      content: WELCOME_MESSAGE,
     },
   ]);
   const [input, setInput] = useState('');
@@ -91,7 +90,7 @@ export default function App() {
         onClick={() => setIsOpen(!isOpen)}
         className={`woodridge-launcher${isOpen && isMobile ? ' woodridge-launcher--hidden' : ''}`}
         title={`Chat with ${ASSISTANT_HEADER}`}
-        aria-label={isOpen ? 'Close chat' : `Open ${ASSISTANT_NAME}`}
+        aria-label={isOpen ? 'Close chat' : `Open ${ASSISTANT_HEADER}`}
       >
         <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white" aria-hidden>
           <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
@@ -113,8 +112,7 @@ export default function App() {
               color: 'white',
               padding: isMobile ? '10px 14px' : '8px 20px',
               fontWeight: 'bold',
-              fontSize: isMobile ? '12px' : '13px',
-              lineHeight: 1.25,
+              fontSize: isMobile ? '15px' : '16px',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
@@ -144,7 +142,7 @@ export default function App() {
                   style={{ width: '95%', height: '95%', objectFit: 'contain' }}
                 />
               </div>
-              <span style={{ lineHeight: 1.25 }}>{ASSISTANT_HEADER}</span>
+              <span>{ASSISTANT_HEADER}</span>
             </div>
             <button
               type="button"
