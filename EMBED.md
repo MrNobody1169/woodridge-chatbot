@@ -1,4 +1,4 @@
-# Woodridge Assistant — embed on woodridge.co.za
+# Woodridge College and Preparatory School assistant — embed on woodridge.co.za
 
 ## Production URL
 
@@ -28,7 +28,7 @@ If your CMS only allows an HTML block:
 <iframe
   id="woodridge-chat-embed"
   src="https://woodridge-chat.vercel.app/"
-  title="Woodridge Assistant"
+  title="Woodridge College and Preparatory School assistant"
   style="position:fixed;bottom:0;right:0;width:min(400px,100vw);height:min(680px,100dvh);border:none;z-index:99999;"
   loading="lazy"
 ></iframe>
@@ -42,7 +42,7 @@ Option A handles mobile layout automatically; Option B is fine for quick tests.
 
 Near the footer or on your contact page:
 
-> Conversations with the Woodridge Assistant may be logged anonymously to help us improve our service. No personal details are required to use the chat.
+> Conversations with the Woodridge College and Preparatory School assistant may be logged anonymously to help us improve our service. No personal details are required to use the chat.
 
 ---
 

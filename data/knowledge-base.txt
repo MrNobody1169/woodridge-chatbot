@@ -1,5 +1,5 @@
 WOODRIDGE COLLEGE & PREPARATORY — MASTER AI ASSISTANT KNOWLEDGE BASE
-Last updated: May 2026
+Last updated: June 2026
 Source: woodridge.co.za, parent portals, and official school documents
 
 === ABOUT WOODRIDGE COLLEGE & PREPARATORY ===
@@ -296,6 +296,10 @@ A full support team operates permanently on the campus grounds: Remedial Therapi
 ACADEMIC STRATEGY & CREDENTIALING:
 Woodridge College aligns explicitly with the Independent Examinations Board (IEB) curriculum track. The final National Senior Certificate exams are independently set, moderated, and verified by Umalusi, making the credential recognized by global tertiary institutions (including Ivy League and Oxbridge) without requiring A-level conversion certificates. Extra help is offered via afternoon subject clinics and small-group academic workshops.
 
+DAILY ACADEMIC SCHEDULE:
+- The College academic school day ends at 13:55 (Monday to Friday).
+- Afternoon subject clinics, extramural sport training, and other scheduled after-school activities take place after the academic day concludes.
+
 FUTURE REGISTRATION TRACK COHORTS:
 Academic groupings map to specific high school graduation targets: Grade 8 (Matric 2030), Grade 9 (Matric 2029), Grade 10 (Matric 2028), and Grade 11 (Matric 2027).
 
@@ -521,7 +525,7 @@ To foster an engaged learning environment and minimize digital distractions. The
 
 DAILY PROCEDURES:
 Every morning during Form Class, students are required to turn off their cellphones and lock them securely inside their personally assigned Yondr pouches. Students retain physical possession of their locked pouches throughout the day, but they cannot access their phones. 
-Pouches may only be opened after the academic day is concluded. Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
+Pouches may only be opened after the academic day is concluded (College: last academic period ends at 13:55). Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
 
 EMERGENCY COMMUNICATIONS
 If a parent needs to reach their child urgently during the school day, they must not attempt to call or text the student's phone. Instead, contact the main school reception desk directly, and a message will be conveyed to the student immediately. 

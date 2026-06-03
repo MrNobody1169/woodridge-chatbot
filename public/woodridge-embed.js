@@ -1,5 +1,5 @@
 /**
- * Woodridge Assistant — embed loader
+ * Woodridge College and Preparatory School assistant — embed loader
  * Add to woodridge.co.za before </body>:
  * <script src="https://woodridge-chat.vercel.app/woodridge-embed.js" async></script>
  */
@@ -11,7 +11,7 @@
 
   var iframe = doc.createElement('iframe');
   iframe.id = IFRAME_ID;
-  iframe.title = 'Woodridge Assistant';
+  iframe.title = 'Woodridge College and Preparatory School assistant';
   iframe.src = CHAT_URL;
   iframe.setAttribute('allow', 'clipboard-write');
   iframe.setAttribute('loading', 'lazy');
