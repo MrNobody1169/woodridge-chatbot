@@ -50,10 +50,35 @@ HISTORY:
 - Co-Education: While initially intended as a boys' school, daughters of staff and neighbours were historically allowed to attend up to Standard 3. Following increasing parent requests, the official policy changed; the first official girls were accepted and matriculated in 1980. Today, girls make up nearly half of the total enrolment.
 - Early 1990s: The school introduced the "day scholar" option. Today, about 300 pupils are bussed daily from Gqeberha, Kariega, Jeffreys Bay, Hankey, St Francis, and other locations.
 - Milestones: The Prep celebrated its 75th anniversary in 2011, and the College celebrated its 50th anniversary in 2016. Enrolment across both schools has grown to nearly 800 pupils.
+- 2017: A fire devastated much of the campus. The school was rebuilt with purpose, providing modern and sustainable infrastructure. Recovery and ongoing campus upgrades continue to be supported in part through the Woodridge Foundation.
 
 GOVERNANCE: Woodridge is governed as an independent school under the Woodridge Trust, in line with national and international practice for independent schools.
 YEARBOOK: Download the 2024 yearbook at:
 https://www.woodridge.co.za/assets/School%20yearbook/Woodridge%20Yearbook%202024-web%20version%20singlepages(1).pdf
+
+VIRTUAL TOUR:
+Explore the campus online at: https://www.woodridge.co.za/virtual-tour (interactive tour; requires a web browser with JavaScript enabled).
+
+=== OLD WOODRIDGEAN ASSOCIATION (ALUMNI) ===
+
+The Old Woodridgean Association (OWA) connects former pupils with each other and with the school. Roots trace to 1958; the OWA was officially inaugurated in June 1970 under chairman Ronnie Paxton.
+- Purpose: Reconnect with classmates, stay linked to Woodridge life, and support fundraising and campus maintenance or enhancement projects.
+- Premier 500 Club: The OWA's main fundraising initiative — members stand a chance of winning cash prizes throughout the year.
+- Register or update your details: https://woodridge.devman.co.za/devman/web/findme/
+- OWA website: https://oldwoodridgean.co.za/
+- Contact: Natasha Reid | natasha.reid@woodridge.co.za (include your name, years in and out of Woodridge, and current email address for any OWA enquiry).
+
+=== WOODRIDGE FOUNDATION ===
+
+The Woodridge Foundation is a separate non-profit company (NPC) and Public Benefit Organisation (PBO). Woodridge College & Preparatory School is its sole beneficiary. It is governed by a Board of Directors comprising independent alumni and ex officio representatives of the Woodridge Trust and the Old Woodridgean Association.
+- Mission: Keep a Woodridge education accessible through bursary and social support, and fund infrastructure and the outdoor "experience" that defines the school.
+- Fundraising target: R70 million by 2036, coinciding with the Prep centenary (founded 1936) and the school's 100th anniversary celebrations.
+- Focus areas: Bursary and accessibility fund | Post-2017 campus rebuild and ongoing infrastructure | Centenary Endowment Fund (long-term fund toward 2036) | Outdoor education and character-building programmes.
+- Section 18A tax certificates are available on request for qualifying donations.
+- Donate to the bursary programme: https://www.woodridge.co.za/foundation-bursary-fund
+- Contact the Foundation team: https://www.woodridge.co.za/get-in-touch-woodridge-foundation
+- Woolworths MyDifference: Parents, staff, alumni, and friends can nominate Woodridge as a loyalty cause at no cost via the Woolworths app (MySchool/MyVillage/MyPlanet successor programme).
+- Fideliter Trust: A separate UK-registered charity (England & Wales) supporting Woodridge and the surrounding community; operates independently under UK charity law. Donations available via the Foundation bursary page.
 
 === SCHOOL STRUCTURE ===
 
@@ -231,6 +256,10 @@ TERM 3:
 IEB NATIONAL MATRIC EXAMS SCHEDULE: Oct 15 – Nov 28.
 *Important Notice:* Boarding facilities are completely shut down over mid-term breaks; all boarding houses close.
 
+OFFICIAL CALENDAR PDFS (woodridge.co.za):
+- Combined College & Prep term dates 2026–2027: https://www.woodridge.co.za/assets/admissions/2027%20updates/Woodridge-College-and-Prep-Term-dates-2026-2027-combined.pdf
+- Prep Term 2 calendar 2026: https://www.woodridge.co.za/assets/Calendar/Prep_Term_2_Calendar_2026_.pdf
+
 === PRE-PRIMARY SCHOOL MODULE ===
 
 The Pre-Primary program centers on nature-based play, emotional well-being as a launchpad for knowledge, and developing a growth mindset.
@@ -266,9 +295,15 @@ The Prep school functions on a two-semester model (Semester 1: January to June; 
 FOUNDATION PHASE (GRADES 1–3):
 Emphasizes foundational core competencies across reading, writing, listening, speaking, spelling, and mathematics. Applies a thematic cross-curricular framework delivered via specialist subject teachers for ICT, Art, Xhosa, Music, Library, Drama, and Physical Education.
 Homework is kept lightweight and stress-free, focusing primarily on reading and minimal consolidated numeracy sheets to encourage active parent engagement.
+- Grade 1 & 2 daily rhythm: Sport 12:30–13:30, then classroom lessons until 15:00.
+- Grade 3 daily rhythm: Core academic day ends 13:30, then compulsory sport until 15:00.
 
 INTERSEN PHASE (GRADES 4–7):
 Academic core vectors tighten systematically around advanced English and Mathematics. Instruction utilizes thematic and inquiry-based workflows designed to provoke critical analysis, innovative problem solving, and targeted oral and research assignments.
+- Core academic day ends 13:30.
+- 14:00: Sport and extramural activities.
+- 15:15: Play time and early-afternoon departures.
+- 16:45: Standard day-scholar bus departures (select routes depart 15:15–15:30).
 
 CODING & ROBOTICS ECOSYSTEM:
 A mandatory 1-hour weekly lesson slot provided for Grades 3 to 7 inside a specialized, laptop-equipped Robotics Lab. Utilizing the Resolute Education program, the curriculum maps out a project-based, CAPS-aligned path spanning structural mechanics up to advanced software command paths. 
@@ -297,8 +332,10 @@ ACADEMIC STRATEGY & CREDENTIALING:
 Woodridge College aligns explicitly with the Independent Examinations Board (IEB) curriculum track. The final National Senior Certificate exams are independently set, moderated, and verified by Umalusi, making the credential recognized by global tertiary institutions (including Ivy League and Oxbridge) without requiring A-level conversion certificates. Extra help is offered via afternoon subject clinics and small-group academic workshops.
 
 DAILY ACADEMIC SCHEDULE:
-- The College academic school day ends at 13:55 (Monday to Friday).
-- Afternoon subject clinics, extramural sport training, and other scheduled after-school activities take place after the academic day concludes.
+- Core academic classes end at 13:55 (Monday to Friday); students are dismissed for lunch.
+- 14:20: Academic clinics (subject support and extra help).
+- 15:00: Compulsory sport and extramural practices.
+- 16:30: Afternoon activities conclude — free time for boarders; final day-scholar departures.
 
 FUTURE REGISTRATION TRACK COHORTS:
 Academic groupings map to specific high school graduation targets: Grade 8 (Matric 2030), Grade 9 (Matric 2029), Grade 10 (Matric 2028), and Grade 11 (Matric 2027).
@@ -363,6 +400,9 @@ ON-CAMPUS CLINICAL THERAPISTS REGISTRY:
 - Play Therapist: Cherin van Heerden.
 
 === CAMPUS SPORTS, THE ARTS, & OUTDOOR EDUCATION ===
+
+COLLEGE FIXTURES & FESTIVALS:
+Full fixture and festival schedules are published in the official PDF: https://www.woodridge.co.za/assets/Sports/Woodridge-College-Fixtures-Festivals-2026-combined-updated.pdf
 
 EXTRAMURAL SPORT TIMETABLE STRUCTURE:
 Extramural sports training schedules operate Monday to Thursday afternoons. Friday afternoons and weekends are explicitly set aside for league fixtures, matches, and regional derbies.
@@ -429,7 +469,13 @@ TRANSIT ROUTING STATIONS & PICK-UP HUBS:
 - St Francis Bay: Municipal Buildings, Assisi Drive
 - Cape St Francis: Public Tennis Courts situated on Da Gama Road
 
+EARLY BUS OPTIONS (PRE-PRIMARY & FOUNDATION PHASE):
+Early morning bus departures are available on request for Pre-Primary and Foundation Phase pupils. Contact Lizaan Stamos, Preparatory Receptionist: 041 492 0006 | lizaan.stamos@woodridge.co.za
+
 === CAMPUS FACILITIES ===
+
+CAMPUS MAP:
+Download the official school map at: https://www.woodridge.co.za/assets/general/SCHOOL%20MAP%202025%20update.pdf
 
 DINING HALL COMMISSARY:
 A modern, 477m² architectural facility containing a 420-seat layout. It features an iconic arched viewing window oriented eastward to capture sunrise views over the estate. Full nutritional catering plans are managed for on-site boarders. Access the rotating weekly menus via: www.woodridge.co.za/content/dining-hall-menu.
@@ -521,18 +567,34 @@ A comprehensive retail hub located adjacent to the finance/accounts department. 
 
 === POLICY: CELLPHONE AND ELECTRONIC DEVICES ===
 
-To foster an engaged learning environment and minimize digital distractions. The school utilizes the Yondr pouch system to secure student devices during academic hours.
+SCOPE:
+The Yondr pouch system applies to Woodridge College only (Grades 8–12). Pre-Primary and Preparatory School pupils do not use Yondr pouches.
 
-DAILY PROCEDURES:
-Every morning during Form Class, students are required to turn off their cellphones and lock them securely inside their personally assigned Yondr pouches. Students retain physical possession of their locked pouches throughout the day, but they cannot access their phones. 
-Pouches may only be opened after the academic day is concluded (College: last academic period ends at 13:55). Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
+COLLEGE YONDR PROCEDURES:
+To foster an engaged learning environment and minimize digital distractions, College students secure their devices in personally assigned Yondr pouches during academic hours.
 
-EMERGENCY COMMUNICATIONS
-If a parent needs to reach their child urgently during the school day, they must not attempt to call or text the student's phone. Instead, contact the main school reception desk directly, and a message will be conveyed to the student immediately. 
-If a student needs to contact a parent during the day for an urgent matter, they can request permission from a teacher or head of house to open their pouch or use a school landline.
+DAILY PROCEDURES (COLLEGE):
+Every morning during Form Class, College students are required to turn off their cellphones and lock them securely inside their Yondr pouches. Students retain physical possession of their locked pouches throughout the day, but they cannot access their phones.
+Pouches may only be opened after the academic day is concluded (13:55). Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
 
-VIOLATION ENFORCEMENT:
+EMERGENCY COMMUNICATIONS (COLLEGE):
+If a parent needs to reach their College child urgently during the school day, they must not attempt to call or text the student's phone. Instead, contact College reception (041 492 0005) directly, and a message will be conveyed to the student immediately.
+If a College student needs to contact a parent during the day for an urgent matter, they can request permission from a teacher or head of house to open their pouch or use a school landline.
+
+VIOLATION ENFORCEMENT (COLLEGE):
 Any phone found unlocked, visible, or in use during school hours without explicit, specialized teacher permission will be addressed immediately under the school's standard disciplinary procedures.
+
+=== THE GUARDIAN — SAFEGUARDING PARTNERSHIP ===
+
+Woodridge has partnered with The Guardian to proactively safeguard pupils and staff. The Guardian is the preferred safeguarding partner to several sporting federations and schools in South Africa, as well as Olympic and Paralympic teams.
+- Website and reporting hub: https://www.woodridge.co.za/the-guardian
+- The Guardian supports: adherence to the school's Safeguarding Policy and Procedures Manual; appointment and training of Designated Safeguarding Officers (DSO); an anonymous reporting app for pupils, parents, and staff; safeguarding awareness certification for staff, coaches, and volunteers.
+- Anonymous reporting app: Download from the Apple App Store or Google Play Store. Use it to report concerns you cannot raise openly, including serious safety worries about a friend.
+- How reports are handled: The Guardian alerts the school's Designated Safeguarding Officer, who launches an investigation.
+- Anonymity: The app does not share the reporter's contact details by default. Identity may only be obtained if a crime was committed, someone's life is in danger, or a court orders disclosure — and is then treated as highly confidential.
+- False reports or pranks are taken very seriously and can be traced if found to be untrue.
+- Safeguarding policy aims: All harassment and abuse is unacceptable; anyone who witnesses or experiences it can report without fear of retaliation; incidents are responded to coherently on or off campus; prevention measures are in place; recruitment processes aim to prevent unsuitable staff or volunteers.
+
 === STRATEGIC TRANSFORMATION, DIVERSITY & SAFEGUARDING POLICIES ===
 - Institutional Mandate: The school explicitly recognizes its community reflects the diverse nature of South Africa, committing to a strategic journey of equity, mutual respect, open dialogue, and high-belonging.
 - The Transformation and Diversity Committee Governance: A formal inter-departmental oversight body tasked with driving structural diversity programs, executing the Transformation Plan, and enforcing the Transformation and Diversity Policy alongside the Statement of Intent (which is explicitly anchored in the spirit of South Africa’s Constitution).
