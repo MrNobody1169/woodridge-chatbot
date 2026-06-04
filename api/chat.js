@@ -2,6 +2,11 @@ import { readFileSync } from 'fs';
 import { join } from 'path';
 import { ASSISTANT_NAME, SCHOOL_NAME } from './lib/branding.js';
 import { classifyTopic, detectKbGap } from './lib/analyticsHelpers.js';
+import {
+  formatFixturesForPrompt,
+  getLiveFixtures,
+  looksLikeFixtureQuestion,
+} from './lib/fetchFixtures.js';
 import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
 import { jsonError, messageForGeminiStatus } from './lib/userFacingErrors.js';
 
@@ -85,7 +90,11 @@ export default async function handler(req, res) {
   }
 
   const sessionId = normalizeSessionId(rawSessionId);
-  const logOrigin = origin || 'direct';
+  const pageSource =
+    typeof req.body?.pageSource === 'string' && req.body.pageSource.trim()
+      ? req.body.pageSource.trim().slice(0, 300)
+      : null;
+  const logOrigin = pageSource || origin || 'direct';
   const messageNumber = messages.filter((m) => m.role === 'user').length;
   const userQuestions = messages
     .filter((m) => m.role === 'user')
@@ -94,6 +103,11 @@ export default async function handler(req, res) {
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
     const knowledgeBase = readFileSync(filePath, 'utf-8');
+
+    const latestUserMessage = lastMessage.content.trim();
+    const isFixtureQuestion = looksLikeFixtureQuestion(latestUserMessage);
+    const liveFixtures = isFixtureQuestion ? await getLiveFixtures() : null;
+    const fixturesBlock = isFixtureQuestion ? formatFixturesForPrompt(liveFixtures) : '';
 
     const systemPrompt = `You are the official AI assistant for ${SCHOOL_NAME} in the Eastern Cape, South Africa. Your name is the ${ASSISTANT_NAME}.
 
@@ -123,8 +137,10 @@ WOODRIDGE-SPECIFIC (knowledge base ONLY — never use general knowledge):
 - School policies, contracts, codes of conduct, and official procedures
 - Anything about what Woodridge offers, requires, or decides as a school
 
+WEEKEND FIXTURE EXCEPTION: When a LIVE WEEKEND FIXTURES section is included below, use it together with the knowledge base for home derby / this-weekend fixture questions. Do not invent match times or team lists beyond what that section provides.
+
 For Woodridge-specific questions:
-- Only answer using information explicitly in the knowledge base.
+- Only answer using information explicitly in the knowledge base (and the LIVE WEEKEND FIXTURES section when present).
 - Never guess, estimate, or fabricate.
 - If the answer isn't in the knowledge base, say so and direct them to the right contact from the knowledge base.
 - If a user contradicts the knowledge base, politely stand by it and suggest they confirm with the school.
@@ -142,7 +158,7 @@ Examples where general knowledge is allowed:
 - Basic rules or formats for sports Woodridge offers (rugby, hockey, cricket, etc.) when the KB does not state them.
 
 Examples where general knowledge is NOT allowed (use knowledge base or refer):
-- Woodridge fees, teams, coaches, fixtures, or squad sizes
+- Woodridge fees, teams, coaches, fixtures, or squad sizes (except when LIVE WEEKEND FIXTURES section is present for home derby questions)
 - Whether Woodridge allows or requires something
 - Medical, legal, or safeguarding advice beyond KB + referrals
 - Other schools, rankings, or comparisons
@@ -207,6 +223,14 @@ SPECIFIC TEACHER ENQUIRIES: Direct to reception. College: 041 492 0005 | Prep: 0
 
 FOREIGN NATIONALS: Be thorough. Key points: valid SA study visa mandatory before first day, international medical insurance required, certified passport needed for application. Direct to Melanie Darlow for the full process.
 
+SPORTS FIXTURES (weekend / derby / home matches):
+- When LIVE WEEKEND FIXTURES section is present: use it first for opponent, date, and visitor info (tuck shop, coffee shop, etc.).
+- Always include the derby-days page URL: https://www.woodridge.co.za/woodridge-college-prep-derby-days
+- Include the timetable image URL for full match times and teams when available.
+- Do not invent kick-off times, fields, or team lists — direct users to the timetable image for those details.
+- If LIVE WEEKEND FIXTURES is empty or missing: link to the derby-days page and sports contacts from the knowledge base (yaldren.vickery@woodridge.co.za, nash.dondashe@woodridge.co.za, 041 492 2411/6).
+- For full-season or away fixtures, use the PDF link in the knowledge base.
+
 == HARD RESTRICTIONS ==
 1. Never fabricate information — fees, dates, names, contacts, policies.
 2. Never give legal advice. Direct to Finance or suggest independent legal counsel.
@@ -229,7 +253,7 @@ User distressed: "I can hear this is a difficult situation. Please reach out to 
 
 Conversation limit reached: "We've covered a lot of ground! For anything further, the team at Woodridge will be happy to help — call 041 492 0005 or email marketing@woodridge.co.za."
 
-KNOWLEDGE BASE:
+${fixturesBlock ? `${fixturesBlock}\n\n` : ''}KNOWLEDGE BASE:
 ${knowledgeBase}`;
 
     const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`;

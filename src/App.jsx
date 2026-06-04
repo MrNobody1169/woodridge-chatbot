@@ -5,6 +5,7 @@ import PrivacyNote from './components/PrivacyNote';
 import useIsMobile from './hooks/useIsMobile';
 import { ASSISTANT_HEADER, WELCOME_MESSAGE } from './constants/branding';
 import { CONNECTION_ERROR_MESSAGE, getAssistantErrorMessage } from './utils/chatErrors';
+import { getPageSource } from './utils/pageSource';
 
 const MAX_MESSAGES = 25;
 const SESSION_STORAGE_KEY = 'woodridge_chat_session_id';
@@ -50,7 +51,11 @@ export default function App() {
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: updatedMessages, sessionId: getSessionId() }),
+        body: JSON.stringify({
+          messages: updatedMessages,
+          sessionId: getSessionId(),
+          pageSource: getPageSource(),
+        }),
       });
       const data = await res.json().catch(() => ({}));
 

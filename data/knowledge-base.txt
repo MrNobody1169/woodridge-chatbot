@@ -395,14 +395,21 @@ ON-CAMPUS CLINICAL THERAPISTS REGISTRY:
 - Pre-Primary & Prep Counselling Psychologist: Tamarin Jakins (Masters in Counselling Psychology, specializing in play therapy, childhood anxiety, mood disorders, and ADHD. Contact: 072 341 1094, 08:00–15:00).
 - College Counselling Psychologist: Julie du Toit.
 - College Educational Psychologist: Leah ter Bruggen.
+- Prep & College Librarian & Head of ECO Committee: Roslyn Pienaar.
 - External Speech Pathology Consultant: Kate Wittstock (071 250 9351).
 - External Occupational Therapist: Sher Christmas (072 535 9275).
 - Play Therapist: Cherin van Heerden.
 
 === CAMPUS SPORTS, THE ARTS, & OUTDOOR EDUCATION ===
 
-COLLEGE FIXTURES & FESTIVALS:
-Full fixture and festival schedules are published in the official PDF: https://www.woodridge.co.za/assets/Sports/Woodridge-College-Fixtures-Festivals-2026-combined-updated.pdf
+WEEKEND HOME FIXTURES (Prep & College):
+Published on the school's derby-days page when Woodridge hosts on home turf:
+https://www.woodridge.co.za/woodridge-college-prep-derby-days
+The assistant refreshes this page automatically for current opponent, date, and visitor info.
+
+FULL-SEASON FIXTURES & FESTIVALS (PDF):
+https://www.woodridge.co.za/assets/Sports/Woodridge-College-Fixtures-Festivals-2026-combined-updated.pdf
+Use for term-long schedules, away fixtures, and festivals — not for this weekend's home derby.
 
 EXTRAMURAL SPORT TIMETABLE STRUCTURE:
 Extramural sports training schedules operate Monday to Thursday afternoons. Friday afternoons and weekends are explicitly set aside for league fixtures, matches, and regional derbies.
@@ -626,83 +633,174 @@ Woodridge has partnered with The Guardian to proactively safeguard pupils and st
 === ED-ADMIN PARENT PORTAL APP ===
 - Purpose: The Ed-Admin Parent Portal and Edana Parent Mobile App serve as the primary digital gateway for parents to track academic progress, view term report cards, check live timetables, and monitor student profiles.
 - User Access: Parents can download the software application or access the web portal setup via the links on the "Information for Parents" pages. User setup guides and video walkthrough tutorials are available on the school site.
-=== COLLEGE EXECUTIVE LEADERSHIP ===
-- Headmaster: Luke Hartley
-- Deputy Head (Operations) & Physical Science Teacher: Jacques Botha
-- Deputy Head (Academics) & Physical Science Teacher: Catherine Logie
-- Deputy Head (Student Affairs, Discipline, Transformation & Diversity) & Business/EMS Teacher: Darryn Campbell
-- Director of Boarding & HOD of Commerce: Christoff Opperman
-- Director of Sport: Yaldren Vickery
+=== STAFF DIRECTORY ===
 
-=== ACADEMIC FACULTY HEADS & HEADS OF DEPARTMENT (HOD) ===
-- Faculty Head of Sciences & HOD of Physical Science: Peter Maartens
-- HOD of Life Sciences: Desree Neville
-- Faculty Head & HOD of Mathematics: Tal Leshem
-- Faculty Head of Mathematics & HOD of Mathematical Literacy: Karen Opperman
-- HOD of English: Courtney Watson
-- Faculty Head of Additional Languages & HOD of Afrikaans: Lizel Feltham
-- HOD of isiXhosa & Tourism: Garry Baines
-- Faculty Head of Social Sciences & HOD of Geography: Adele Vorster
-- HOD of History: Chris Fontaine
-- HOD of Visual Arts: Juli-Anne Norton
-- Faculty Head of Art, Music & Drama & HOD of Dramatic Arts: Caren Bestbier
-- HOD of Life Orientation & English: Jordan Deasy
-- Campus Head of Outdoor Education: Billy Teeton
-- Head of Music & Culture: Sheree Ferreira
+Source: https://www.woodridge.co.za/about-us/staff (verified against live site, June 2026).
+This directory lists teaching, leadership, boarding, learning support, admissions, finance, operations, IT, school shop, sanatorium, and key administrative staff. Housekeeping, estate maintenance, and kitchen/catering teams are not listed here — contact reception (College 041 492 0005 | Prep 041 492 0006) for general assistance.
 
-=== GRADE HEADS ===
-- Grade 8 Head: Sandi-Leigh de Bruyn
-- Grade 9 Head: Lwazi Zakumba
-- Grade 10 Head: Kyle Deasy
-- Grade 11 Head: Adele Vorster
-- Grade 12 Head: Deane Loubser
+=== PRE-PRIMARY STAFF ===
+- Candice Kruger: Aftercare Facilitator
+- Cherin van Heerden: Grade R, Robins, 5-6 years | Therapeutic Play Therapist
+- Deanne Webb: Grade 00, Swallows, 4-5 years
+- Jen Scheepers: HOD | Grade R, Robins, 5-6 years
+- Marcelle Radue: Grade 000, Weavers, 3-4 years
+- Margaret Plaatjies: Robins
+- Monica Bevile: Mini-Weavers
+- Monica Sizani: Swallows
+- Mudi Mungenga: Grade 00, Swallows, 4-5 years
+- Nomsa Bene: Robins
+- Nonceba Botomani: Weavers
+- Vivi Ntiyonke: Swallows
+- Zanda Plaatjie: Grade 0000, Mini-Weavers, 2-3 years
 
-=== ACADEMIC TEACHERS & SUPPORT FACULTY ===
-- Life Sciences & Natural Sciences Teacher: Wayne Rathbone
-- Physical Sciences & Life Sciences Teacher: Elsa Ross
-- Laboratory Technician: Lesley Mhlambiso
-- Mathematics Teachers: Keira Deacon, Bongani Mangwane, Kirsty Witteveen
-- Mathematics & Mathematical Literacy Teacher: Lwazi Zakumba
-- Business Studies, EMS & Mathematics Teacher: Daniel Ward
-- Business & EMS Teacher: Asive Swazi
-- English Teachers: Tiffany August, Liz Herselman, Deane Loubser
-- Afrikaans Teachers: Carla de Lange, Almarie Geyer, Sandi-Leigh de Bruyn
-- isiXhosa Teacher: Nwabisa Tisani
-- Tourism & History Teacher: Kyle Deasy
-- Geography Teacher: Emma Broadway
-- IT & Computer Applications Technology (CAT) Teacher: Manesha Boreham
-- Computer Applications Technology (CAT) Teacher: Herman Venter
-- Outdoor Education Assistant: Aisha Muaka
+=== PREPARATORY SCHOOL STAFF ===
+- Aiden Elsworthy: Afrikaans
+- Alexa Calitz: Grade 7
+- Anda Sakube: Director of Sport
+- Angelique Killian: Grade 5 | Grade Head
+- Asanda Kobese: Head of isiXhosa
+- Avile Thiso: Sports Co-ordinator
+- Cindy Botes: Phase Head: Grade 6-7 | Grade 6 Head & Teacher
+- Cliff Reed: Headmaster
+- Constance Ngcangca: isiXhosa
+- Daniel Boreham: Grade 7 | Adventure Pursuits
+- Erich Kruger: Coding & Robotics
+- Faye van Eck: Head of IT
+- Garron Adlard: Phase Head: Grade 4-5 | Head of Natural Sciences | Head of Round Square
+- Genee Reed: Grade 2 | Grade Head
+- Hilana Marais: Art
+- Iman Adam: Grade 4 | Grade Head
+- Janette Muller: Music
+- Jenna Louw: Head of Academics
+- Karen Rossouw: Intersen Phase Learning Support
+- Kerry Kennedy: Phase Head: Grade 1-3 | Grade 3 Head | Grade 3 Teacher
+- Lerischia Scheepers: Grade 7 | Grade Head | House Parent (Oriole)
+- Les Hansel: Grade 1 | Grade Head
+- Lesego Mkhwanazi: Head of Arts & Culture
+- Lesley Vickery: Foundation Phase Afrikaans
+- Lutho Pohlongo: Cricket Growth & Development Consultant (Campus)
+- Maryna Walker: Afrikaans (Temporary)
+- Nathne Denis: Piano
+- Ndumiso Mtshali: Deputy Headmaster
+- Nick Stephenson: Grade 4 | House Parent: Kingfisher Residence
+- Nicky Puttergill: Head of Learning Support
+- Patricia van der Ploeg: Music
+- Rina Holmes: Learning Support
+- Rose Graham: Piano
+- Roxanne Manley: Grade 2
+- Sandy Kingwill: Grade 5
+- Sean Africa: Music
+- Sherri-Leigh Dyantyi: Grade 3
+- Tanya von Berg: Head of Afrikaans
+- Tracey du Plessis: Grade 1
+- Yanelisa Matrose: Grade 6
+- Zennon Swartz: Drums
 
-=== SPECIALIZED MUSIC & SPORTS COACHES ===
-- Head of Rugby: Lusanda Badiyana
-- Head of Cricket & Campus Growth Consultant: Lutho Pohlongo
-- Head of Hockey: Jason Syce
-- Sports Coach: Josie Greener
-- Music Faculty (Voice & Choir): Lesego Mkhwanazi
-- Music Faculty (Piano, Cello, Theory & Ensemble): Evan Perkins
-- Music Faculty (Ensembles, Guitar, Brass & Woodwind): Graham Beyer
-- Music Faculty (Violin): Janette Muller
-- Music Faculty (Drums): Zennon Swartz
-- Music Faculty (Instruments): Christopher Sebastian
+=== COLLEGE STAFF ===
+- Adele Vorster: Faculty Head: Social Sciences | HOD: Geography | Grade 11 Head
+- Aisha Muaka: Outdoor Education Assistant
+- Almarie Geyer: Afrikaans (Temporary)
+- Asive Swazi: Business & EMS
+- Billy Teeton: Campus Head of Outdoor Education
+- Bongani Mangwane: Mathematics
+- Caren Bestbier: Faculty Head: Art, Music & Drama | HOD: Dramatic Arts
+- Carla de Lange: Afrikaans
+- Catherine Logie: Deputy Head: Academics | Physical Science
+- Chris Fontaine: HOD: History
+- Christoff Opperman: Director of Boarding | Faculty Head & HOD: Commerce
+- Christopher Sebastian: Music
+- Cole Edworthy: Teacher Intern
+- Courtney Watson: HOD: English
+- Dani Viljoen: Teacher Intern
+- Daniel Ward: Business Studies, EMS & Mathematics
+- Darryn Campbell: Deputy Head: Student Affairs, Discipline, Transformation & Diversity | Business & EMS
+- Deane Loubser: English | Grade 12 Head
+- Desree Neville: HOD: Life Sciences | Assistant House Parent (Founders Residence)
+- Elsa Ross: Physical Sciences | Life Sciences
+- Emma Broadway: Geography
+- Evan Perkins: Piano, Cello, Theory & Ensemble
+- Garry Baines: HOD: isiXhosa & Tourism
+- Graham Beyer: Ensembles, Guitar, Brass & Woodwind
+- Herman Venter: CAT
+- Jacques Botha: Deputy Head: Operations | Physical Science
+- Janette Muller: Violin
+- Jason Syce: College Teacher | Head of Hockey
+- Jordan Deasy: HOD: Life Orientation | English
+- Josie Greener: Sports Coach
+- Juli-Anne Norton: HOD: Visual Arts | House Parent (Carter)
+- Karen Opperman: Faculty Head: Mathematics | HOD: Mathematical Literacy | House Parent (Founders Residence)
+- Keira Deacon: Mathematics
+- Kirsty Witteveen: Mathematics & Science
+- Kyle Deasy: Tourism & History | Grade 10 Head | Assistant House Parent (Starck Residence)
+- Leah Cripps: Intern
+- Lesego Mkhwanazi: Voice & Choir
+- Lesley Mhlambiso: Laboratory Technician
+- Liz Herselman: English
+- Lizel Feltham: Faculty Head: Additional Languages | HOD: Afrikaans
+- Luke Hartley: Headmaster
+- Lusanda Badiyana: Head of Rugby | Teacher Intern
+- Lutho Pohlongo: Head of Cricket | Cricket Growth & Development Consultant (Campus)
+- Lwazi Zakumba: Mathematics & Mathematical Literacy | Grade 9 Head
+- Manesha Boreham: IT & CAT
+- Nash Dondashe: Intern | Sports Coordinator
+- Nwabisa Tisani: isiXhosa
+- Peter Maartens: Faculty Head: Sciences | HOD: Physical Science | Assistant House Parent (Kohler Residence)
+- Sandi-Leigh de Bruyn: Afrikaans | Grade 8 Head | Assistant House Parent (Carter Residence)
+- Sheree Ferreira: Head of Music & Culture
+- Staunton Goliath: Intern
+- Tal Leshem: HOD: Mathematics | House Parent (Kohler Residence)
+- Tiffany August: English
+- Wayne Rathbone: Life Sciences | Natural Sciences | House Parent (Starck Residence)
+- Wesley Henrico: Chaplain
+- Yaldren Vickery: Director of Sport
+- Zennon Swartz: Drums
 
-=== RESIDENTIAL CARE & STUDENT WELLBEING ===
-- Chaplain: Wesley Henrico
-- Sanatorium Nurse: Sister Gisela Baard
-- Counselling Psychologist: Leah ter Bruggen
-- Educational Psychologist: Roslyn Pienaar
-- Pre-Primary Therapeutic Play Therapist: Cherin van Heerden
-- Prep & College Librarian & Head of ECO Committee: Pieter Nel
+=== SUPPORT & ADMINISTRATIVE STAFF ===
+- Annemarie Botes: School Shop Manageress
+- Anthony De Villiers: Round Square Director & Ancillary Services
+- Athenkosi Hlebani: Woodridge Equestrian Centre Groom
+- Bonisa Malusi: IT Technician
+- Cheryl Mc Lean: Human Resources
+- Christiaan Petersen: Woodridge Equestrian Centre Groom
+- Clinton York: Operations Manager
+- Connie Warney: School Shop Supervisor
+- Eiona Rathbone: Advancement Office | Foundation Administrator
+- Eleni Pullen: Equestrian Centre Manager & Instructor
+- Gisela Baard: Sanatorium Sister
+- Gretta Malgas: School Shop Assistant
+- Hajira Dladla: PA to College Headmaster
+- Jo-Anne Meyer: Operations & Logistics | Transport Manager
+- Josie Greener: Marketing Assistant
+- Julie du Toit: Counselling Psychologist (M Soc Sc)
+- Leah ter Bruggen: Educational Psychologist (M Ed)
+- Libbie Marais: WEC Assistant
+- Lindani Majeke: College Receptionist | Bus Co-Ordinator
+- Lizaan Stamos: Preparatory School Secretary
+- Lynne Niemann: Advancement Office | Marketing & Communications Manager
+- Melanie Darlow: Advancement Office | Admissions (Pre-primary, Prep & College)
+- Melanie Pietersen: Creditors Administrator
+- Melissa Leander: Sanatorium Sister
+- Mickey Smith: Accountant
+- Mike Miggels: IT Technician
+- Mitzie Mnyaka: Debtors Clerk
+- Natasha Reid: Advancement Office | Old Woodridgean Assocation Secretary & Treasurer
+- Paul Bailey: Head of Sports Fields
+- Penny York: Business Manager
+- Pieter Nel: IT Manager
+- Ranel Taljaard: Debtors Administrator (Accounts)
+- Roslyn Pienaar: Prep & College Librarian | Head of ECO Committee
+- Sarah Moodley: PA to Prep Headmaster
+- Siyabulela Zondani: Woodridge Equestrian Centre Groom
+- Tarryn Ramoo-Sakube: School Administrator
+- Trevor Hawkins: Accountant
+- Wilson Tsosane: Woodridge Equestrian Centre Groom
 
-=== HOUSE PARENTS (BOARDING) ===
-- Kohler Residence House Parent: Tal Leshem
-- Kohler Residence Assistant House Parent: Peter Maartens
-- Founders Residence House Parent: Karen Opperman
-- Founders Residence Assistant House Parent: Desree Neville
-- Starck Residence House Parent: Wayne Rathbone
-- Starck Residence Assistant House Parent: Kyle Deasy
-- Carter Residence House Parent: Juli-Anne Norton
-- Carter Residence Assistant House Parent: Sandi-Leigh de Bruyn
+=== WELLBEING & COUNSELLING (ADDITIONAL) ===
+- Pre-Primary & Prep Counselling Psychologist: Tamarin Jakins (play therapy, childhood anxiety, mood disorders, ADHD). Contact: 072 341 1094 | tamarin.jakins@woodridge.co.za | 08:00–15:00. (Not listed on the public staff page; retained from official school wellbeing information.)
+- College Counselling Psychologist: Julie du Toit (see Support & Administrative Staff).
+- College Educational Psychologist: Leah ter Bruggen (see Support & Administrative Staff).
+- Chaplain: Wesley Henrico (see College Staff).
+- Sanatorium: Sister Gisela Baard; Sister Melissa Leander (see Support & Administrative Staff).
 
 === COLLEGE-SPECIFIC OPERATIONS (GRADES 8–12) ===
 

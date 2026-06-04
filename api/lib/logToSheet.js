@@ -59,7 +59,7 @@ export function getAnalyticsConfigStatus() {
  *   messageNumber: number,
  *   question: string,
  *   reply: string,
- *   origin: string,
+ *   origin: string — school page (referrer) when embedded; app host when opened directly on Vercel/localhost
  *   topic: string,
  *   kbGap: boolean,
  * }} row
