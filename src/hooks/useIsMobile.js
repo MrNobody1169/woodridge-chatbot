@@ -1,35 +1,46 @@
 import { useEffect, useState } from 'react';
 
-function getViewportWindow() {
-  if (typeof window === 'undefined') return null;
-  if (window.self !== window.top) {
-    try {
-      return window.top;
-    } catch {
-      return window;
-    }
+export const VIEWPORT_MESSAGE_TYPE = 'woodridge-viewport';
+
+/** Cross-origin embed cannot call matchMedia on window.top (SecurityError). */
+function isCrossOriginEmbed() {
+  if (typeof window === 'undefined' || window.self === window.top) return false;
+  try {
+    void window.top.location.href;
+    return false;
+  } catch {
+    return true;
   }
-  return window;
+}
+
+function readMobile(view, breakpoint) {
+  return view.matchMedia(`(max-width: ${breakpoint - 1}px)`).matches;
 }
 
 export default function useIsMobile(breakpoint = 640) {
+  const crossOriginEmbed = isCrossOriginEmbed();
+
   const [isMobile, setIsMobile] = useState(() => {
-    const viewport = getViewportWindow();
-    return viewport
-      ? viewport.matchMedia(`(max-width: ${breakpoint - 1}px)`).matches
-      : false;
+    if (crossOriginEmbed) return false;
+    return readMobile(window, breakpoint);
   });
 
   useEffect(() => {
-    const viewport = getViewportWindow();
-    if (!viewport) return;
+    if (crossOriginEmbed) {
+      const onMessage = (e) => {
+        if (e.data?.type !== VIEWPORT_MESSAGE_TYPE) return;
+        setIsMobile(!!e.data.isMobile);
+      };
+      window.addEventListener('message', onMessage);
+      return () => window.removeEventListener('message', onMessage);
+    }
 
-    const mq = viewport.matchMedia(`(max-width: ${breakpoint - 1}px)`);
+    const mq = window.matchMedia(`(max-width: ${breakpoint - 1}px)`);
     const update = () => setIsMobile(mq.matches);
     update();
     mq.addEventListener('change', update);
     return () => mq.removeEventListener('change', update);
-  }, [breakpoint]);
+  }, [breakpoint, crossOriginEmbed]);
 
   return isMobile;
 }

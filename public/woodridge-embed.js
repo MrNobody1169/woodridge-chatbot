@@ -24,6 +24,11 @@
     }
   } catch (_) {}
 
+  var chatOrigin = '';
+  try {
+    chatOrigin = new URL(CHAT_URL).origin;
+  } catch (_) {}
+
   var IFRAME_ID = 'woodridge-chat-embed';
 
   if (doc.getElementById(IFRAME_ID)) return;
@@ -34,6 +39,17 @@
   iframe.src = CHAT_URL;
   iframe.setAttribute('allow', 'clipboard-write');
   iframe.setAttribute('frameborder', '0');
+
+  function sendViewportToChat() {
+    if (!iframe.contentWindow) return;
+    iframe.contentWindow.postMessage(
+      {
+        type: 'woodridge-viewport',
+        isMobile: win.matchMedia('(max-width: 639px)').matches,
+      },
+      chatOrigin || '*'
+    );
+  }
 
   function applyLayout() {
     var mobile = win.matchMedia('(max-width: 640px)').matches;
@@ -47,7 +63,12 @@
   }
 
   applyLayout();
-  win.addEventListener('resize', applyLayout);
+  win.addEventListener('resize', function () {
+    applyLayout();
+    sendViewportToChat();
+  });
+
+  iframe.addEventListener('load', sendViewportToChat);
 
   doc.body.appendChild(iframe);
 })(window, document);
