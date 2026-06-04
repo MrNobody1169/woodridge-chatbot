@@ -93,7 +93,7 @@ export default function App() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className={`woodridge-launcher${isOpen && isMobile ? ' woodridge-launcher--hidden' : ''}`}
+        className={`woodridge-launcher${isOpen ? ' woodridge-launcher--hidden' : ''}`}
         title={`Chat with ${ASSISTANT_HEADER}`}
         aria-label={isOpen ? 'Close chat' : `Open ${ASSISTANT_HEADER}`}
       >
@@ -121,7 +121,7 @@ export default function App() {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              borderBottom: '3px solid #dd952d',
+              borderBottom: '2px solid rgba(221, 149, 45, 0.65)',
               minHeight: isMobile ? '60px' : '72px',
               flexShrink: 0,
               paddingTop: isMobile ? 'max(10px, env(safe-area-inset-top))' : undefined,

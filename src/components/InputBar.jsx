@@ -7,7 +7,7 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
         textAlign: 'center',
         fontSize: '13px',
         color: '#433205',
-        borderTop: '2px solid #dd952d',
+        borderTop: '1px solid rgba(221, 149, 45, 0.4)',
         fontFamily: 'sans-serif',
       }}>
         <p style={{ margin: '0 0 8px 0', fontWeight: 'bold' }}>Conversation limit reached</p>
@@ -22,7 +22,7 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
   return (
     <div style={{
       padding: isMobile ? '10px 12px 8px' : '14px 16px 10px',
-      borderTop: '2px solid #dd952d',
+      borderTop: '1px solid rgba(221, 149, 45, 0.4)',
       display: 'flex',
       gap: '8px',
       alignItems: 'center',

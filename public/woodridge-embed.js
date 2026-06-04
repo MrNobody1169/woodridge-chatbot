@@ -5,6 +5,25 @@
  */
 (function (win, doc) {
   var CHAT_URL = 'https://woodridge-chat.vercel.app/';
+  try {
+    var script = doc.currentScript;
+    if (!script || !script.src) {
+      var scripts = doc.getElementsByTagName('script');
+      for (var i = scripts.length - 1; i >= 0; i--) {
+        if (scripts[i].src && /woodridge-embed\.js(?:\?|$)/.test(scripts[i].src)) {
+          script = scripts[i];
+          break;
+        }
+      }
+    }
+    if (script && script.src) {
+      var origin = new URL(script.src).origin;
+      if (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) {
+        CHAT_URL = origin + '/';
+      }
+    }
+  } catch (_) {}
+
   var IFRAME_ID = 'woodridge-chat-embed';
 
   if (doc.getElementById(IFRAME_ID)) return;
@@ -14,7 +33,7 @@
   iframe.title = 'Woodridge Assistant';
   iframe.src = CHAT_URL;
   iframe.setAttribute('allow', 'clipboard-write');
-  iframe.setAttribute('loading', 'lazy');
+  iframe.setAttribute('frameborder', '0');
 
   function applyLayout() {
     var mobile = win.matchMedia('(max-width: 640px)').matches;

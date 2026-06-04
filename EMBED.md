@@ -29,7 +29,7 @@ If your CMS only allows an HTML block:
   id="woodridge-chat-embed"
   src="https://woodridge-chat.vercel.app/"
   title="Woodridge Assistant"
-  style="position:fixed;bottom:0;right:0;width:min(400px,100vw);height:min(680px,100dvh);border:none;z-index:99999;"
+  style="position:fixed;bottom:0;right:0;width:min(400px,calc(100vw - 16px));height:min(680px,calc(100dvh - 16px));border:none;z-index:99999;background:transparent;"
   loading="lazy"
 ></iframe>
 ```
