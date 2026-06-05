@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import ChatWindow from './components/ChatWindow';
 import InputBar from './components/InputBar';
 import PrivacyNote from './components/PrivacyNote';
@@ -6,6 +6,8 @@ import useIsMobile from './hooks/useIsMobile';
 import { ASSISTANT_HEADER, WELCOME_MESSAGE } from './constants/branding';
 import { CONNECTION_ERROR_MESSAGE, getAssistantErrorMessage } from './utils/chatErrors';
 import { getPageSource } from './utils/pageSource';
+
+export const WIDGET_STATE_MESSAGE_TYPE = 'woodridge-widget-state';
 
 const MAX_MESSAGES = 25;
 const SESSION_STORAGE_KEY = 'woodridge_chat_session_id';
@@ -34,6 +36,11 @@ export default function App() {
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || window.self === window.top) return;
+    window.parent.postMessage({ type: WIDGET_STATE_MESSAGE_TYPE, isOpen }, '*');
+  }, [isOpen]);
 
   const isLimitReached = messages.length >= MAX_MESSAGES;
 

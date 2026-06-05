@@ -16,7 +16,13 @@ Paste this **once**, just before `</body>` on every page that should show the ch
 <script src="https://woodridge-chat.vercel.app/woodridge-embed.js" async></script>
 ```
 
-The script loads a small iframe with the chat widget (bottom-right on desktop, full screen when opened on mobile).
+The script loads a compact iframe with the chat widget (bottom-right on desktop, full screen when opened on mobile). The iframe stays small while the chat is closed so it does not block the school site navigation or mega-menu dropdowns.
+
+To place the launcher on the left instead:
+
+```html
+<script src="https://woodridge-chat.vercel.app/woodridge-embed.js" async data-position="left"></script>
+```
 
 ---
 
@@ -29,12 +35,12 @@ If your CMS only allows an HTML block:
   id="woodridge-chat-embed"
   src="https://woodridge-chat.vercel.app/"
   title="Woodridge Assistant"
-  style="position:fixed;bottom:0;right:0;width:min(400px,calc(100vw - 16px));height:min(680px,calc(100dvh - 16px));border:none;z-index:99999;background:transparent;"
+  style="position:fixed;bottom:0;right:0;width:80px;height:80px;border:none;z-index:99999;background:transparent;"
   loading="lazy"
 ></iframe>
 ```
 
-Option A handles mobile layout automatically; Option B is fine for quick tests.
+Option A handles mobile layout and iframe resizing automatically; Option B is fine for quick tests but will not expand when the chat opens.
 
 ---
 
@@ -69,6 +75,7 @@ Near the footer or on your contact page:
 | "Cannot connect from this page" | Page must be on `woodridge.co.za` or use iframe (Option A/B) |
 | Chat works on Vercel URL but not school site | Redeploy after adding `vercel.json` frame headers; clear cache |
 | No rows in Google Sheet | Check Vercel env vars + redeploy |
+| School menu dropdowns stop working | Redeploy latest embed script — old versions used a large invisible iframe that blocked clicks |
 
 ---
 
