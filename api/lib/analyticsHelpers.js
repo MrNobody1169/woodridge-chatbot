@@ -12,17 +12,88 @@ const TOPIC_RULES = [
   { topic: 'off_topic', pattern: /wouldn't be much help with that one|set up specifically for woodridge-related/i },
 ];
 
-const KB_GAP_PATTERNS = [
+/** Bot explicitly says the KB does not contain the answer (English + Afrikaans). */
+const STRONG_KB_GAP_PATTERNS = [
   /don'?t have that detail/i,
   /don'?t have that information/i,
   /don'?t have that info/i,
+  /don'?t have (?:the |a |any )?(?:specific |exact )?(?:detail|information|info|answer)/i,
   /i don'?t have that/i,
+  /not (?:in|from) (?:the |my )?knowledge base/i,
+  /isn'?t in (?:the |my )?knowledge base/i,
+  /(?:can't|cannot) find (?:that|this|the answer|(?:that|this) (?:detail|information))/i,
+  /unable to confirm/i,
+  /no (?:specific )?information (?:in|from) (?:the )?knowledge base/i,
   /best bet is to contact/i,
   /they'?ll give you a definitive answer/i,
+  /answer isn'?t in the knowledge base/i,
+  /if the answer isn'?t in the knowledge base/i,
+  /i can'?t confirm (?:that|this|whether)/i,
   /het nie daardie detail nie/i,
   /het nie daardie inligting nie/i,
-  /ek het nie.*detail nie/i,
+  /ek het nie.*(?:detail|inligting) nie/i,
+  /nie in (?:die )?kennisbasis nie/i,
+  /ek kan nie bevestig nie/i,
+  /ek het nie daardie antwoord nie/i,
 ];
+
+/** Hedged or incomplete — bot answered partly but sent user to school for specifics. */
+const PARTIAL_KB_GAP_PATTERNS = [
+  /worth confirming directly with the school/i,
+  /for anything time-sensitive/i,
+  /my information is current as of may 2026/i,
+  /confirm (?:that|this|directly) with (?:the school|woodridge|reception)/i,
+  /(?:please )?check with (?:the school|woodridge|reception)/i,
+  /double-check with/i,
+  /for how woodridge does this, contact/i,
+  /do not invent/i,
+  /direct users to the timetable/i,
+  /fixtures (?:are )?subject to change/i,
+  /always confirm with/i,
+  /suggest they confirm with the school/i,
+  /politely stand by it and suggest they confirm/i,
+  /vir enigiets tydgevoelig/i,
+  /bevestig (?:dit )?direk by die skool/i,
+];
+
+/** Intentional routing — not a missing KB entry. */
+const NOT_KB_GAP_PATTERNS = [
+  /wouldn'?t be much help with that one/i,
+  /set up specifically for woodridge-related/i,
+  /we'?ve covered a lot of ground/i,
+  /takes this extremely seriously/i,
+  /www\.woodridge\.co\.za\/the-guardian/i,
+  /saps on 10111/i,
+  /0800 567 567/i,
+  /i can only speak to what woodridge offers/i,
+  /happy to share what makes it distinctive/i,
+  /i'?m sorry to hear that\. the best person to help/i,
+  /i can hear this is a difficult situation/i,
+];
+
+/**
+ * @param {string} reply
+ */
+function looksSubstantive(reply) {
+  if (reply.length >= 320) return true;
+  if (/R\d[\d,]+/.test(reply)) return true;
+  if (/(?:annual|termly|monthly)/i.test(reply) && /R\d/i.test(reply)) return true;
+  if ((reply.match(/(?:^|\n)\s*[•\-*]\s+/gm) || []).length >= 2) return true;
+  if (/(?:^|\n)\s*\d+\.\s+/m.test(reply)) return true;
+  return false;
+}
+
+/**
+ * @param {string} reply
+ */
+function isMostlyReferral(reply) {
+  const withoutContacts = reply
+    .replace(/[\w.+-]+@[\w.-]+\.\w+/g, '')
+    .replace(/\b0\d{2}\s?\d{3}\s?\d{4}\b/g, '')
+    .replace(/https?:\/\/\S+/g, '')
+    .trim();
+  return withoutContacts.length < 140 && /contact|reach out|call|email|enquir/i.test(reply);
+}
 
 /**
  * Broad topic bucket for filtering in Sheets. Uses recent user messages so
@@ -44,12 +115,31 @@ export function classifyTopic(currentQuestion, userQuestionsInSession) {
 }
 
 /**
- * True when the bot indicated the answer was not in the knowledge base.
+ * How well the bot answered from the knowledge base.
+ * @returns {'yes' | 'partial' | 'no'} — yes = clear gap, partial = hedged/incomplete, no = answered
  * @param {string} reply
+ * @param {{ topic?: string }} [options]
  */
-export function detectKbGap(reply) {
-  if (!reply?.trim()) return false;
-  return KB_GAP_PATTERNS.some((pattern) => pattern.test(reply));
+export function detectKbGap(reply, { topic } = {}) {
+  if (!reply?.trim()) return 'no';
+
+  const text = reply.trim();
+
+  if (topic === 'off_topic') return 'no';
+  if (NOT_KB_GAP_PATTERNS.some((pattern) => pattern.test(text))) return 'no';
+
+  if (STRONG_KB_GAP_PATTERNS.some((pattern) => pattern.test(text))) return 'yes';
+
+  const partialHits = PARTIAL_KB_GAP_PATTERNS.filter((pattern) => pattern.test(text)).length;
+  if (partialHits >= 2) return 'partial';
+  if (partialHits >= 1 && isMostlyReferral(text)) return 'partial';
+  if (partialHits >= 1 && !looksSubstantive(text)) return 'partial';
+
+  if (isMostlyReferral(text) && /definitive|exact detail|specific (?:detail|information)|not sure/i.test(text)) {
+    return 'partial';
+  }
+
+  return 'no';
 }
 
 /** @param {string} text @param {number} max */

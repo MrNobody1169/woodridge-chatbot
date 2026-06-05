@@ -1,6 +1,14 @@
 import { google } from 'googleapis';
 import { truncateForSheet } from './analyticsHelpers.js';
 
+/** @param {'yes' | 'partial' | 'no' | boolean | undefined} kbGap */
+export function normalizeKbGapForSheet(kbGap) {
+  if (kbGap === true) return 'yes';
+  if (kbGap === false || kbGap == null) return 'no';
+  if (kbGap === 'yes' || kbGap === 'partial' || kbGap === 'no') return kbGap;
+  return 'no';
+}
+
 /** @param {string | undefined} sessionId */
 export function normalizeSessionId(sessionId) {
   if (typeof sessionId !== 'string') return 'unknown';
@@ -61,7 +69,7 @@ export function getAnalyticsConfigStatus() {
  *   reply: string,
  *   origin: string — school page (referrer) when embedded; app host when opened directly on Vercel/localhost
  *   topic: string,
- *   kbGap: boolean,
+ *   kbGap: 'yes' | 'partial' | 'no' | boolean,
  * }} row
  */
 export async function logQuestionToSheet({
@@ -105,7 +113,7 @@ export async function logQuestionToSheet({
         truncateForSheet(reply),
         origin,
         topic,
-        kbGap ? 'yes' : 'no',
+        normalizeKbGapForSheet(kbGap),
       ]],
     },
   });
