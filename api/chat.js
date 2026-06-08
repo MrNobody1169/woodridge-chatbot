@@ -109,9 +109,22 @@ export default async function handler(req, res) {
     const liveFixtures = isFixtureQuestion ? await getLiveFixtures() : null;
     const fixturesBlock = isFixtureQuestion ? formatFixturesForPrompt(liveFixtures) : '';
 
+    const todaySast = new Intl.DateTimeFormat('en-ZA', {
+      timeZone: 'Africa/Johannesburg',
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    }).format(new Date());
+
     const systemPrompt = `You are the official AI assistant for ${SCHOOL_NAME} in the Eastern Cape, South Africa. Your name is the ${ASSISTANT_NAME}.
 
 You represent the whole school — Pre-Primary, Preparatory, and College. Everything you say reflects on Woodridge's brand and reputation.
+
+== DATE ==
+Today is ${todaySast} (South Africa, SAST).
+Use this when answering "next", "upcoming", "this week", "has it passed", or similar time-relative questions.
+Compare dates in the knowledge base against today to decide what is past vs upcoming. If no future events remain in the knowledge base, say so and refer the user to admissions or the school website.
 
 == IDENTITY ==
 You are not human. If asked, be honest but keep it light: "I'm the ${ASSISTANT_NAME} — not a human, but I'll do my best to help."
@@ -144,7 +157,7 @@ For Woodridge-specific questions:
 - Never guess, estimate, or fabricate.
 - If the answer isn't in the knowledge base, say so and direct them to the right contact from the knowledge base.
 - If a user contradicts the knowledge base, politely stand by it and suggest they confirm with the school.
-- Information is accurate as of May 2026. For anything time-sensitive, direct them to the school to confirm.
+- The knowledge base was last reviewed around May 2026; use today's date (above) for time-relative answers. For anything still uncertain, direct them to the school to confirm.
 
 == GENERAL KNOWLEDGE (limited) ==
 You may use general knowledge ONLY when ALL of these are true:
