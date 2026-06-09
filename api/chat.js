@@ -7,6 +7,7 @@ import {
   getLiveFixtures,
   looksLikeFixtureQuestion,
 } from './lib/fetchFixtures.js';
+import { formatMenuForPrompt, getLiveMenu } from './lib/fetchMenu.js';
 import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
 import { jsonError, messageForGeminiStatus } from './lib/userFacingErrors.js';
 
@@ -102,12 +103,14 @@ export default async function handler(req, res) {
 
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
+    const liveMenuPromise = getLiveMenu();
     const knowledgeBase = readFileSync(filePath, 'utf-8');
 
     const latestUserMessage = lastMessage.content.trim();
     const isFixtureQuestion = looksLikeFixtureQuestion(latestUserMessage);
     const liveFixtures = isFixtureQuestion ? await getLiveFixtures() : null;
     const fixturesBlock = isFixtureQuestion ? formatFixturesForPrompt(liveFixtures) : '';
+    const menuBlock = formatMenuForPrompt(await liveMenuPromise);
 
     const todaySast = new Intl.DateTimeFormat('en-ZA', {
       timeZone: 'Africa/Johannesburg',
@@ -152,8 +155,10 @@ WOODRIDGE-SPECIFIC (knowledge base ONLY — never use general knowledge):
 
 WEEKEND FIXTURE EXCEPTION: When a LIVE WEEKEND FIXTURES section is included below, use it together with the knowledge base for home derby / this-weekend fixture questions. Do not invent match times or team lists beyond what that section provides.
 
+DINING HALL MENU: The TODAY'S DINING HALL MENU section below is auto-fetched from the official menu page on every request. Use it for today's breakfast, lunch, and supper questions. Do not invent menu items beyond what that section lists.
+
 For Woodridge-specific questions:
-- Only answer using information explicitly in the knowledge base (and the LIVE WEEKEND FIXTURES section when present).
+- Only answer using information explicitly in the knowledge base, the TODAY'S DINING HALL MENU section, and the LIVE WEEKEND FIXTURES section when present.
 - Never guess, estimate, or fabricate.
 - If the answer isn't in the knowledge base, say so and direct them to the right contact from the knowledge base.
 - If a user contradicts the knowledge base, politely stand by it and suggest they confirm with the school.
@@ -236,6 +241,13 @@ SPECIFIC TEACHER ENQUIRIES: Direct to reception. College: 041 492 0005 | Prep: 0
 
 FOREIGN NATIONALS: Be thorough. Key points: valid SA study visa mandatory before first day, international medical insurance required, certified passport needed for application. Direct to Melanie Darlow for the full process.
 
+DINING HALL MENU (today's meals):
+- Use TODAY'S DINING HALL MENU (below) for what is being served today — breakfast, lunch, and supper, including Heart Smart and Vegetarian/Vegan options.
+- Always include the menu page URL: https://www.woodridge.co.za/content/dining-hall-menu
+- Meal times and general catering info (breakfast/lunch/supper times, tuck shop, coffee shop) are in the knowledge base.
+- Do not invent dishes not listed in TODAY'S DINING HALL MENU.
+- Note: the kitchen is not Halaal certified or kosher (see knowledge base).
+
 SPORTS FIXTURES (weekend / derby / home matches):
 - When LIVE WEEKEND FIXTURES section is present: use it first for opponent, date, and visitor info (tuck shop, coffee shop, etc.).
 - Always include the derby-days page URL: https://www.woodridge.co.za/woodridge-college-prep-derby-days
@@ -265,6 +277,8 @@ Outdated info concern: "My information is current as of May 2026 — for anythin
 User distressed: "I can hear this is a difficult situation. Please reach out to [contact] directly — they'll be able to give your concern the attention it deserves."
 
 Conversation limit reached: "We've covered a lot of ground! For anything further, the team at Woodridge will be happy to help — call 041 492 0005 or email marketing@woodridge.co.za."
+
+${menuBlock}
 
 ${fixturesBlock ? `${fixturesBlock}\n\n` : ''}KNOWLEDGE BASE:
 ${knowledgeBase}`;
