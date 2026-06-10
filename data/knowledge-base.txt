@@ -609,7 +609,7 @@ ACADEMIC STRATEGY & CREDENTIALING:
 Woodridge College aligns explicitly with the Independent Examinations Board (IEB) curriculum track. The school maintains a tradition of excellence in IEB Matric results. The final National Senior Certificate exams are independently set, moderated, and verified by Umalusi, making the credential recognized by global tertiary institutions (including Ivy League and Oxbridge) without requiring A-level conversion certificates. Pupils benefit from smaller classes, afternoon academic clinics, and small-group workshops with teachers available for personalised or group assistance.
 
 COLLEGE SUBJECT OFFERINGS (GRADES 10–12 ELECTIVES & CORE):
-English, Afrikaans, IsiXhosa, Mathematics, Mathematical Literacy, Physical Sciences, Life Sciences, Geography, History, Tourism, Business Studies, Accounting, Drama, Visual Arts, Music, Information Technology, Computer Applications Technology, Further Studies English, Further Studies Mathematics, and Life Orientation.
+English, Afrikaans, IsiXhosa, Mathematics, Mathematical Literacy, Physical Sciences, Life Sciences, Geography, History, Tourism, Business Studies, Accounting, Drama, Visual Arts, Music, Information Technology, Computer Applications Technology, Further Studies Mathematics, and Life Orientation.
 
 MATRIC ARTS SUBJECTS:
 Woodridge offers three of the four branches of artistic study as full matriculation (IEB) subjects: Fine Art (Visual Arts), Drama, and Music. Music is integral throughout a pupil's schooling — from class music and appreciation to individual instrumental tuition (additional cost), ensemble playing, music technology and production, and advanced theory.
@@ -640,7 +640,7 @@ FET DISCIPLINE SUBJECT STREAMING MATRIX:
   * Line 2: Afrikaans First Additional Language OR isiXhosa First Additional Language (*Geography replacement available for legal immigrant/FAL-exempt profiles only in Grade 10 and 12; *Tourism replacement matches the Line 2 exemption strictly for Grade 11).
   * Line 3: Mathematics OR Mathematical Literacy
   * Line 4: Life Orientation
-  * Line 5, 6, & 7 Elective Grids: Physical Sciences, Information Technology (IT - Java Programming), Computer Applications Technology (CAT), Life Sciences (Biology), Accounting, Business Studies, Economics, History, Geography, Tourism, Visual Art, Drama, Music. Special advanced extensions feature Further Studies English and Further Studies Mathematics.
+  * Line 5, 6, & 7 Elective Grids: Physical Sciences, Information Technology (IT - Java Programming), Computer Applications Technology (CAT), Life Sciences (Biology), Accounting, Business Studies, Economics, History, Geography, Tourism, Visual Art, Drama, Music. Special advanced extension: Further Studies Mathematics.
 
 CRITICAL SUBJECT CROSS-REQUISITES & ENROLMENT CONDITIONS:
 - To select Core Mathematics in Grade 10, a student must secure a minimum performance rating of 45% (50% highly recommended) in Grade 9 Math.
