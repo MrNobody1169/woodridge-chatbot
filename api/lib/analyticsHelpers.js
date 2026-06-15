@@ -12,26 +12,41 @@ const TOPIC_RULES = [
   { topic: 'off_topic', pattern: /wouldn't be much help with that one|set up specifically for woodridge-related/i },
 ];
 
+/** Core answer types parents often ask for — gap if bot admits it lacks one of these. */
+const GAP_VALUE_NOUNS =
+  'detail|information|info|answer|price|cost|fee|fees|rate|rates|amount|figure|number|prys|koste|fooi';
+
 /** Bot explicitly says the KB does not contain the answer (English + Afrikaans). */
 const STRONG_KB_GAP_PATTERNS = [
   /don'?t have that detail/i,
   /don'?t have that information/i,
   /don'?t have that info/i,
-  /don'?t have (?:the |a |any )?(?:specific |exact )?(?:detail|information|info|answer)/i,
+  new RegExp(
+    `don'?t have (?:the |a |any )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`,
+    'i',
+  ),
   /i don'?t have that/i,
   /not (?:in|from) (?:the |my )?knowledge base/i,
   /isn'?t in (?:the |my )?knowledge base/i,
-  /(?:can't|cannot) find (?:that|this|the answer|(?:that|this) (?:detail|information))/i,
+  new RegExp(
+    `(?:can't|cannot) find (?:that|this|the answer|(?:that|this) (?:${GAP_VALUE_NOUNS}))`,
+    'i',
+  ),
+  new RegExp(
+    `(?:can't|cannot) (?:provide|give|confirm) (?:the |a )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`,
+    'i',
+  ),
   /unable to confirm/i,
   /no (?:specific )?information (?:in|from) (?:the )?knowledge base/i,
   /best bet is to contact/i,
   /they'?ll give you a definitive answer/i,
+  /for a definitive answer regarding (?:the )?(?:cost|price|fee|amount|rate)/i,
   /answer isn'?t in the knowledge base/i,
   /if the answer isn'?t in the knowledge base/i,
   /i can'?t confirm (?:that|this|whether)/i,
   /het nie daardie detail nie/i,
   /het nie daardie inligting nie/i,
-  /ek het nie.*(?:detail|inligting) nie/i,
+  /ek het nie.*(?:detail|inligting|prys|koste) nie/i,
   /nie in (?:die )?kennisbasis nie/i,
   /ek kan nie bevestig nie/i,
   /ek het nie daardie antwoord nie/i,
@@ -135,8 +150,23 @@ export function detectKbGap(reply, { topic } = {}) {
   if (partialHits >= 1 && isMostlyReferral(text)) return 'partial';
   if (partialHits >= 1 && !looksSubstantive(text)) return 'partial';
 
-  if (isMostlyReferral(text) && /definitive|exact detail|specific (?:detail|information)|not sure/i.test(text)) {
+  if (
+    isMostlyReferral(text) &&
+    /definitive|exact detail|specific (?:detail|information|price|cost|fee|amount|rate)|not sure/i.test(
+      text,
+    )
+  ) {
     return 'partial';
+  }
+
+  // Procedural context + explicit missing value (e.g. form steps known, price not).
+  if (
+    /however,?\s+/i.test(text) &&
+    new RegExp(`(?:don'?t|do not) have (?:the |a |any )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`, 'i').test(
+      text,
+    )
+  ) {
+    return 'yes';
   }
 
   return 'no';
