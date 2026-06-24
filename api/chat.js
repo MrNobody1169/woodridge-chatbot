@@ -322,7 +322,7 @@ ${knowledgeBase}`;
     const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || 'I am processing your request.';
 
     const topic = classifyTopic(lastMessage.content.trim(), userQuestions);
-    const kbGap = detectKbGap(reply, { topic });
+    const kbGap = detectKbGap(reply, { topic, question: lastMessage.content.trim() });
 
     try {
       await logQuestionToSheet({
