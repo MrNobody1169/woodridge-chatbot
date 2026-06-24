@@ -8,10 +8,6 @@ import {
   looksLikeFixtureQuestion,
 } from './lib/fetchFixtures.js';
 import { formatMenuForPrompt, getLiveMenu } from './lib/fetchMenu.js';
-import {
-  formatCustomSourcesForPrompt,
-  getCustomSources,
-} from './lib/customSources.js';
 import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
 import { jsonError, messageForGeminiStatus } from './lib/userFacingErrors.js';
 
@@ -108,7 +104,6 @@ export default async function handler(req, res) {
   try {
     const filePath = join(process.cwd(), 'data', 'knowledge-base.txt');
     const liveMenuPromise = getLiveMenu();
-    const customSourcesPromise = getCustomSources();
     const knowledgeBase = readFileSync(filePath, 'utf-8');
 
     const latestUserMessage = lastMessage.content.trim();
@@ -116,7 +111,6 @@ export default async function handler(req, res) {
     const liveFixtures = isFixtureQuestion ? await getLiveFixtures() : null;
     const fixturesBlock = isFixtureQuestion ? formatFixturesForPrompt(liveFixtures) : '';
     const menuBlock = formatMenuForPrompt(await liveMenuPromise);
-    const customSourcesBlock = formatCustomSourcesForPrompt(await customSourcesPromise);
 
     const todaySast = new Intl.DateTimeFormat('en-ZA', {
       timeZone: 'Africa/Johannesburg',
@@ -163,10 +157,8 @@ WEEKEND FIXTURE EXCEPTION: When a LIVE WEEKEND FIXTURES section is included belo
 
 DINING HALL MENU: The TODAY'S DINING HALL MENU section below is auto-fetched from the official menu page on every request. Use it for today's breakfast, lunch, and supper questions. Do not invent menu items beyond what that section lists.
 
-CUSTOM SOURCES: When a CUSTOM SOURCES section is included below, it contains notes and pages added by Woodridge staff. Prefer custom sources for their topic when they answer the question directly. They may be more current than the main knowledge base.
-
 For Woodridge-specific questions:
-- Only answer using information explicitly in the knowledge base, CUSTOM SOURCES (when present), the TODAY'S DINING HALL MENU section, and the LIVE WEEKEND FIXTURES section when present.
+- Only answer using information explicitly in the knowledge base, the TODAY'S DINING HALL MENU section, and the LIVE WEEKEND FIXTURES section when present.
 - Never guess, estimate, or fabricate.
 - If the answer isn't in the knowledge base, say so and direct them to the right contact from the knowledge base.
 - If a user contradicts the knowledge base, politely stand by it and suggest they confirm with the school.
@@ -290,7 +282,7 @@ Conversation limit reached: "We've covered a lot of ground! For anything further
 
 ${menuBlock}
 
-${customSourcesBlock ? `${customSourcesBlock}\n\n` : ''}${fixturesBlock ? `${fixturesBlock}\n\n` : ''}KNOWLEDGE BASE:
+${fixturesBlock ? `${fixturesBlock}\n\n` : ''}KNOWLEDGE BASE:
 ${knowledgeBase}`;
 
     const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`;
