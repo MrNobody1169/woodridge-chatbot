@@ -1,9 +1,10 @@
 const TOPIC_RULES = [
   { topic: 'safeguarding', pattern: /guardian|bully|abuse|safeguard|saps|10111/i },
   { topic: 'wellbeing', pattern: /mental health|wellbeing|well-being|sadag|distress|counsel/i },
-  { topic: 'fees', pattern: /fee|fees|skoolgeld|tuition|cost|price|pay|payment|billing|rebate|discount/i },
+  { topic: 'fees', pattern: /\b(?:fee|fees|skoolgeld|tuition|cost|price|pay|payment|billing|rebate|discount)s?\b/i },
+  { topic: 'staff', pattern: /\b(?:who(?:'s| is)|staff member|teacher|headmaster|deputy head|principal)\b/i },
   { topic: 'bursaries', pattern: /bursary|bursaries|financial aid|beurs/i },
-  { topic: 'boarding', pattern: /board|boarding|hostel|residence|house parent|weekend leave/i },
+  { topic: 'boarding', pattern: /\b(?:boarding|hostel|residence|house parent|weekend leave)\b/i },
   { topic: 'admissions', pattern: /apply|application|admission|admissions|enrol|enroll|register|aansoek|melanie darlow|admin fee/i },
   { topic: 'medical', pattern: /medical|health|sanatorium|sick|medication|doctor|nurse/i },
   { topic: 'complaints', pattern: /complaint|unhappy|frustrated|problem with/i },
@@ -25,7 +26,6 @@ const STRONG_KB_GAP_PATTERNS = [
     `don'?t have (?:the |a |any )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`,
     'i',
   ),
-  /i don'?t have that/i,
   /not (?:in|from) (?:the |my )?knowledge base/i,
   /isn'?t in (?:the |my )?knowledge base/i,
   new RegExp(
@@ -36,14 +36,10 @@ const STRONG_KB_GAP_PATTERNS = [
     `(?:can't|cannot) (?:provide|give|confirm) (?:the |a )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`,
     'i',
   ),
-  /unable to confirm/i,
   /no (?:specific )?information (?:in|from) (?:the )?knowledge base/i,
-  /best bet is to contact/i,
-  /they'?ll give you a definitive answer/i,
   /for a definitive answer regarding (?:the )?(?:cost|price|fee|amount|rate)/i,
   /answer isn'?t in the knowledge base/i,
   /if the answer isn'?t in the knowledge base/i,
-  /i can'?t confirm (?:that|this|whether)/i,
   /het nie daardie detail nie/i,
   /het nie daardie inligting nie/i,
   /ek het nie.*(?:detail|inligting|prys|koste) nie/i,
@@ -56,17 +52,13 @@ const STRONG_KB_GAP_PATTERNS = [
 const PARTIAL_KB_GAP_PATTERNS = [
   /worth confirming directly with the school/i,
   /for anything time-sensitive/i,
-  /my information is current as of may 2026/i,
   /confirm (?:that|this|directly) with (?:the school|woodridge|reception)/i,
   /(?:please )?check with (?:the school|woodridge|reception)/i,
   /double-check with/i,
   /for how woodridge does this, contact/i,
-  /do not invent/i,
-  /direct users to the timetable/i,
   /fixtures (?:are )?subject to change/i,
   /always confirm with/i,
   /suggest they confirm with the school/i,
-  /politely stand by it and suggest they confirm/i,
   /vir enigiets tydgevoelig/i,
   /bevestig (?:dit )?direk by die skool/i,
 ];
@@ -84,7 +76,26 @@ const NOT_KB_GAP_PATTERNS = [
   /happy to share what makes it distinctive/i,
   /i'?m sorry to hear that\. the best person to help/i,
   /i can hear this is a difficult situation/i,
+  /thank you for the feedback/i,
+  /you'?re welcome/i,
+  /is there anything else i can help/i,
 ];
+
+/**
+ * @param {string} reply
+ */
+function admitsMissingKbValue(reply) {
+  const missingValue = new RegExp(
+    `(?:don'?t|do not) have (?:the |a |any )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`,
+    'i',
+  );
+  if (missingValue.test(reply)) return true;
+  if (/not (?:in|from) (?:the |my )?knowledge base|isn'?t in (?:the |my )?knowledge base/i.test(reply)) {
+    return true;
+  }
+  if (/(?:can't|cannot) find (?:that|this|the answer)/i.test(reply)) return true;
+  return false;
+}
 
 /**
  * @param {string} reply
@@ -111,19 +122,24 @@ function isMostlyReferral(reply) {
 }
 
 /**
- * Broad topic bucket for filtering in Sheets. Uses recent user messages so
- * follow-ups like "college" inherit context from earlier questions.
+ * Broad topic bucket for filtering in Sheets. Classifies the current question
+ * first; only falls back to earlier messages in the session for short
+ * follow-ups (e.g. "college" after "what are the boarding options").
  * @param {string} currentQuestion
  * @param {string[]} userQuestionsInSession
  */
 export function classifyTopic(currentQuestion, userQuestionsInSession) {
-  const recent = userQuestionsInSession.slice(-4);
-  const context = recent.join(' ').toLowerCase();
+  const current = (currentQuestion || '').trim().toLowerCase();
 
   for (const { topic, pattern } of TOPIC_RULES) {
-    if (pattern.test(context)) {
-      return topic;
-    }
+    if (pattern.test(current)) return topic;
+  }
+
+  const prior = userQuestionsInSession.slice(0, -1).slice(-3);
+  const priorContext = prior.join(' ').toLowerCase();
+
+  for (const { topic, pattern } of TOPIC_RULES) {
+    if (pattern.test(priorContext)) return topic;
   }
 
   return 'general';
@@ -145,21 +161,6 @@ export function detectKbGap(reply, { topic } = {}) {
 
   if (STRONG_KB_GAP_PATTERNS.some((pattern) => pattern.test(text))) return 'yes';
 
-  const partialHits = PARTIAL_KB_GAP_PATTERNS.filter((pattern) => pattern.test(text)).length;
-  if (partialHits >= 2) return 'partial';
-  if (partialHits >= 1 && isMostlyReferral(text)) return 'partial';
-  if (partialHits >= 1 && !looksSubstantive(text)) return 'partial';
-
-  if (
-    isMostlyReferral(text) &&
-    /definitive|exact detail|specific (?:detail|information|price|cost|fee|amount|rate)|not sure/i.test(
-      text,
-    )
-  ) {
-    return 'partial';
-  }
-
-  // Procedural context + explicit missing value (e.g. form steps known, price not).
   if (
     /however,?\s+/i.test(text) &&
     new RegExp(`(?:don'?t|do not) have (?:the |a |any )?(?:specific |exact )?(?:${GAP_VALUE_NOUNS})`, 'i').test(
@@ -167,6 +168,20 @@ export function detectKbGap(reply, { topic } = {}) {
     )
   ) {
     return 'yes';
+  }
+
+  const substantive = looksSubstantive(text);
+  if (substantive && !admitsMissingKbValue(text)) return 'no';
+
+  const partialHits = PARTIAL_KB_GAP_PATTERNS.filter((pattern) => pattern.test(text)).length;
+  if (partialHits >= 2) return 'partial';
+  if (partialHits >= 1 && isMostlyReferral(text)) return 'partial';
+
+  if (
+    isMostlyReferral(text) &&
+    admitsMissingKbValue(text)
+  ) {
+    return 'partial';
   }
 
   return 'no';
