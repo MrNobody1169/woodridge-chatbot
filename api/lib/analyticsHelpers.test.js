@@ -38,6 +38,45 @@ test('classifyTopic inherits prior topic for short follow-ups', () => {
   assert.equal(classifyTopic('college', session), 'boarding');
 });
 
+test('classifyTopic tags boarding contact question despite boarding typo', () => {
+  const question =
+    'who can i contact if i want to ask a question about boys boardinng';
+  assert.equal(classifyTopic(question, [question]), 'boarding');
+});
+
+test('classifyTopic tags sport and extramurals separately from academics', () => {
+  assert.equal(
+    classifyTopic("I've heard that sport is compulsory in the prep. what if my child is not sporty and more into art", [
+      "I've heard that sport is compulsory in the prep. what if my child is not sporty and more into art",
+    ]),
+    'sport',
+  );
+  assert.equal(
+    classifyTopic('Is there a fixture this weekend?', ['Is there a fixture this weekend?']),
+    'sport',
+  );
+  assert.equal(
+    classifyTopic('What was the 2025 matric average?', ['What was the 2025 matric average?']),
+    'academics',
+  );
+});
+
+test('classifyTopic tags job applications as admissions not staff', () => {
+  assert.equal(
+    classifyTopic('I need to apply for the Business Studies teacher position', [
+      'I need to apply for the Business Studies teacher position',
+    ]),
+    'admissions',
+  );
+});
+
+test('classifyTopic tags open day as admissions', () => {
+  assert.equal(
+    classifyTopic('when is the next open day', ['when is the next open day']),
+    'admissions',
+  );
+});
+
 test('detectKbGap flags missing price even when procedural context is provided', () => {
   assert.equal(
     detectKbGap(HOSTEL_PRICE_REPLY, {
@@ -71,7 +110,7 @@ test('detectKbGap partial when hedged fixture reply does not answer the when que
   const reply =
     'Fixtures are subject to change. For the latest times, check the derby-days page or contact the sports office.';
   assert.equal(
-    detectKbGap(reply, { topic: 'academics', question: 'When is the next rugby derby?' }),
+    detectKbGap(reply, { topic: 'sport', question: 'When is the next rugby derby?' }),
     'partial',
   );
 });
@@ -112,7 +151,7 @@ test('detectKbGap stays no for casual acknowledgements', () => {
 test('detectKbGap partial when yes-no question gets unable to confirm', () => {
   assert.equal(
     detectKbGap('I am unable to confirm whether that event is still on the calendar.', {
-      topic: 'academics',
+      topic: 'sport',
       question: 'Is the derby still on Saturday?',
     }),
     'partial',

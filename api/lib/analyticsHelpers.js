@@ -2,14 +2,23 @@ const TOPIC_RULES = [
   { topic: 'safeguarding', pattern: /guardian|bully|abuse|safeguard|saps|10111/i },
   { topic: 'wellbeing', pattern: /mental health|wellbeing|well-being|sadag|distress|counsel/i },
   { topic: 'fees', pattern: /\b(?:fee|fees|skoolgeld|tuition|cost|price|pay|payment|billing|rebate|discount)s?\b/i },
-  { topic: 'staff', pattern: /\b(?:who(?:'s| is)|staff member|teacher|headmaster|deputy head|principal)\b/i },
   { topic: 'bursaries', pattern: /bursary|bursaries|financial aid|beurs/i },
-  { topic: 'boarding', pattern: /\b(?:boarding|hostel|residence|house parent|weekend leave)\b/i },
-  { topic: 'admissions', pattern: /apply|application|admission|admissions|enrol|enroll|register|aansoek|melanie darlow|admin fee/i },
+  { topic: 'boarding', pattern: /\b(?:boarding|hostel|residence|house parent|weekend leave|boys?\s+board|girls?\s+board|boarders?)\b/i },
+  { topic: 'admissions', pattern: /apply|application|admission|admissions|enrol|enroll|register|aansoek|melanie darlow|admin fee|open day/i },
+  {
+    topic: 'staff',
+    pattern:
+      /\b(?:who(?:'s| is)|staff member|teacher|headmasters?|deputy head|principal|head of)\b/i,
+  },
   { topic: 'medical', pattern: /medical|health|sanatorium|sick|medication|doctor|nurse/i },
   { topic: 'complaints', pattern: /complaint|unhappy|frustrated|problem with/i },
   { topic: 'foreign_nationals', pattern: /visa|passport|international|foreign|study permit/i },
-  { topic: 'academics', pattern: /academic|grade|subject|curriculum|exam|matric|sport|extracurric/i },
+  {
+    topic: 'sport',
+    pattern:
+      /\b(?:sport|sports|sporting|extramural|extramurals|extracurric(?:ular)?|fixture|fixtures|derby|derbies|rugby|hockey|cricket|netball|water\s*polo|tennis|squash|soccer|equestrian|athletics|trail\s*running|mountain\s*biking|surf\s*lifesaving|lifesaving|crossfit|challenge\s*course|outdoor\s*education)\b/i,
+  },
+  { topic: 'academics', pattern: /academic|grade|subject|curriculum|exam|matric/i },
   { topic: 'off_topic', pattern: /wouldn't be much help with that one|set up specifically for woodridge-related/i },
 ];
 
@@ -248,6 +257,18 @@ function assessAnswerCoverage(intent, reply) {
 }
 
 /**
+ * Normalize common parent typos before topic regex matching.
+ * @param {string} text
+ */
+function normalizeForTopicClassification(text) {
+  return text
+    .toLowerCase()
+    .replace(/boardin+g/g, 'boarding')
+    .replace(/boardng/g, 'boarding')
+    .replace(/boaridng/g, 'boarding');
+}
+
+/**
  * Broad topic bucket for filtering in Sheets. Classifies the current question
  * first; only falls back to earlier messages in the session for short
  * follow-ups (e.g. "college" after "what are the boarding options").
@@ -255,17 +276,20 @@ function assessAnswerCoverage(intent, reply) {
  * @param {string[]} userQuestionsInSession
  */
 export function classifyTopic(currentQuestion, userQuestionsInSession) {
-  const current = (currentQuestion || '').trim().toLowerCase();
+  const current = normalizeForTopicClassification((currentQuestion || '').trim());
 
   for (const { topic, pattern } of TOPIC_RULES) {
     if (pattern.test(current)) return topic;
   }
 
-  const prior = userQuestionsInSession.slice(0, -1).slice(-3);
-  const priorContext = prior.join(' ').toLowerCase();
+  const prior = userQuestionsInSession
+    .slice(0, -1)
+    .slice(-3)
+    .map((q) => normalizeForTopicClassification(q))
+    .join(' ');
 
   for (const { topic, pattern } of TOPIC_RULES) {
-    if (pattern.test(priorContext)) return topic;
+    if (pattern.test(prior)) return topic;
   }
 
   return 'general';
