@@ -1,15 +1,15 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { ASSISTANT_NAME, SCHOOL_NAME } from './lib/branding.js';
-import { classifyTopic, detectKbGap } from './lib/analyticsHelpers.js';
+import { ASSISTANT_NAME, SCHOOL_NAME } from '../lib/branding.js';
+import { classifyTopic, detectKbGap } from '../lib/analyticsHelpers.js';
 import {
   formatFixturesForPrompt,
   getLiveFixtures,
   looksLikeFixtureQuestion,
-} from './lib/fetchFixtures.js';
-import { formatMenuForPrompt, getLiveMenu } from './lib/fetchMenu.js';
-import { logQuestionToSheet, normalizeSessionId } from './lib/logToSheet.js';
-import { jsonError, messageForGeminiStatus } from './lib/userFacingErrors.js';
+} from '../lib/fetchFixtures.js';
+import { formatMenuForPrompt, getLiveMenu } from '../lib/fetchMenu.js';
+import { logQuestionToSheet, normalizeSessionId } from '../lib/logToSheet.js';
+import { jsonError, messageForGeminiStatus } from '../lib/userFacingErrors.js';
 
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',

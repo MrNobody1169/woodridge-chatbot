@@ -3,7 +3,7 @@ import {
   formatFixturesForPrompt,
   looksLikeFixtureQuestion,
   parseFixturesFromHtml,
-} from '../api/lib/fetchFixtures.js';
+} from '../lib/fetchFixtures.js';
 import { readFileSync } from 'fs';
 
 const sampleQuestions = [

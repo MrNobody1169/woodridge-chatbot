@@ -5,7 +5,7 @@ import {
   isMenuForToday,
   parseMenuDateKey,
   parseMenuFromHtml,
-} from '../api/lib/fetchMenu.js';
+} from '../lib/fetchMenu.js';
 import { readFileSync } from 'fs';
 
 console.log('--- Date helpers ---');
