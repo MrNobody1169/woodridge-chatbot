@@ -1,3 +1,5 @@
+import { SCHOOL_EMAIL, SCHOOL_PHONE } from '../constants/branding';
+
 export default function InputBar({ input, setInput, onSend, onKeyDown, disabled, isLimitReached, isMobile }) {
   if (isLimitReached) {
     return (
@@ -13,7 +15,7 @@ export default function InputBar({ input, setInput, onSend, onKeyDown, disabled,
         <p style={{ margin: '0 0 8px 0', fontWeight: 'bold' }}>Conversation limit reached</p>
         <p style={{ margin: 0 }}>
           To continue, please contact the school directly at{' '}
-          <strong>marketing@woodridge.co.za</strong> or call <strong>041 492 0005</strong>
+          <strong>{SCHOOL_EMAIL}</strong> or call <strong>{SCHOOL_PHONE}</strong>
         </p>
       </div>
     );

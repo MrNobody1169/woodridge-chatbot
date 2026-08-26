@@ -1,12 +1,10 @@
-import { ASSISTANT_NAME } from '../constants/branding';
-
-const SCHOOL_PHONE = '041 492 0005';
+import { ASSISTANT_NAME, SCHOOL_EMAIL, SCHOOL_PHONE } from '../constants/branding';
 
 const FALLBACK_BY_CODE = {
   busy: `The assistant is busy right now. Please wait a moment and try again, or call the school on ${SCHOOL_PHONE}.`,
   unavailable: `The assistant is temporarily unavailable. Please try again shortly, or call the school on ${SCHOOL_PHONE}.`,
   forbidden: `This page cannot connect to the ${ASSISTANT_NAME} from here. Please use the chat on woodridge.co.za, or call the school on ${SCHOOL_PHONE}.`,
-  limit: `You've reached the conversation limit for this session. Please contact the school at marketing@woodridge.co.za or call ${SCHOOL_PHONE}.`,
+  limit: `You've reached the conversation limit for this session. Please contact the school at ${SCHOOL_EMAIL} or call ${SCHOOL_PHONE}.`,
   invalid: `Something went wrong with that message. Please try again.`,
   empty: `Please type a question before sending.`,
   tooLong: `That message is too long. Please shorten it and try again.`,
