@@ -7,10 +7,10 @@ export default function PrivacyNote({ isMobile }) {
         paddingBottom: isMobile ? 'max(4px, env(safe-area-inset-bottom))' : '6px',
         fontSize: '9px',
         lineHeight: 1.3,
-        color: '#b8a998',
+        color: '#64748b',
         textAlign: 'center',
         fontFamily: 'sans-serif',
-        background: '#faf8f5',
+        background: '#f8fafc',
         flexShrink: 0,
       }}
     >

@@ -1,6 +1,6 @@
 /**
  * Where the user is actually using the chat (for analytics).
- * Embed on woodridge.co.za → parent page from document.referrer.
+ * Embedded iframe → parent page from document.referrer.
  * Direct on Vercel / localhost → this app's hostname.
  */
 export function getPageSource() {

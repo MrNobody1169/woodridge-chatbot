@@ -7,10 +7,10 @@ import { ASSISTANT_HEADER, WELCOME_MESSAGE } from './constants/branding';
 import { CONNECTION_ERROR_MESSAGE, getAssistantErrorMessage } from './utils/chatErrors';
 import { getPageSource } from './utils/pageSource';
 
-export const WIDGET_STATE_MESSAGE_TYPE = 'woodridge-widget-state';
+export const WIDGET_STATE_MESSAGE_TYPE = 'demobot-widget-state';
 
 const MAX_MESSAGES = 25;
-const SESSION_STORAGE_KEY = 'woodridge_chat_session_id';
+const SESSION_STORAGE_KEY = 'demobot_chat_session_id';
 
 function getSessionId() {
   try {
@@ -96,31 +96,31 @@ export default function App() {
   };
 
   return (
-    <div className="woodridge-widget-root">
+    <div className="demobot-widget-root">
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className={`woodridge-launcher${isOpen ? ' woodridge-launcher--hidden' : ''}`}
+        className={`demobot-launcher${isOpen ? ' demobot-launcher--hidden' : ''}`}
         title={`Chat with ${ASSISTANT_HEADER}`}
         aria-label={isOpen ? 'Close chat' : `Open ${ASSISTANT_HEADER}`}
       >
         <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white" aria-hidden>
           <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
-          <circle cx="7" cy="12" r="1.5" fill="#dd952d" />
-          <circle cx="12" cy="12" r="1.5" fill="#dd952d" />
-          <circle cx="17" cy="12" r="1.5" fill="#dd952d" />
+          <circle cx="7" cy="12" r="1.5" fill="#5eead4" />
+          <circle cx="12" cy="12" r="1.5" fill="#5eead4" />
+          <circle cx="17" cy="12" r="1.5" fill="#5eead4" />
         </svg>
       </button>
 
       {isOpen && (
         <div
-          className={`woodridge-panel ${isMobile ? 'woodridge-panel--mobile' : 'woodridge-panel--desktop'}`}
+          className={`demobot-panel ${isMobile ? 'demobot-panel--mobile' : 'demobot-panel--desktop'}`}
           role="dialog"
           aria-label={`${ASSISTANT_HEADER} chat`}
         >
           <div
             style={{
-              background: 'linear-gradient(135deg, #433205 0%, #5a4408 100%)',
+              background: 'linear-gradient(135deg, #134e4a 0%, #0f766e 100%)',
               color: 'white',
               padding: isMobile ? '10px 14px' : '8px 20px',
               fontWeight: 'bold',
@@ -128,7 +128,7 @@ export default function App() {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              borderBottom: '2px solid rgba(221, 149, 45, 0.65)',
+              borderBottom: '2px solid rgba(94, 234, 212, 0.45)',
               minHeight: isMobile ? '60px' : '72px',
               flexShrink: 0,
               paddingTop: isMobile ? 'max(10px, env(safe-area-inset-top))' : undefined,
@@ -143,13 +143,12 @@ export default function App() {
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0,
-                  background: 'rgba(255, 255, 255, 0.08)',
+                  background: 'rgba(255, 255, 255, 0.1)',
                   borderRadius: '8px',
-                  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.2)',
                 }}
               >
                 <img
-                  src="/woodridge logo.svg"
+                  src="/demobot-mark.svg"
                   alt=""
                   style={{ width: '95%', height: '95%', objectFit: 'contain' }}
                 />

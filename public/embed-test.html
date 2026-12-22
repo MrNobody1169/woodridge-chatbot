@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Woodridge embed test page</title>
+  <title>demoBot embed test</title>
   <style>
     body {
       font-family: sans-serif;
@@ -11,9 +11,9 @@
       margin: 40px auto;
       padding: 0 20px 120px;
       min-height: 100vh;
-      background: #f5f0e8;
+      background: #f0fdfa;
     }
-    h1 { color: #433205; }
+    h1 { color: #134e4a; }
     p { line-height: 1.6; color: #333; }
     code { font-size: 0.9em; }
     .tip {
@@ -21,23 +21,20 @@
       padding: 12px 14px;
       background: #fff;
       border-radius: 8px;
-      border: 1px solid rgba(221, 149, 45, 0.35);
+      border: 1px solid rgba(15, 118, 110, 0.3);
       font-size: 14px;
     }
   </style>
 </head>
 <body>
-  <h1>Mock school page</h1>
+  <h1>Mock school page (demoBot)</h1>
   <p>
-    Same embed script as woodridge.co.za, loading chat from <strong>this machine</strong>
-    (not production).
+    Embed script loads the chat from this machine when you run locally with a full API host
+    (<code>vercel dev</code>).
   </p>
   <div class="tip">
-    <strong>Local test:</strong> run <code>npm run dev</code>, open this page, hard-refresh
-    (Ctrl+Shift+R). Click the orange button — you should get the same floating card as on
-    <code>/</code> (same layout as the live school site).
+    Try: Grade 8 fees, boarding, open day, today’s menu, this weekend’s fixtures.
   </div>
-  <!-- No async — so the script can detect localhost and load the local iframe -->
-  <script src="/woodridge-embed.js"></script>
+  <script src="/demobot-embed.js"></script>
 </body>
 </html>

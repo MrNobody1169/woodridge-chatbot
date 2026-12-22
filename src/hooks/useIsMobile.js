@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export const VIEWPORT_MESSAGE_TYPE = 'woodridge-viewport';
+export const VIEWPORT_MESSAGE_TYPE = 'demobot-viewport';
 
 /** Cross-origin embed cannot call matchMedia on window.top (SecurityError). */
 function isCrossOriginEmbed() {

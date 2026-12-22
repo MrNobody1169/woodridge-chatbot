@@ -1,1643 +1,189 @@
-WOODRIDGE COLLEGE & PREPARATORY — MASTER AI ASSISTANT KNOWLEDGE BASE
-Last updated: June 2026 (site crawl verified)
-Source: woodridge.co.za, parent portals, and official school documents
+NORTHSHORE COLLEGE & PREPARATORY — DEMO SCHOOL KNOWLEDGE BASE
+================================================================
+Sample data for the demoBot product. Northshore is a fictional independent
+school (ISASA / IEB style) used only for demonstrations.
+Last reviewed: August 2026.
 
-=== ABOUT WOODRIDGE COLLEGE & PREPARATORY ===
+=== ABOUT ===
+Northshore College & Preparatory School is an independent co-educational day and
+boarding school near Somerset West, Western Cape, South Africa. Demo enrolment
+is about 760 pupils across Pre-Primary, Preparatory (Grades 1–7), and College
+(Grades 8–12).
 
-Woodridge College & Preparatory School is a prestigious independent co-educational school in South Africa, accredited by ISASA (Independent Schools Association of Southern Africa) and a proud member of the Independent Examinations Board (IEB). Founded in 1936, it caters for just over 800 day and boarding pupils from local, national, and international backgrounds.
-It is situated on a picturesque 365-acre eco-estate between Gqeberha (formerly Port Elizabeth) and Jeffreys Bay in the Eastern Cape — approximately 40km from each, and 9km from Crossways Farm Village — surrounded by rich coastal fynbos. Enrolment begins from as young as two years old (Pre-Primary ages 2–6).
-The school is rooted in honesty, respect, and integrity, fostering a genuine sense of belonging where every pupil is known, valued, and supported.
+Motto: Learn Boldly. Live Well.
+Founded: 1968 (demo history).
+Campus: hillside estate with sports fields, boarding houses, dining hall, arts
+block, and outdoor education programme.
 
-VISION: More than a school...an experience.
-MISSION: To provide a distinctive experience in a unique, natural environment where all belong and are empowered to realise their full potential.
-MOTTO: Fideliter (Latin) — Faithfully.
+Strengths (demo messaging):
+- IEB academics with small classes
+- Boarding from Grade 5 with live-in house parents
+- Competitive sport and strong drama / music
+- Day and boarding families from across South Africa
 
-COLLEGE HEADMASTER: Luke Hartley 
-PREPARATORY HEADMASTER: Cliff Reed
-HEAD OF PRE-PRIMARY: Jen Scheepers
-
-CORE VALUES:
-- Mutual respect and dignity
-- Integrity and honesty
-- Empathy and interaction
-- Tenacity and teamwork
-- Appreciation and care for the environment
-- Kindness, love, trust, compassion, determination, and confidence
-
-The school believes that pupils have the right to learn, staff have the right to teach, and parents have the right to service.
-
-SCHOOL COLOURS & CREST:
-Official school colours are brown, yellow (gold), and white. These are used across uniforms, sports kit, marketing, and official branding.
-
-- Brown: The primary school colour — featured on blazers, formal and sports uniforms, and the school crest.
-- Yellow (gold): Used on inter-house shirts, swimming caps, and as an accent colour alongside brown and white in official materials and campus branding.
-- White: Formal shirts and blouses, and contrast elements on uniforms and crest.
-
-The Woodridge school crest is the official emblem of the College and Preparatory School. The Latin motto Fideliter ("Faithfully") appears on the crest — the same motto used in the school's identity. The crest is worn on the official school blazer (Number 1 uniform) and appears on official documents, the website, and school communications. Alumni are referred to as Old Woodridgeans.
-
-HISTORY:
-- 1862: The Divisional Council of Kariega (formerly Uitenhage) granted a license to Henry William Carpenter Cadle to operate the Cadle Hotel. The heart of the Prep School stems from this nineteenth-century hotel, which was a popular honeymoon destination and quaintly nicknamed 'Cuddles'. Some of the happy couples' name engravings can still be seen on the windows of the main admin building and the Prep Headmaster's office.
-- 1916–1924: The Cadle Hotel ceased operations in 1916 and was purchased in 1924 by Dr George Porter Mathew as a family weekend retreat.
-- Founding Plan: Upon Dr Mathew's retirement, his daughter Mervynne Mathew and son-in-law Leslie Carter convinced him to let them start a school during the Great Depression. They chose the name "Woodridge" to suit its natural surroundings.
-- January 1936: Woodridge Preparatory School opened with just two boys and a girl on the first day. It was started with no external funding. Undaunted, the Carters toured the area to inform locals about the school.
-- Post-WWII: Following the end of the Second World War in 1945, student numbers finally increased to the planned maximum of 80 pupils.
-- 1957: Leslie Carter handed ownership of the school to the Woodridge Trust to ensure its perpetuation.
-- 1965: Parents experienced difficulty placing sons in private senior schools after completing their Preparatory education at Woodridge. A decision was taken to establish Woodridge College, developing it along the ideals successfully applied at Gordonstoun School in Scotland.
-- 1966: The first four Standard 7 (Grade 9) pupils were accepted into the College, while ten Standard 6 (Grade 8) boys at the Prep school were regarded as part of the new senior school. At the end of the year, Mr Leslie Carter retired. The Trust appointed Mr Keith Starck to run the College, while Leslie’s son, Roger Carter, oversaw the Preparatory School.
-- 1967: The College officially opened with 27 pupils across Standards 6, 7, and 8, alongside 80 pupils in the Preparatory School.
-- 1968: Following the passing of Mr Leslie Carter, the school's first permanent brick structure was built and named after him.
-- 1971: Wooden houses were purchased from the new Van Stadens bridge contractors after the bridge structure was completed. These became, and remain, the nucleus of Kohler House (the boys' dormitory).
-- 1972: The Prep grew to 110 pupils, and the College expanded to 180 pupils.
-- Co-Education: While initially intended as a boys' school, daughters of staff and neighbours were historically allowed to attend up to Standard 3. Following increasing parent requests, the official policy changed; the first official girls were accepted and matriculated in 1980. Today, girls make up nearly half of the total enrolment.
-- Early 1990s: The school introduced the "day scholar" option. Today, about 300 pupils are bussed daily from Gqeberha, Kariega, Jeffreys Bay, Hankey, St Francis, and other locations.
-- Milestones: The Prep celebrated its 75th anniversary in 2011, and the College celebrated its 50th anniversary in 2016. Enrolment across both schools has grown to nearly 800 pupils.
-- 2017: A fire devastated much of the campus. The school was rebuilt with purpose, providing modern and sustainable infrastructure. Recovery and ongoing campus upgrades continue to be supported in part through the Woodridge Foundation.
-
-GOVERNANCE: Woodridge is governed as an independent school under the Woodridge Trust, in line with national and international practice for independent schools.
-YEARBOOK: Download the 2024 yearbook at:
-https://www.woodridge.co.za/assets/School%20yearbook/Woodridge%20Yearbook%202024-web%20version%20singlepages(1).pdf
-
-VIRTUAL TOUR:
-Explore the campus online at: https://www.woodridge.co.za/virtual-tour (interactive tour; requires a web browser with JavaScript enabled).
-
-=== OLD WOODRIDGEAN ASSOCIATION (ALUMNI) ===
-
-The Old Woodridgean Association (OWA) connects former pupils with each other and with the school. Roots trace to 1958; the OWA was officially inaugurated in June 1970 under chairman Ronnie Paxton.
-- Purpose: Reconnect with classmates, stay linked to Woodridge life, and support fundraising and campus maintenance or enhancement projects.
-- Premier 500 Club: The OWA's main fundraising initiative — members stand a chance of winning cash prizes throughout the year.
-- Register or update your details: https://woodridge.devman.co.za/devman/web/findme/
-- OWA website: https://oldwoodridgean.co.za/
-- Contact: Natasha Reid | natasha.reid@woodridge.co.za (include your name, years in and out of Woodridge, and current email address for any OWA enquiry).
-
-=== WOODRIDGE PARENTS' ASSOCIATION (WPA) ===
-
-The Woodridge Parents' Association no longer exists.
-
-If parents ask about the WPA, the parents' association, parent representation, or where to send comments, suggestions, or complaints at a parent-body level, respond with:
-
-"The Woodridge Parents' Association no longer exists. Parents with comments, suggestions, or complaints can direct them to sarah.moodley@woodridge.co.za (Prep & Pre-Primary) and hajira.dladla@woodridge.co.za (College). They will direct queries to the correct individual internally."
-
-Do not refer parents to the old WPA website (woodridge.co.za/wpa) or info@woodridgeparents.co.za — these are no longer active for this purpose.
-
-For urgent operational matters (buses, admissions, medical, discipline), parents should still contact the relevant school department directly (see CONTACT & DIRECTORY section).
-
-=== WOODRIDGE FOUNDATION ===
-
-The Woodridge Foundation is a separate non-profit company (NPC) and Public Benefit Organisation (PBO). Woodridge College & Preparatory School is its sole beneficiary. It is governed by a Board of Directors comprising independent alumni and ex officio representatives of the Woodridge Trust and the Old Woodridgean Association.
-- Mission: Keep a Woodridge education accessible through bursary and social support, and fund infrastructure and the outdoor "experience" that defines the school.
-- Fundraising target: R70 million by 2036, coinciding with the Prep centenary (founded 1936) and the school's 100th anniversary celebrations.
-- Focus areas: Bursary and accessibility fund | Post-2017 campus rebuild and ongoing infrastructure | Centenary Endowment Fund (long-term fund toward 2036) | Outdoor education and character-building programmes.
-- Section 18A tax certificates are available on request for qualifying donations.
-- Donate to the bursary programme: https://www.woodridge.co.za/foundation-bursary-fund
-- Contact the Foundation team: https://www.woodridge.co.za/get-in-touch-woodridge-foundation
-- Woolworths MyDifference: Parents, staff, alumni, and friends can nominate Woodridge as a loyalty cause at no cost via the Woolworths app (MySchool/MyVillage/MyPlanet successor programme).
-- Fideliter Trust: A separate UK-registered charity (England & Wales) supporting Woodridge and the surrounding community; operates independently under UK charity law. Donations available via the Foundation bursary page.
-
-INFRASTRUCTURE FUNDRAISING PROJECTS:
-Source: https://www.woodridge.co.za/foundation-infrastructure-fund
-- Aquatic & Fitness Centre: Additional pool space for growing pupil numbers across College and Prep aqua activities. Gym will be positioned adjacent to the aquatic centre for holistic training and pupil rehabilitation. Includes viewing facility on Monaghan field.
-- The Woodpecker: Replacement for the pub lost in the June 2017 fire — a social space for Old Woodridgeans, parents, and friends, with boardroom facilities, museum, and archives. Enhances the Noël Westcott Grandstand.
-- Current smaller projects: Prep bus line-up area upgrade, squash courts quad upgrade, coffee shop upgrade, prep admin office upgrade, college staffroom upgrade, college reception upgrade, notice boards, and score boards.
-- Donate to infrastructure projects: https://woodridge.devman.co.za/devman/infrastructure/giving/
+Demo website: https://demo.northshore.school
+Virtual tour: https://demo.northshore.school/virtual-tour
 
 === SCHOOL STRUCTURE ===
-
-Woodridge consists of three distinct school phases on one shared campus:
-1. Pre-Primary — From age 2 to Grade R. (Head: Jen Scheepers)
-2. Preparatory School (Prep) — Primary grades split into Foundation and Intermediate Phases (Grades 1–7). (Head: Cliff Reed)
-3. College — High school Grades 8 to 12. (Headmaster: Luke Hartley)
-
-Day scholars are accommodated from Pre-Primary through Grade 12. Boarding is available from Grade 4 through Grade 12 only (Grades 1–3 are day scholars).
-
-=== BOARDING ===
-
-Boarding is a core part of the Woodridge experience — a home away from home for pupils from Grade 4 to 12, drawn from the Eastern Cape, other South African provinces, and countries worldwide. The school operates on Christian principles; the spiritual well-being of boarders is a priority.
-Director of Boarding: Christoff Opperman (084 582 1006 | see Staff Directory).
-Official handbooks (source documents):
-- College Boarding Handbook 2026: https://www.woodridge.co.za/assets/Boarding/2026%20Woodridge%20College%20Boarding%20Handbook%20Oct%202025%20update-final_compressed.pdf
-- Preparatory Boarding Booklet: https://www.woodridge.co.za/assets/Boarding/_Woodridge%20Preparatory%20Boarding%20Booklet.pdf
-
-PREPARATORY BOARDING (GRADES 4–7):
-- Two residences: Oriole (girls, Gr 4–7) — Head of House: Lerischia Scheepers | Kingfisher (boys, Gr 4–7) — Head of House: Nick Stephenson.
-- Separate boys' and girls' accommodation, each with a communal lounge and wireless internet throughout the residence.
-- Core values: Family, Compassion, Humility, Pride in oneself, Servant heart.
-
-Prep daily routine (approximate):
-- 06:15 Wake-up, get dressed, brush teeth, make beds
-- 06:45 Breakfast | 07:45 Dismissed to school
-- 10:30 Break | 16:30+ Free time | 17:30 Supper | Evening shower | Device time (see below) | Bedtime Grade 4s from 20:00, Grade 5–7 from 20:30
-
-Prep device usage times:
-- Monday–Thursday: 19:15–20:00 (once room is tidy, laundry sorted, and ready for next school day)
-- Friday: 15:00–16:00 and 19:00–20:00 (if ready for sports fixtures)
-- Saturday & Sunday: Maximum 1 hour total; messaging/calling home allowed during the day under duty master discretion; no device time after 19:30 on Sunday
-
-Prep weekend leave & exeats:
-- Unless the house parent is informed via correct channels, the school assumes the child is staying in for the weekend.
-- Going out with a friend requires written consent from both sets of parents (email/WhatsApp to house parent). Bus pass needed if using day-scholar buses — contact Lizaan Stamos (lizaan.stamos@woodridge.co.za).
-- Friday: may leave campus after 13:30 (if no school commitment), no later than 18:00.
-- Saturday: may leave after breakfast or after sport.
-- Return: by 18:30 Sunday evening, or by 07:30 Monday morning (must have time to prepare for school).
-- Dress: leave in sports kit or school clothes; return Sunday in civvies OK, but Monday return must be in full school uniform.
-- Start of each term: ALL boarders must return by 17:00 the evening before school starts, in full school tracksuits. No lunch served on arrival day.
-- Half-terms: boarders MUST be collected or transport arranged with the school — boarding closes completely.
-- Signing out is done exclusively by the house parent — no exceptions.
-
-Prep homework & evenings:
-- 45–60 minute supervised homework/reading session (approx. 18:00–19:00) with duty master and intern.
-- Children encouraged to read 30 minutes Sunday–Thursday evenings.
-- TV only in rainy weather during the week (19:00–19:45 free slot); weekend viewing at duty teacher's discretion.
-
-Prep medical, laundry & practical notes:
-- All medicines must be handed to the Sanatorium for safekeeping — boarders may not keep medication.
-- Children with contagious illness are sent home — do not send a sick child to school.
-- Doctor/dental appointments should be made in holidays or over half-terms where possible.
-- Tetanus must be up to date before commencing; de-worming encouraged every six months.
-- Laundry handed in Sunday and Wednesday evenings; all clothing must be clearly labelled.
-- Tuck: perishable items must NOT be sent; a suitable tuck container required.
-- Pocket money via bank account and bank card (life skill); cash possession discouraged.
-- Passports and valuables handed to house parent for safekeeping.
-
-COLLEGE BOARDING (GRADES 8–12):
-- Four residences (six total with Prep):
-  * Carter Residence — Girls Gr 8–12 (Head of House: Juli-Anne Norton)
-  * Founders Residence — Girls (Head of House: Karen Opperman)
-  * Starck Residence — Boys Gr 8 & 9 (Head of House: Wayne Rathbone)
-  * Kohler Residence — Boys Gr 10–12 (Head of House: Tal Leshem)
-- All Grade 8 & 9 boys accommodated in Starck; Grades 10–11 mostly in Kohler; Grade 12 boarders serve as dorm seniors/leaders in both boy residences. Combined boy capacity up to ~130.
-- Each residence has a communal lounge with wireless internet. Each has a Head of House, assistant house parents, and support staff.
-
-College daily routine:
-- 06:30 Wake-up & shower | 06:50 Inspection | 07:00 Roll call | 07:15 Breakfast
-- 07:55 School starts | 14:00 Lunch | 14:20 Academic clinics | 15:00 Sport
-- 16:30 Free time | 17:45 Supper | 18:45 Roll call | 19:00 Homework (prep) session
-- 20:45 Snack | 21:30 Lights out (Gr 8–9) | 22:00 Lights out (Gr 10–12)
-
-College homework (prep) rules:
-- Absolute silence and minimal movement during prep (19:00–21:00).
-- Cellphones permitted for Gr 8–10 with duty staff permission; no phone calls during prep.
-- Only homework and revision — no projects or group work during prep.
-- Laptops for academic work only.
-
-College weekend exeats (Boardwell App):
-- Weekend leave requests submitted by Wednesday 20:00 on the Boardwell App.
-- Parents must acknowledge on Boardwell by Thursday 10:00.
-- If staying with a host family (not own parents), host family details required before approval.
-- Late requests may not be granted. House parent approves after receiving all information.
-- For school activities (fixtures, outdoor ed, cultural events): sign out on Boardwell — parent approval not required; acts as location information for staff.
-- Pupils may not sign out if it conflicts with a school commitment (e.g. sports fixture, detention).
-- Church on Sunday is compulsory for all College boarders.
-
-College weekend routine highlights:
-- Friday: afternoon activities from 14:00; roll call 19:00; lights out 22:00.
-- Saturday: wake 07:00, inspection 07:30, breakfast 08:00, supervised swimming 10:30–11:30, lunch (silence in residence), supper 17:45.
-- Sunday: inspection from 08:45, breakfast 09:00, supervised swimming, lunch in residence, boarders returning by 16:30, church 17:00 (compulsory), supper 17:45, roll call 19:00.
-- Weekend attire: Woodridge tracksuit with school shirt until lunch when supporting sport; alternatively Number 1 uniform. Civvies after lunch if changed.
-- Swimming pool: only during official supervised times (weekdays ~16:30–17:15; weekends 10:30–11:30 & 14:30–15:30). Two-piece costumes not allowed.
-
-COLLEGE & PREP — SHARED BOARDING POLICIES:
-
-Communication:
-- Boarding is a partnership between home and school. Contact the relevant Head of House for residence issues.
-- College uses the Boardwell Mobile App for weekend exeats and sign-outs. Ed-Admin Parent Portal / Edana App for school communications.
-- Weekly programme published for parents — check portal regularly.
-
-Medical care (Sanatorium):
-- Staffed by two qualified nursing sisters. Office: 041 492 2407 | Mobile: 064 619 6110 | sanatorium@woodridge.co.za
-- All boarders expected to belong to private medical aid; affidavit signed at application if not.
-- Compulsory medical questionnaire before starting: https://www.woodridge.co.za/medical-questionnaire-2026
-- Medicine policy (effective January 2025): https://www.woodridge.co.za/assets/Policies/Woodridge-Medicine-Policy%202025.pdf
-- College: all medicine must be blister-packed by a pharmacy and handed to House Parents. Staff will not count, sort, or package medication. Boarders may not carry medication except items on the permitted-possession list (e.g. life-threatening allergy meds such as EpiPen, asthma medication, throat lozenges, vitamins/probiotics, prophylactic/contraceptive products). Antihistamines, flu medication, codeine/ibuprofen analgesics, ADHD medication, antidepressants, sleeping tablets, cortisone, antibiotics, and most other medicines must be handed to House Parents. Spot checks enforce compliance; unauthorised medicine may be confiscated and treated as serious misconduct. Parents complete the medical questionnaire/indemnity at the start of each year and update each term.
-- Prep: all medicines/pills handed to Sanatorium for safekeeping and issuing.
-- Sanatorium weekend hours: Friday 07:00–19:00 | Saturday 08:00–09:00 and 17:00–18:00 | Sunday 10:00–11:00 and 15:30–16:30.
-- Physiotherapy on campus (Sophie Chandler & Associates): book via Sanatorium or https://outlook.office365.com/book/Physio1@woodridge.co.za/?ismsaljsauthenabled=true
-- College psychologists: first 4–6 sessions at no charge; book via College Reception (041 492 0005).
-
-Spiritual life:
-- Christian principles; Divinity classes Grades 8–11; compulsory Sunday church for College boarders.
-- Prep: Sunday chapel and Sunday school (led by Lerischia Scheepers); evening prayers by house parent weekly. Evening chapel services on campus are aimed at College pupils and are not compulsory for Prep boarders.
-- Weekly cell groups and bible study available; Chaplain oversees spiritual care.
-
-Travel & term logistics (official Travel Policy 2026):
-- Policy PDF: https://www.woodridge.co.za/assets/Policies/Woodridge-College-Prep-Travel-Policy%202026.pdf
-- Terms structured so pupils travel Mon/Tue at start and Thu/Fri at end — avoiding weekend travel where possible.
-- Travel Coordinator: Jo Meyer — jo.meyer@woodridge.co.za | Mobile: +27 (0)84 206 6586 | 041 492 2390. Travel information must reach Jo at least 7 days before the travel date; return arrangements must be submitted before the end of the preceding term or pupils may not be on the transport list.
-- Compulsory final assembly on the last day of term. June and November exams run through the last day — early departure means zero for missed exams. Teachers/drivers cannot transport pupils to airport/terminus before 13:30 on the last day of term; airport buses depart at 13:30 and 16:00 (allow 2+ hours after 13:30 for boarding).
-- Domestic flights on last day of term: suitable window 15:30–18:00 (no onward connections). Pupils with onward connections must stay overnight at school and travel the next day (first transport 06:00, then 09:00).
-- Extraordinary trips outside scheduled term/half-term shuttles: R450 per trip billed to account.
-- Travel dress: full Number One uniform on school transport; overnight bus travellers may wear full tracksuit/white sports shirt and acceptable sports shoes.
-- International travellers under 18: original unabridged birth certificate, current parental consent letter (dated year of travel) with certified parent ID/passport copies, passport with valid study visa, plus two school letters (prepared by travel coordinator).
-- Passports and travel documents sent to school in a sealed plastic envelope.
-- Return flights should arrive PE between 12:00–18:00; avoid last JHB–PE flight (arrives ~21:30, means arrival at Woodridge after 23:00).
-- Delayed/early arrivals: wait near the Information Desk in arrivals hall for next pick-up; carry travel coordinator's mobile number.
-- East London/Umtata route: Michelle Serfontein (072 078 3411) — independent of school; collects from and returns pupils to school.
-- Boarding closes completely over mid-term breaks — boarders must go home.
+- Pre-Primary: ages 3–5 (Grade 000–R)
+- Preparatory: Grades 1–7
+- College: Grades 8–12 (IEB NSC)
 
 === LOCATION ===
-
-Woodridge College & Preparatory School
-Situated on a 365-acre estate along the sunshine coast between Gqeberha (Port Elizabeth) and Jeffreys Bay, Eastern Cape, South Africa.
+Northshore is about 20 minutes from Somerset West / Strand. Day scholars use
+school bus routes from Stellenbosch, Somerset West, Strand, and Gordon’s Bay.
+Boarders fly into Cape Town International; transfers can be booked in advance.
 
 === CONTACT & DIRECTORY ===
+Main switchboard (College): 021 555 2401
+Prep reception: 021 555 2402
+Pre-Primary: 021 555 2403
+Admissions: Lindiwe Mokoena | admissions@northshore.demo | 021 555 2400
+Marketing / general: marketing@northshore.demo
+Finance / fees office: fees@northshore.demo | 021 555 2446
+Boarding travel bookings: travel@northshore.demo | Priya Naidoo
+Sports office: sport@northshore.demo | 021 555 2416
+Sanatorium: 021 555 2447
+Safeguarding page: https://demo.northshore.school/safeguarding
 
-PHYSICAL ADDRESS:
-Van Stadens Pass, Thornhill, 6375
-Approximately 40km from Gqeberha (Port Elizabeth) and Jeffreys Bay.
-GPS: Latitude -33.916796, Longitude 25.203623
+Leadership (demo names):
+- College Head: Dr Marcus Engelbrecht
+- Prep Head: Ms Fatima Abrahams
+- Deputy Head (Operations): Theo van Rooyen
+- Director of Sport: Keegan Pillay | keegan.pillay@northshore.demo
+- Prep Sport: Aisha September | aisha.september@northshore.demo | 021 555 2411
 
-POSTAL ADDRESS:
-PO Box 204, Thornhill, 6375
-
-PHONE NUMBERS:
-College Reception: 041 492 0005
-Preparatory Reception: 041 492 0006
-Admissions Office (Melanie Darlow): 041 492 2395
-Debtors / Accounts: 041 492 2446
-Clothing / School Shop: 041 492 2406
-Boarders' Travel Arrangements: 041 492 2390
-Day Scholar Bus Transport: 041 492 0005
-Sanatorium (Medical Clinic): 041 492 2407
-On-Campus General Practice (Dr. von Hagen): 041 492 3388
-
-EMAIL STRINGS:
-General / Marketing: marketing@woodridge.co.za
-Admissions Queries: admissions@woodridge.co.za
-Bus Coordination: bus@woodridge.co.za
-Travel / Flights: jo.meyer@woodridge.co.za
-
-OFFICE HOURS:
-Monday–Thursday: 08:00–16:30
-Friday: 08:00–15:00
-
-SOCIAL MEDIA PLATFORMS:
-Facebook: facebook.com/WoodridgeSchool
-Instagram: instagram.com/woodridgecollegeandprep
-YouTube: youtube.com/channel/UCN6OrIYEETEJSR2DYb0UxGQ
+Wellbeing:
+- Prep & Pre-Primary psychologist: Dr Nora Chetty | wellbeing.prep@northshore.demo | 082 555 3310
+- College counsellor: Sipho Dlamini | wellbeing.college@northshore.demo
+- Crisis (external): SADAG 0800 567 567
 
 === ADMISSIONS & APPLICATIONS ===
+Applications open year-round subject to places. Incomplete applications are not
+processed.
 
-Children are welcomed from Pre-Primary (Grade 0000) through to Grade 12. Boarding is available from Grade 4 through to Grade 12 only — Grades 1 to 3 are day scholars. Applications are accepted throughout the year, subject to open spots.
+Steps:
+1. Online form at https://demo.northshore.school/apply
+2. Non-refundable R1,250 administration fee
+3. Supporting documents (birth certificate, latest reports, ID/passport)
+4. Declaration from current school before processing begins
+5. Assessment / interview as required by phase
+6. Offer of place; enrolment fee equals one term’s fees on acceptance
 
-HOW TO APPLY — STEP BY STEP:
-Step 1 — Gather mandatory digital documentation.
-Step 2 — Submit the online registration via: https://woodridgecollege.ed-space.net/onlineenquiry.cfm
-Step 3 — Credit checks, financial clearance, and checks with the student's previous school are performed.
-Step 4 — The applicant's current school completes a confidential Declaration Form and transfers it directly to Woodridge.
-Step 5 — A formal interview and a physical or virtual campus tour are scheduled.
-Step 6 — Prospective candidates write an assessment proficiency exam.
-Step 7 — Successful applicants receive a formal Letter of Acceptance detailing enrolment fees.
-Step 8 — Secure enrolment by transferring the entry payment and submitting a signed parent contract to melanie.darlow@woodridge.co.za.
+Direct detailed admissions questions to Lindiwe Mokoena
+(admissions@northshore.demo | 021 555 2400).
 
-MANDATORY DOCUMENTATION ATTACHMENTS:
-- Head & shoulders photo of child (JPEG format, max 200kb)
-- Certified copy of applicant's birth certificate or official ID card
-- Certified copy of child's passport (mandatory for international nationals)
-- Latest comprehensive school transcript/report card
-- Medical aid card (both front and back view compiled into one PDF)
-- ID copies for both biological parents or legal guardians
-- Standard non-refundable R1,000 application fee proof of payment
-- Statements showing school fees account records for the last 6 consecutive months
-- Most recent 3 months of payslips or latest official SARS Income Tax Assessment
+Open days 2026 (demo):
+- Saturday 14 March 2026 — Prep & Pre-Primary (09:00–12:00)
+- Saturday 16 May 2026 — College (09:00–13:00)
+- Saturday 12 September 2026 — Whole-school (09:00–12:30)
+Book via admissions@northshore.demo.
 
-FOR NON-SOUTH AFRICAN SCHOLARS:
-- International medical insurance valid within South Africa (or Momentum Medical Insurance cover).
-- An officially approved South African Study Visa must be issued and submitted prior to the student's first day on campus.
-
-OPEN EVENTS & CAMPUS TOURS (2026):
-Source: https://www.woodridge.co.za/open-days-2026
-International and regional open events (dates subject to change):
-- Nairobi: Thursday 18 June 2026 @ 18:30 — Fairway Restaurant, Karen Country Club, Nairobi
-- Ndume 7's Schools' Fair: Saturday 20 June 2026, 09:00–15:00 — Pembroke House, Gilgil, Kenya
-- Lusaka: Monday 22 June 2026 @ 18:30 — Rooftop Restaurant, Cargo88 Hotel Ltd, Lusaka
-- Johannesburg: Tuesday 23 June 2026 @ 18:30 — The Bryanston Country Club, Sandton
-Enquiries: admissions@woodridge.co.za
-Cannot attend? Book a one-on-one campus tour: https://woodridgecollege.ed-space.net/onlineenquiry.cfm
+Foreign nationals: valid SA study visa before first day; international medical
+insurance required; certified passport with application. Contact Lindiwe Mokoena.
 
 === BURSARIES ===
-
-Woodridge College offers a limited number of means-tested merit bursaries each year. Bursaries are mainly for Grade 8 entry into College — academic, sports, and cultural profiles. Note: The R1,000 application fee does not apply to bursary exam applicants.
-
-SPECIAL OR UNUSUAL BURSARY ENQUIRIES:
-For any special, exceptional, or case-by-case bursary question — including other grades, sibling bursaries, hardship cases, or anything not covered below — do not guess or speculate. Always refer the parent to contact the school directly to confirm what may be available: Melanie Darlow (Admissions) | admissions@woodridge.co.za | 041 492 2395, or College reception 041 492 0005.
-
-CURRENT STATUS (2027 intake):
-Applications for 2027 are closed. Guidelines for the 2028 intake cycle will release in January 2027.
-
-AWARD CRITERIA RATINGS:
-- Academic: Must maintain an 85% or higher overall aggregate, with specific grades at or above 85% in both Mathematics and English, alongside active school extramural contributions.
-- Sports: Must be an active member of their current school's A-team roster in both a summer and winter sport code. Provincial or regional selection ranking is highly advantageous.
+Limited competitive means-tested merit bursaries, mainly for Grade 8 College
+entry. R1,250 application fee waived for bursary exam applicants.
+2027 bursary window closed. 2028 information releases January 2027.
+Do not quote cover percentages or boarding inclusion — Admissions confirms only.
 
 === TUITION & BOARDING FEES (2026) ===
-
-Full fee document tracking is published via:
-https://www.woodridge.co.za/assets/admissions/Woodridge-College-and-Prep-Fees-2026.pdf
-
-PAYMENT OPTIONS & DISCOUNTS:
-- Annual (8.6% discount), Termly (4.7% discount), or Monthly (South African residents only, via debit order).
-- Discount rates are measured against the total of monthly fees.
-- Annual, the 1st payments for termly, and the monthly fee options must be paid in full by 19 December 2025.
-- Annual and termly discounts apply only if the full fee is paid on or before the due date.
-- Termly due dates: 19 December 2025 | 29 April 2026 | 1 September 2026.
-- Failure to settle annual or termly fees on or before the due date converts the account to monthly billing and the discount is forfeited.
-- Monthly billing: 11 months (January–November), or 8 months for Grade 12 only (January billing). Grade 12 monthly amounts are higher because they are spread over fewer months, not because the annual total differs.
-
-DAY SCHOLAR TUITION FEES (Rand):
-- Grade 0000 & 000 (Half Day): Annual: R39,328 | Termly: R13,655 | Monthly: R3,911
-- Grade 0000 & 000 (Full Day): Annual: R60,355 | Termly: R20,956 | Monthly: R6,002
-- Grade R (Half Day): Annual: R43,401 | Termly: R15,071 | Monthly: R4,317
-- Grade R (Full Day): Annual: R64,429 | Termly: R22,372 | Monthly: R6,407
-- Grade 1: Annual: R81,126 | Termly: R28,168 | Monthly: R8,067
-- Grade 2: Annual: R81,882 | Termly: R28,431 | Monthly: R8,141
-- Grade 3: Annual: R82,253 | Termly: R28,561 | Monthly: R8,179
-- Grade 4: Annual: R96,240 | Termly: R33,417 | Monthly: R9,570
-- Grade 5: Annual: R116,789 | Termly: R40,552 | Monthly: R11,613
-- Grade 6: Annual: R122,899 | Termly: R42,674 | Monthly: R12,220
-- Grade 7: Annual: R140,102 | Termly: R48,647 | Monthly: R13,931
-- Grade 8: Annual: R171,757 | Termly: R59,638 | Monthly: R17,078
-- Grade 9: Annual: R171,757 | Termly: R59,638 | Monthly: R17,078
-- Grade 10: Annual: R177,428 | Termly: R61,607 | Monthly: R17,642
-- Grade 11: Annual: R177,428 | Termly: R61,607 | Monthly: R17,642
-- Grade 12: Annual: R177,428 | Termly: R61,607 | Monthly: R24,258
-
-BOARDING FEES (all-inclusive — includes tuition, Rand):
-Boarding is available from Grade 4 only (Grades 1–3 are day scholars). Boarding fees are a single all-in fee that includes tuition, accommodation, and catering. They are NOT an extra charge on top of day-scholar tuition — when quoting fees for a boarder, use the boarding figures below only (do not add day-scholar tuition on top).
-- Grade 4: Annual: R172,605 | Termly: R59,932 | Monthly: R17,163
-- Grade 5: Annual: R194,813 | Termly: R67,644 | Monthly: R19,372
-- Grade 6: Annual: R201,631 | Termly: R70,011 | Monthly: R20,050
-- Grade 7: Annual: R219,697 | Termly: R76,284 | Monthly: R21,845
-- Grade 8: Annual: R277,001 | Termly: R96,182 | Monthly: R27,543
-- Grade 9: Annual: R277,001 | Termly: R96,182 | Monthly: R27,543
-- Grade 10: Annual: R290,434 | Termly: R100,845 | Monthly: R28,879
-- Grade 11: Annual: R290,434 | Termly: R100,845 | Monthly: R28,879
-- Grade 12: Annual: R290,434 | Termly: R100,845 | Monthly: R39,708
-
-SEPARATE ADD-ON FEES (not included in tuition or boarding):
-- Pre-Primary Aftercare: R140 per day.
-- Grade 10 — The Way outdoor programme: R1,750/month, billed January to November (11 months) per the official 2026 fee schedule. Charged separately from tuition and boarding fees. (The estimated-expenses PDF lists R1,700/month and a R17,500 early-payment option — confirm current billing with Finance if amounts differ.)
-- Family Sibling Rebate (tuition and boarding fees only): 10% for the 2nd child; 15% for the 3rd and additional children.
-
-DAY SCHOLAR & BOARDER BUS FEES (2026):
-All annual and 1st payments for termly and monthly bus fee options must be paid in full by 19 December 2025.
-Bus fees are billed separately from tuition and boarding. Three tariff zones based on departure location.
-
-TARIFF 1 — Port Elizabeth / Uitenhage:
-- Day Scholar: Annual: R27,400 | Termly: R9,140 | Monthly x11: R2,500 | Monthly x8 (Gr 12): R3,430
-- Boarder: Annual: R7,640 | Termly: R2,550 | Monthly x11: R700 | Monthly x8 (Gr 12): R960
-
-TARIFF 2 — Jeffreys Bay / Patensie / Hankey:
-- Day Scholar: Annual: R28,340 | Termly: R9,450 | Monthly x11: R2,850 | Monthly x8 (Gr 12): R3,550
-- Boarder: Annual: R8,510 | Termly: R2,840 | Monthly x11: R780 | Monthly x8 (Gr 12): R1,070
-
-TARIFF 3 — Humansdorp / St Francis / Cape St Francis:
-- Day Scholar: Annual: R31,320 | Termly: R10,440 | Monthly x11: R2,850 | Monthly x8 (Gr 12): R3,920
-- Boarder: Annual: R9,430 | Termly: R3,150 | Monthly x11: R860 | Monthly x8 (Gr 12): R1,180
-
-Boarder bus fees cover Monday morning and Friday afternoon bus use only (not daily commuting). If a child arrives on one bus and departs on a different bus, two seats must be booked and paid.
-Bus fees are payable per seat per bus booked. A term's notice is required to cancel a bus seat. Non-bus users may only use a bus if a bus pass (hopper) form has been completed on the website.
-Official bus routes & fees PDF: https://www.woodridge.co.za/assets/BUSES/Woodridge-Bus-Routes-2026-updated.pdf
-Bus coordination contact: bus@woodridge.co.za | 041 492 0005 | Lindani Majeke (Bus Co-ordinator, see Staff Directory)
-
-MUSIC FEES (2026):
-Preparatory:
-- Individual Option 1 (2 x 30-minute lessons per week): R10,490 annually
-- Individual Option 2 (1 x 30-minute lesson per week): R5,280 annually
-- Individual Instrument 2 (as approved by the Music Department): R10,490 annually
-College:
-- Individual Instrument 1: R10,490 annually
-- Individual Instrument 2: R10,490 annually
-- Group lessons (Music Production ONLY): R5,280 annually
-Instrument hire (Preparatory & College):
-- Guitar: R1,810 | Violin: R2,160 | Flute: R2,490 | Saxophone: R2,490
-- Other instruments: hire directly from music stores (Music Department can provide a contact list)
-
-EQUESTRIAN TUITION & LIVERY FEES (2026):
-Group tuition (4–6 riders, school or privately owned horse/pony, termly):
-- Gr 000–Gr 00: 1 x lesson per week (am): R2,390
-- Gr R: 2 x lessons per week (am): R3,990
-- Gr 1–Gr 12: 1 x lesson per week (pm): R3,990
-- Gr 1–Gr 12: 2 x lessons per week (pm): R7,050
-Private tuition (limited, at instructor's discretion):
-- 1 x lesson per week: R6,680 | 2 x lessons per week: R9,890
-Schooling: 1 x 45-min session/week: R400 | 2 x 45-min sessions/week: R750
-Lunging: 1 x 20-min session: R200 (request in writing to the Equestrian Centre manager)
-Livery (per month): Stabled pony R5,790 | Stabled horse R6,950 | Live-out pony R4,290 | Live-out horse R5,690
-One month's livery is payable before the end of the previous term to secure a stable.
-
-ESTIMATED ADDITIONAL EXPENSES (2026 — NOT INCLUDED IN TUITION OR BOARDING):
-IMPORTANT: All figures below are taken from the school's estimated-expenses PDFs and are indicative only — they are NOT final prices, quotes, or commitments. Actual costs vary by subject choices, team selection, supplier pricing, and year-to-year changes. Parents must confirm current amounts with the school shop, admissions, or the relevant department before budgeting or making payment decisions. Do not treat these figures as binding fee schedules.
-Official PDFs (source documents — also labelled approximate/guideline by the school):
-- College: https://www.woodridge.co.za/assets/admissions/Woodridge-College-Estimated-Additional-Expenses-2026.pdf
-- Preparatory: https://www.woodridge.co.za/assets/admissions/Woodridge-Prep-Estimated-Expenses-2026.pdf
-
-COLLEGE ACADEMIC & PROGRAMME ESTIMATES (indicative — confirm before budgeting):
-- Grades 8–9: workbooks/diary/study skills approx. R2,500/year; President's Award (Bronze) registration R700.
-- Grade 10: textbooks/workbooks/diary approx. R3,000/year (excl. Visual Arts; varies by subject choices); Visual Arts R1,500–R2,000; The Way billed at R1,750/month per fee schedule (estimated-expenses PDF shows R1,700/month and R17,500 early-payment option — indicative only).
-- Grades 11–12: workbooks/diary approx. R3,000/year (excl. Visual Arts); Visual Arts R1,500–R2,000.
-- Grade 12 only: NSC exams R9,164 (8th subject R1,587); matric functions R1,500.
-
-COLLEGE SPORTS TOURS (indicative only — approximate, team selection dependent, not final):
-Major tours range from R0 (on-campus festivals) to R10,000+ (e.g. ISCF cricket PTA/JHB, Reef Cup JHB, National Co-eds KZN, Michaelhouse Snow Cup). Common ranges: local Gqeberha fixtures R350–R1,100; East London/Knysna R3,000–R4,500; Cape Town/Belgotex R8,500; KZN tours R8,000–R9,000. See College estimated-expenses PDF for full tour calendar.
-
-PREPARATORY ESTIMATES (BY GRADE — indicative only, not final; confirm with school):
-- Pre-Primary: stationery packs R600–R900; outings ~R200 × 3/year; school photos R195–R381.
-- Grade 1: art pack R250; book pack R650; workbooks R700; family camp (donations); triathlon R100; outings ~R200 × 3.
-- Grade 2: art pack R250; book pack R550; workbooks R800; triathlon R100; outings ~R250 × 3.
-- Grades 3–6: art pack R350; book pack R550; workbooks R600–R800; school planner R150 (Gr 4–7); orientation camp R150 (Gr 4–7); Term 3 camp R450 (Gr 3–7); outings ~R200 × 2; outdoor ed events (Gr 4 Crossway R500, Gr 5 Rietfontein R300, Gr 6 Xterra R700).
-- Grade 7:
-  * Academics: art pack R350 (bag, file, book, annual consumables); book pack R550 (stationery + plastic covers); workbooks R800 (Term 1–3); Afrikaans first additional language workbook R300 (new pupils only, Gr 4–7); school planner R150 (Gr 4–7).
-  * Camps & grade events: orientation camp R150 (Term 1, Gr 4–7); Term 3 camp R450 (Gr 3–7); Great Tri/y R1,200 (3-day event, Term 1, all Grade 7s); Eco Challenge R2,000 (Term 3, Grade 7s); Grade 7 Tour R2,000 (Term 3, all Grade 7s); Leavers Dinner R400 p/p (Term 3, all Grade 7s and accompanying parents).
-  * Outings: ~R200 × 2/year.
-  * U13 sports tours (if selected — indicative): U9 cricket festival Gqeberha R250; U11 cricket Knysna R4,500; U11 rugby Clarendon R580; U13 cricket tour East London R4,500; U13 girls cricket tour East London R4,500; U13 20/20 cricket festival Woodridge R180; U13 girls hockey tour Knysna R4,800; U13 boys hockey tour Knysna R4,800; U13 netball tour Knysna R4,800; U13 rugby tour Makhanda R6,500; U13 boys & girls water polo tour Knysna R4,500; U13 girls water polo tour Makhanda R4,000.
-  * School photos: R195 (individual/sibling pack), R105 (class/sport/cultural A5 per copy).
-
-FEES — IMPORTANT TERMS & CONDITIONS:
-ENROLMENT FEES:
-- Non-refundable application administration fee: R1,000 (payable on application).
-- On acceptance, an enrolment fee equal to one term's fees (day-scholar tuition or boarding fee, as applicable) is payable. This is additional to the tuition and boarding fees quoted above.
-- Two-thirds of the enrolment fee is refundable 3 months after the scholar leaves Woodridge, provided required notice was given; it may not be offset against fees owed. No interest is payable on the refundable portion.
-- One-third of the enrolment fee is a non-refundable facilities development levy (used at the discretion of The Woodridge Trust).
-- New entrants in Grades 11 and 12: enrolment fees are pro-rated.
-- Prior to commencement of Grades 4 and 8, a top-up payment is required to meet the relevant grade's enrolment fee.
-DAY SCHOLAR / BOARDER CONVERSION:
-- Day scholar converting to boarder: top-up of the term's refundable and non-refundable enrolment fee is required.
-- Boarder converting to day scholar: eligible for a refund to reduce the refundable enrolment fee to the relevant grade's current refundable amount.
-WITHDRAWAL & NOTICE:
-- One full school term's written notice is required before removing a scholar, changing boarder to day scholar, or cancelling a permanent bus seat. If notice is not given, a term's fees in lieu of notice are charged.
-PAYMENT ADMINISTRATION:
-- Preferred billing period (annual/termly/monthly) is elected on the Payment Options form and applies to all fees on account (excluding sundries). Mid-year changes attract an R750 administration fee.
-- Annual and termly payments: debit order, bank transfer, credit/debit card, or cash deposited at a Standard Bank branch. Cash payments are not accepted on campus by accounting staff.
-- Monthly option: South African residents only, debit order only (11 months, or 8 months for Grade 12).
-- Other charges are due when the expense arises or as arranged with Finance.
-- Overdue accounts: interest at 2% per month on arrears; collection fees per the Debtors Policy (available from Finance).
-SCHOLAR ACCIDENT INSURANCE:
-- All scholars are covered by compulsory Scholars Accident Insurance and Emergency Rescue; the annual premium is charged to the scholar's account. Parents are notified of terms, conditions, and any excess amounts by the insurers.
-
-Finance contact: 041 492 2446
-
-=== THE TERM SCHEDULE (2026) ===
-
-Woodridge is a three-term school. Pupils are required to attend school on public holidays that fall within the term dates. Refer to the school website or official calendar PDFs for public holiday arrangements.
-
-TERM 1:
-- Day Scholar/Boarder Entry: Jan 13 (Boarders check-in 14:00–17:00) | School opens Jan 14 at 08:00
-- Half-Term Break: Closes Feb 19 at 13:00 | Boarders return Feb 23 | School resumes Feb 24
-- Term Concludes: Mar 26 at 13:00 (Distance boarding travel window opens Mar 27)
-
-TERM 2:
-- Day Scholar/Boarder Entry: Apr 28 (Boarders check-in 14:00–17:00) | School opens Apr 29 at 08:00
-- Half-Term Break: Closes June 26 at 13:00 | Boarders return July 6 | School resumes July 7
-- Term Concludes: Aug 6 at 13:00 (Distance boarding travel window opens Aug 7)
-
-TERM 3:
-- Day Scholar/Boarder Entry: Aug 31 (Boarders check-in 14:00–17:00) | School opens Sept 1 at 08:00
-- Half-Term Break: Closes Oct 8 at 13:00 | Boarders return Oct 12 | School resumes Oct 13
-- Term Concludes: Dec 2 at 13:00 (Distance boarding travel window opens Dec 3)
-
-IEB NATIONAL MATRIC EXAMS SCHEDULE: Oct 15 – Nov 28.
-*Important Notice:* Boarding facilities are completely shut down over mid-term breaks; all boarding houses close.
-
-OFFICIAL CALENDAR PDFS (woodridge.co.za):
-- Combined College & Prep term dates 2026–2027: https://www.woodridge.co.za/assets/admissions/2027%20updates/Woodridge-College-and-Prep-Term-dates-2026-2027-combined.pdf
-- Prep Term 2 calendar 2026: https://www.woodridge.co.za/assets/Calendar/Prep_Term_2_Calendar_2026_.pdf
-
-=== PRE-PRIMARY SCHOOL MODULE ===
-
-The Pre-Primary serves children aged 2 to 6 years (Grade 0000 through Grade R). The program centers on nature-based play, emotional well-being as a launchpad for knowledge, and developing a growth mindset. Learning is hands-on and enjoyable, integrating the natural outdoor surroundings into daily routines to guide social, physical, intellectual, spiritual, creative, and emotional development.
-
-OUTDOOR PLAY & NATURE:
-- On-campus play areas include creative jungle gyms, a paved bike track, open grassed areas, and a sandpit zone.
-- The on-campus Nature Reserve offers fishing, picnicking, bird-watching, and immersive outdoor learning.
-
-ON-CAMPUS SUPPORT (ADDITIONAL COST):
-Occupational Therapy, Speech Therapy, Therapeutic Play Therapy, and a School Counselling Psychologist are available on campus at an additional cost (billed separately from school fees, via the relevant service provider).
-
-ENVIRONMENTAL CLASSES & PROGRESSION TIMELINES:
-- Grade 0000 (Mini-Weavers Phase): Experiential introduction to collaborative play mechanics.
-- Grade 000 (Weavers Phase): Focus on early cognitive and gross-motor foundation scaffolding.
-- Grade 00 (Swallows Phase): Building confidence, communicative language, and sensory skill capabilities.
-- Grade R (Robins Phase): Final framework structured to explicitly prepare children for formal primary school entry.
-
-DAILY SCHEDULING & HOURLY BOUNDARIES:
-- Half-Day Structure: 08:00 to 13:30 (Monday to Friday).
-- Full-Day Structure: 08:00 to 16:30 (Monday to Thursday) and 08:00 to 15:00 on Fridays.
-
-PRE-PRIMARY AFTERCARE & SUPERVISION:
-Led by Candice ("Aunty Candice"), providing structured and secure supervision for afternoon free play from 13:30 to 16:30 (Mon-Thu) and 13:30 to 15:00 (Fri). Includes dining hall lunches, mandatory afternoon snacks, and supervised play.
-
-BEHAVIOUR & DISCIPLINARY GUIDES:
-Adopts a positive approach focusing on reinforcement, self-control, and redirection. Disciplinary protocols favor structured communication, behavioral timeouts, personal alignment discussions, and prompt parent notifications.
-
-CURRICULAR VS. OPTIONAL EXTRA-MURALS:
-- Built-In (Covered by baseline fees): Kindermusik and Monkeynastix are fully integrated into the standard weekly rotation.
-- Optional Add-ons (Privately billed): Ballet, Jiu-Jitsu, Play Golf, Horse-riding (Equestrian Centre), Sandula Kids, and Swimming (restricted strictly to the Grade R Phase only).
-
-STATIONERY & SUPPLIES (2026):
-- Pre-Primary stationery requirements PDF: https://www.woodridge.co.za/assets/Pre-Primary/Woodridge-Pre-Primary-Stationery-2026.pdf
-- Estimated additional costs (indicative only, not final): stationery packs R600–R900 — see Prep estimated-expenses PDF and confirm with school shop.
-
-=== PREPARATORY SCHOOL MODULE (GRADES 1–7) ===
-
-ACADEMIC MANAGEMENT STRUCTURE:
-Governed via a centralized committee consisting of the Prep Headmaster (Cliff Reed), the Deputy Headmaster (Ndumiso Mtshali), and the dedicated Head of the Foundation Phase.
-
-SEMESTER CALENDAR PIPELINE:
-The Prep school functions on a two-semester model (Semester 1: January to June; Semester 2: July to November). Comprehensive parent assessment reports are dispatched electronically at the end of each semester (June and November). Grade 7 pupils write formal examinations in May and November.
-
-FOUNDATION PHASE (GRADES 1–3):
-Emphasizes foundational core competencies across reading, writing, listening, speaking, spelling, and mathematics. Applies a thematic cross-curricular framework delivered via specialist subject teachers for ICT, Art, Xhosa, Music, Library, Drama, and Physical Education.
-Homework is kept lightweight and stress-free, focusing primarily on reading and minimal consolidated numeracy sheets to encourage active parent engagement.
-- Grade 1 & 2 daily rhythm: Sport 12:30–13:30, then classroom lessons until 15:00.
-- Grade 3 daily rhythm: Core academic day ends 13:30, then compulsory sport until 15:00.
-
-INTERSEN PHASE (GRADES 4–7):
-Academic core vectors tighten systematically around advanced English and Mathematics. Instruction utilizes thematic and inquiry-based workflows designed to provoke critical analysis, innovative problem solving, and targeted oral and research assignments.
-- Core academic day ends 13:30.
-- 14:00: Sport and extramural activities.
-- 15:15: Play time and early-afternoon departures.
-- 16:45: Standard day-scholar bus departures (select routes depart 15:15–15:30).
-
-CODING & ROBOTICS ECOSYSTEM:
-A mandatory 1-hour weekly lesson slot provided for Grades 3 to 7 inside a specialized, laptop-equipped Robotics Lab. Utilizing the Resolute Education program, the curriculum maps out a project-based, CAPS-aligned path spanning structural mechanics up to advanced software command paths. 
-Foundation tracks focus on web design core infrastructure using HTML and CSS, layered alongside JavaScript logic blocks to control virtual and physical robotic units.
-
-MUSIC & PERFORMING ARTS ENSEMBLES:
-Group practices run immediately in the afternoons following sport blocks:
-- Junior Choir: Mandatory enrollment for all Grade 2 and Grade 3 pupils.
-- Senior Choir: Selectable for Grades 4–7.
-- Marimba Band: Selectable for Grades 5–7.
-- Djembe Drumming Group: Selectable for Grades 6–7.
-- Violin Ensemble: Selectable for Grades 4–7.
-- Instrumental Roster: Practical class instruction introduces violin, recorder, and guitar paths.
-- Future Pipeline Module: A custom Woodwind Ensemble is currently being developed to prepare primary players for Senior College bands.
-
-CULTURAL CLUBS & PERFORMANCES:
-- Chess Club: Features distinct Foundation Phase and Intermediate Phase training blocks.
-- Biennial Prep School Productions: The primary phase hosts its own dedicated musical and dramatic stage productions every second year, specifically designed to cultivate performing arts skills within the Intermediate Phase. Regional marimba and choir groups tour external public venues by invitation.
-
-ON-CAMPUS HEALTH & LEARNING SUPPORT STRATIFICATION:
-A full support team operates permanently on the campus grounds: Remedial Therapists, Occupational Therapist, Auditory Speech & Language Therapist, Professional Physiotherapist, and an on-site Kumon Learning Center.
-
-PREP STATIONERY, UNIFORM & ESTIMATED COSTS (2026):
-- Stationery requirements PDF: https://www.woodridge.co.za/assets/Preparatory/Woodridge-Prep-Stationery-2026.pdf
-- Uniform requirements PDF: https://www.woodridge.co.za/assets/Preparatory/Woodridge-Preparatory-School-Uniform-2026.pdf
-- Estimated additional costs PDF (indicative/guideline only — not final pricing): https://www.woodridge.co.za/assets/admissions/Woodridge-Prep-Estimated-Expenses-2026.pdf
-- Grades 1–3: stationery packs ordered by school and handed out on the first day of Term 1.
-- Grades 4–7: parents procure listed items (dictionaries, tissues, highlighters, etc.); all items marked with child's name; replenish as required.
-
-=== PREP 90TH ANNIVERSARY CELEBRATIONS (2026) ===
-
-Woodridge Preparatory School was founded in 1936 and celebrates 90 years in 2026.
-Source: https://www.woodridge.co.za/prep-90th-celebrations
-
-KEY CELEBRATION EVENTS (2026):
-- 13 February: Family Spitbraai / Steak Evening
-- 27 February: Kids Rock Concert (family-friendly)
-- 6 March: Golf & Padel Day — open to all skill levels. Details PDF: https://www.woodridge.co.za/assets/Preparatory/Prep%20Golf%20and%20Padel%20Day.pdf
-- 17 July: Movie Night (outdoor, family event)
-- U13 Cricket & Water Polo Festival — see https://www.woodridge.co.za/u13-cricket-waterpolo-festival-2026
-
-Full 2026 important dates calendar PDF: https://www.woodridge.co.za/assets/general/Woodridge-Prep-and-College-important-dates-2026.pdf
-Note: The important-dates PDF is primarily a visual calendar — refer to the PDF or school communications for the complete term, event, and holiday schedule.
-
-=== COLLEGE MODULE & CURRICULUM RESUME (GRADES 8–12) ===
-
-ACADEMIC STRATEGY & CREDENTIALING:
-Woodridge College aligns explicitly with the Independent Examinations Board (IEB) curriculum track. The school maintains a tradition of excellence in IEB Matric results. The final National Senior Certificate exams are independently set, moderated, and verified by Umalusi, making the credential recognized by global tertiary institutions (including Ivy League and Oxbridge) without requiring A-level conversion certificates. Pupils benefit from smaller classes, afternoon academic clinics, and small-group workshops with teachers available for personalised or group assistance.
-
-COLLEGE SUBJECT OFFERINGS (GRADES 10–12 ELECTIVES & CORE):
-English, Afrikaans, IsiXhosa, Mathematics, Mathematical Literacy, Physical Sciences, Life Sciences, Geography, History, Tourism, Business Studies, Accounting, Drama, Visual Arts, Music, Information Technology, Computer Applications Technology, Further Studies Mathematics, and Life Orientation.
-
-MATRIC ARTS SUBJECTS:
-Woodridge offers three of the four branches of artistic study as full matriculation (IEB) subjects: Fine Art (Visual Arts), Drama, and Music. Music is integral throughout a pupil's schooling — from class music and appreciation to individual instrumental tuition (additional cost), ensemble playing, music technology and production, and advanced theory.
-
-COLLEGE INNOVATION & TECHNOLOGY CENTRE:
-A dedicated facility equipping pupils for a world shaped by the Fourth Industrial Revolution (4IR). Integrates collaborative robotics, coding, 3D printing, artificial intelligence, drone flying, and related technologies. Complements IT, CAT, and Computer Literacy programmes and develops 21st-century skills including problem-solving and computational thinking.
-
-COLLEGE CULTURAL & MUSIC ENSEMBLES:
-Junior and senior choirs, marimba band, and djembe drummers. Individual instrumental tuition (additional cost) is available in piano, voice, flute, violin, guitar, string ensemble, rock band, and drums. Pupils showcase talents nationally in eisteddfods, festivals, online concerts, and public showcases.
-
-DAILY ACADEMIC SCHEDULE:
-- Core academic classes end at 13:55 (Monday to Friday); students are dismissed for lunch.
-- 14:20: Academic clinics (subject support and extra help).
-- 15:00: Compulsory sport and extramural practices.
-- 16:30: Afternoon activities conclude — free time for boarders; final day-scholar departures.
-
-FUTURE REGISTRATION TRACK COHORTS:
-Academic groupings map to specific high school graduation targets: Grade 8 (Matric 2030), Grade 9 (Matric 2029), Grade 10 (Matric 2028), and Grade 11 (Matric 2027).
-
-GRADE 9 FET TRACK CHOICE PARADIGM:
-During the third term of Grade 9, students receive input via individualized educational psychologist feedback data and parent seminars to map out subject streams for Grades 10 to 12.
-
-FET DISCIPLINE SUBJECT STREAMING MATRIX:
-- Grade 8 & 9 Standard Non-Optional Core: English Home Language, Mathematics, Physical Science, Life Science, Geography, History, Economic Management Sciences (EMS), Computers and Technology, Music.
-- Grade 8 & 9 Selectable Optionals (One per line): Line 1 (Afrikaans FAL OR isiXhosa FAL); Line 2 (Drama OR Visual Art).
-- Grade 10 to 12 Academic Choice Mapping (Students select one single subject option per lines 1 to 7):
-  * Line 1: English Home Language
-  * Line 2: Afrikaans First Additional Language OR isiXhosa First Additional Language (*Geography replacement available for legal immigrant/FAL-exempt profiles only in Grade 10 and 12; *Tourism replacement matches the Line 2 exemption strictly for Grade 11).
-  * Line 3: Mathematics OR Mathematical Literacy
-  * Line 4: Life Orientation
-  * Line 5, 6, & 7 Elective Grids: Physical Sciences, Information Technology (IT - Java Programming), Computer Applications Technology (CAT), Life Sciences (Biology), Accounting, Business Studies, Economics, History, Geography, Tourism, Visual Art, Drama, Music. Special advanced extension: Further Studies Mathematics.
-
-CRITICAL SUBJECT CROSS-REQUISITES & ENROLMENT CONDITIONS:
-- To select Core Mathematics in Grade 10, a student must secure a minimum performance rating of 45% (50% highly recommended) in Grade 9 Math.
-- Enrolment in Physical Sciences and/or Information Technology (IT) requires Core Mathematics as a co-requisite, along with a 50% minimum pass score in Grade 9 Math.
-- Strict Exclusivity Rule: Students may not take both IT and CAT simultaneously; they must choose one or the other.
-
-THE LEADERSHIP DEVELOPMENT CONDUIT:
-- Grade 10: Begins with a dedicated Leadership Course focused on small-group dynamics, leadership execution (chairing meetings, captaining sport sides), and managing hikes.
-- Grade 11: Progresses to a formal outdoor Leadership Camp and enhanced roles in the Adventure Programme. Candidates submit a public manifesto during Term 3 if running for the Prefect body.
-- Grade 12 (Matric): Prefects are managed under the Director of Student Affairs and the Deputy Headmaster, meeting regularly to assist in running the school. Boarding Matrics can take on responsibilities as Dorm Seniors to manage order and integration within residences.
-
-=== 2025 NATIONAL SENIOR CERTIFICATE EXAM MATRIX ===
-Class of 2025: 88 pupils sat the IEB National Senior Certificate examinations.
-- Pass Rate Success Index: 100% Academic Pass Rate.
-- Degree Endorsements: 85 Bachelor's Degree passes; 3 Diploma passes.
-- Distinction Volume: 195 total subject distinctions recorded.
-- National Top 5% Outstanding Achievement List Placements: Dimitri Alexandris (7 Distinctions; Top 1% national CAT and Mathematics), Rebecca Botha (7 Distinctions; Top 1% national Accounting, English, Geography, Life Orientation, and Mathematics).
-- National Top 1% Subject Standing Winners: Alexander Moolman (Geography), Isabella Dinwiddy (Visual Art), Chloe Bateman (Visual Art).
-- Top distinction achievers (7 each): Dimitri Alexandris, Rebecca Botha, Alexander Moolman.
-- Six distinctions each: Tamsin de Villiers, Jade Kelly, Georgia Kilfoil, Sandra Smith.
-- Five distinctions each: Nicole Barnard, Taylor-Anne Jones, Anna Kirsten, Ayabulela Madaka.
-Source: https://www.woodridge.co.za/class-of-2025-matric-results
-
-=== PASTORAL CARE & TOTAL WELL-BEING ===
-
-PASTORAL INTEGRATION:
-Pastoral care is supported by a full-time school Chaplain, coupled with a specialized tutor system where each educator acts as a personal mentor to a small group of pupils.
-
-THE SANATORIUM & MEDICAL OPERATIONS HUB:
-A well-equipped on-campus Sanatorium staffed by qualified, registered nursing sisters on duty to attend to children's medical needs.
-- Operational Hours: Open Monday to Friday from 07:00 to 19:00.
-- Weekend triage care hours run Saturday (08:00–09:00 & 17:00–18:00) and Sunday (10:00–11:00 & 15:30–16:30).
-- A sister is continuously on-call for night emergencies.
-- A doctor attends to ill pupils on campus during regular scheduled visits (see Physician Consultation Schedules below).
-
-THERAPIES & SUPPORT (BILLED SEPARATELY):
-Physiotherapy, occupational therapy, speech therapy, therapeutic play therapy, educational psychology, and counselling psychology are available on or near campus. These services are billed separately from school fees (or charged to medical aid) via the relevant service provider — not included in tuition or boarding fees.
-
-PHYSICIAN CONSULTATION SCHEDULES:
-On-site campus medical doctors Dr Konrad von Hagen and Dr Ansa von Hagen consult twice weekly (Tuesdays at 07:45 and Thursdays at 14:30). Dr Konrad von Hagen is a Sports Medicine Specialist and current team physician for the South African national cricket team (Proteas) and Eastern Province Rugby. He handles Boksmart-regulated baseline concussion profiling and testing for contact school sports.
-
-THE CRITICAL SANATORIUM RULES & GUIDELINES:
-- Mandatory Permission Slips: Pupils must present a signed permission note from a duty teacher, receptionist, coach, or house parent to consult a sister, based on the time of day.
-- Patient Isolation Mandate: Admitted pupils are strictly banned from receiving any visitors, including friends talking through windows.
-- Medical Device Ban: Pupils admitted inside the Sanatorium are barred from accessing smartphones, laptops, or electronic screens between 08:00 and 16:00.
-- Drug Tracking Rule: All personal prescription medications must be declared immediately to the nursing staff and stored securely in the dispensary or with a House Parent. Medicine Policy (January 2025): https://www.woodridge.co.za/assets/Policies/Woodridge-Medicine-Policy%202025.pdf — parents must pre-pack and blister-pack medication via pharmacy before handing to House Parents; staff will not sort or package medicines; OTC medicines carry misuse risks and most categories must be handed to House Parents; spot checks enforce compliance.
-
-ON-CAMPUS CLINICAL THERAPISTS REGISTRY:
-- Musculoskeletal & Sports Physiotherapy: Sophie and team (Consults on-site Tuesdays and Thursdays).
-- Pre-Primary & Prep Counselling Psychologist: Tamarin Jakins (Masters in Counselling Psychology, specializing in play therapy, childhood anxiety, mood disorders, and ADHD. Contact: 072 341 1094, 08:00–15:00).
-- College Counselling Psychologist: Julie du Toit.
-- College Educational Psychologist: Leah ter Bruggen.
-- Prep & College Librarian & Head of ECO Committee: Roslyn Pienaar.
-- External Speech Pathology Consultant: Kate Wittstock (071 250 9351).
-- External Occupational Therapist: Sher Christmas (072 535 9275).
-- Play Therapist: Cherin van Heerden.
-
-=== CAMPUS SPORTS, THE ARTS, & OUTDOOR EDUCATION ===
-
-WEEKEND HOME FIXTURES (Prep & College):
-Published on the school's derby-days page when Woodridge hosts on home turf:
-https://www.woodridge.co.za/woodridge-college-prep-derby-days
-The assistant refreshes this page automatically for current opponent, date, and visitor info.
-
-FULL-SEASON FIXTURES & FESTIVALS (PDF):
-https://www.woodridge.co.za/assets/Sports/Woodridge-College-Fixtures-Festivals-2026-combined-updated.pdf
-Use for term-long schedules, away fixtures, and festivals — not for this weekend's home derby.
-
-=== WOODRIDGE COLLEGE SPORT FIXTURES & FESTIVALS 2026 ===
-Source: Woodridge College Sport Fixtures & Festivals 2026 (official school document).
-IMPORTANT: All dates, opponents, venues, and teams below are subject to change without notice. Always confirm with the derby-days page (home weekends), the PDF link above, or the Sports Department (yaldren.vickery@woodridge.co.za | nash.dondashe@woodridge.co.za | 041 492 2411/6) before making travel plans.
-
-HOW TO ANSWER FIXTURE QUESTIONS:
-- This weekend / home derby at Woodridge: use LIVE WEEKEND FIXTURES (derby-days page) first — it overrides static dates here when they differ.
-- Full printed schedule: PDF link above.
-- Term overview / "who are we playing in May?": use this section, and remind users fixtures may change.
-
---- Holidays & pre–Term 2 ---
-- 29 Mar: Surf Lifesaving — D-Squad Duty (Select) — Away
-- 28 Apr: Rugby vs Wittedrift — 1st — Away — Wittedrift
-
---- Term 2 (College league & derbies) ---
-- 7 May: Netball league vs Edu Planet — TBC venue
-- 8–9 May: Derby vs Alex — Hockey / Netball / Rugby — Home — Woodridge
-- 11–12 May: Derby vs Collegiate — Hockey / Netball — Home & Away
-- 15–16 May: Derby vs York — Hockey / Netball / Rugby — Home — Woodridge
-- 18–20 May: Derby vs Framesby — Hockey / Netball — Home & Away
-- 22–23 May: Derby vs VP — Hockey / Netball / Rugby — Home & Away
-- 27 May: Netball league vs Westering — TBC venue
-- 29 May: Hockey vs Grey High — Boys — Home & Away
-- 30 May: Derby vs Outeniqua — Hockey / Netball (Girls) — Away
-- 30 May: Rugby vs Bergsig — U14, U15, U16, 1st — Away
-- 6 Jun: Derby vs Union — Hockey / Rugby — Home — Union
-- 12–13 Jun: Derby vs Westering — Hockey / Netball / Rugby — Home — Woodridge
-- 19–20 Jun: Derby vs Kingswood — Hockey / Netball / Rugby — Home — Woodridge
-
---- Term 3 — Cricket (selected; weekly 2nd / U14–U15B / 1st blocks also run most weeks — confirm day/venue) ---
-Named boys fixtures:
-- 19 Sep: vs Union — 1st, 2nd, U14A, U15A — Home & Away
-- 26 Sep: vs Graeme College — 1st, 2nd, U14A, U15A — Home & Away
-- 16–17 Oct: vs VP — 1st, 2nd, U14A, U15A — Home & Away
-- 24 Oct: vs St Andrews — 1st, 2nd, U14A, U15A — Home & Away
-- 31 Oct: vs DP — 1st, 2nd, U14A, U15A — Home & Away
-Girls cricket: regular 2nd-team and 1st-team match weeks through Term 3 (Sep–Oct) — venues often TBC in the published schedule.
-
---- Term 3 — Tennis ---
-- Regular boys/girls match weeks Sep–Oct (many TBC)
-- 17 Oct: vs DSG — Girls — Home — Woodridge
-
---- Term 3 — Water polo ---
-- 12 Sep: DSG Spring Festival — 1st & 2nd Girls — Away — DSG
-- 12 Sep: Junior Training Camp — Boys & Girls — Home — Woodridge
-- 19 Sep: DSG Spring Festival — U14/U15B — Away — DSG
-- 19 Sep: Senior Training Camp — Boys & Girls — Home — Woodridge
-- 26 Sep: Boys' & Girls' Training Camp — 1st & 2nd — Home — Woodridge
-- 24 Oct: Stayers NBM Night Series — 1st Boys & Girls — Home — Woodridge
-
---- College sport festivals 2026 — Holidays ---
-Hockey:
-- 31 Mar–4 Apr: Belgotex — 1st Boys & Girls — Away — Cape Town
-- 2–4 Apr: Rob Taylor Festival — U14 Boys — Away — East London
-- 23–26 Apr: Kingswood Hockey Festival — 1st Boys & Girls — Away — Kingswood
-- 23–26 Apr: DSG Festival — U14 Girls — Away — DSG
-Netball:
-- 27 Mar–1 Apr: AJ Sportsweek — 1st — Away — Punt
-- 30 Apr–2 May: Oakhill Festival — U15 — Away — Oakhill
-- 30 Apr–3 May: Outeniqua Festival — 1st — Away — Outeniqua
-Rugby:
-- 1–5 Apr: Michaelhouse — U14 & U15 — Away — Michaelhouse
-- 3–8 Apr: ISRF — U16 & 1st — Away — Glenwood House
-Surf lifesaving:
-- 26 Mar–1 Apr: SA Championships — Select — Away — TBC
-
---- College sport festivals — Term 2 ---
-- 2–3 May: IP Lifesaving — Select — Away
-
---- College sport festivals — Term 3 ---
-Cricket:
-- 17–20 Sep: Collegiate Girls' Tournament — 1st — Away — Collegiate
-- 3–6 Oct: Grey Festival — U15 — Home — Woodridge
-Tennis:
-- 17–20 Sep: Collegiate Girls' Tournament — U15 — Away — Collegiate
-Water polo:
-- 17–20 Sep: Collegiate Girls' Tournament — U15 — Away — Collegiate
-- 18–20 Sep: Michaelhouse Boys' Tournament — U15 — Away — Michaelhouse
-- 24–27 Sep: National Co-Eds — 1st Boys & Girls — Away — KZN
-- 24–25 Sep: Sterrenberg Tournament — U15 Boys — Away — East London
-- 8–11 Oct: Stayers Tournament — 1st & 2nd Boys & Girls — Home — Woodridge
-- 15–18 Oct (TBC): Peter Cuff — U14 Boys & Girls — Away — East London
-- 22–25 Oct: Saints Festival — 1st Boys & Girls — Away — Johannesburg
-
---- Equestrian 2026 (April holidays + Terms 2–3; venues PERC, Woodridge, Cheval PE, Kyalami, etc.) ---
-- 26–29 Mar: SANESA C/L Multidiscipline Q4 — Bathurst Agricultural Show
-- 4–6 Apr: EC WMG Regionals — PE (venue TBC)
-- 10 Apr: Eventing — Cheval (Ungraded) — Cheval stables PE
-- 24–26 Apr: Autumn Show — PERC
-- 27 Apr: EQASA Examinations — Woodridge
-- 9 May: WEC Fun Show — Woodridge
-- 10 May: Mounted Archery Q2 — Woodridge
-- 16–17 May: SANESA C/L Multidiscipline Q5 — Grahamstown Settlers show
-- 23 May: Eventing Q2 — Cheval stables PE (SJ & DR phases)
-- 24 May: Eventing — Woodridge (eventing phase)
-- 29–31 May: EC Showjumping Youth Champs — PERC
-- 6–7 Jun: SANESA C/L Multidiscipline Q6 — PERC
-- 6 Jun: WEC Fun Show — Woodridge
-- 7 Jun: Mounted Archery Q3 — Woodridge
-- 12–14 Jun: PERC Winter Show — PERC
-- 14 Jun: WMG Q5 — PE (venue TBC)
-- 20–21 Jun: SANESA C/L Multidiscipline Q4 — PERC
-- 28 Jun–6 Jul: SA Youth Champs — Kyalami Equestrian Park, Gauteng
-- 24–26 Jul: PERC Graded show — PERC
-- 15–16 Aug: EC Eventing Championships (55cm–105cm, 1*) — Woodridge
-- 28–30 Aug: PERC Graded show & PERC Derby show — PERC
-- 31 Aug: EQASA Examinations — Woodridge
-- 12–13 Aug: Eventing Q — Cheval stables PE
-- 18–20 Sep: Multidiscipline Spring Show — PERC
-- 23 Sep–5 Oct: SANESA Nationals — Kyalami (Core League); Pretoria (Mounted Archery); Parys (WMG)
-- 16–18 Oct: PERC Graded show — PERC
-- 31 Oct: WEC Fun Show — Woodridge
-- 6–8 Nov: SASJ Challenge EC Leg — PERC
-- 2–6 Dec: WEC Pony Camp — Woodridge
-- 4–6 Dec: PERC Xmas Show — PERC
-
---- Mountain biking 2026 (Terms 2–3) ---
-- 29 Apr: Term 2 begins
-- 3 May: ECC Provincial XCO #3 — East London
-- 10 May: School Series #3 — Norm Hudlin
-- 31 May: School Series #4 — Baakens Valley
-- 7 Jun: ECC Provincial XCO Champs — Port Alfred
-- 21 Jun: G2C — Grahamstown
-- 26 Jun–6 Jul: Half term (possible Transkei tour with GHS)
-- 18 Jul: J-Bay Windfarm Classic — Jeffrey's Bay
-- 6 Aug: Term 2 ends
-- 16 Aug: School Series #5 — Baakens Valley
-- 1 Sep: Term 3 begins
-- 8–13 Oct: Half term
-- 16 Oct: Possible end-of-year ride with GHS
-- 2 Dec: Term 3 ends
-
-REMINDER: All Woodridge College sport fixtures and festivals listed above are subject to change. Direct parents to the derby-days page for the current home weekend, the 2026 PDF for the latest published schedule, or Sports Department contacts for confirmation.
-
-EXTRAMURAL SPORT TIMETABLE STRUCTURE:
-Extramural sports training schedules operate Monday to Thursday afternoons. Friday afternoons and weekends are explicitly set aside for league fixtures, matches, and regional derbies.
-
-SPORTS CODES ROSTER (COLLEGE):
-Cricket (boys & girls), Rugby, Netball, Water Polo, Hockey, Athletics, Tennis, CrossFit, Squash, Outdoor Education, and Equestrian Pursuits (equestrian involves additional costs). Pupils aiming for excellence can access sports strength and conditioning sessions and rehabilitation support.
-Traditional and outdoor activities harnessing the campus setting include archery, canoeing, fishing, rock climbing, orienteering, mountain biking, camp cooking, and shelter building.
-
-SPORTS CODES ROSTER (GENERAL):
-- Traditional Disciplines: Rugby, Hockey, Cricket, Water Polo, Netball, Tennis, Squash, Soccer, and Trail Running.
-- Specialized Mountain Bike (MTB) trails traverse the 365-acre campus grounds.
-- Surf Lifesaving: The school hosts its own Surf Lifesaving Club (celebrating its 50th year of operation in 2023). It is the only school-based surf lifesaving club in the world. Members complete voluntary patrol duties in Cape St Francis every Sunday during the summer terms and compete at all kinds of lifesaving competitions. Mainly EC champs and SA champs. The Head coach and manager of the club is Mr. Robert Smith. For info contact Mr. Rathbone
-
-EXPERIENTIAL ADVENTURE & OUTDOOR CURRICULUM:
-Embedded directly into the curriculum across all phases. Specialized outdoor activities include archery, canoeing, fishing, rock climbing, orienteering, wilderness camp cooking, and shelter building.
-
-THE CREATIVE ARTS PORTFOLIO:
-The arts are integrated into the regular academic cycle. The school offers specialized tuition tracks in Music, Fine/Visual Arts, Drama (introduced in 2016), and Dance. Benchmarking aligns with international eisteddfods and regional public showcases.
-
-=== EQUESTRIAN CENTRE OPERATIONS (WEC) ===
-
-The Woodridge Equestrian Centre (WEC) is one of the few schools in the country to embrace equestrian pursuits as a sport. It offers top-notch lessons, skilled instructors, and well-trained horses across English disciplines including Show-jumping, Dressage, Equitation, Eventing, Western Mounted Games, and Mounted Archery. Riders have represented their provinces at national competitions. It functions as an open school, teaching over 80 internal Woodridge pupils and external riders. At College level, equestrian can be selected as a primary choice sport code, making riders eligible for official school sports colours.
-
-FACILITY BUILDING BLOCKS:
-- Two full-sized sand Dressage & Show-jumping arenas.
-- Dedicated Lunge training ring.
-- Fixed cross-country Eventing course (fences scaling 60cm up to 1m heights).
-- Custom Western Mounted Games and Mounted Archery running tracks.
-- Premium on-site livery stables, grass turnout zones, and shaded protective paddocks.
-- Current permanent animal asset count: 21 horses and ponies (14 dedicated exclusively to daily school lessons).
-
-SANESA COMPETITIVE STANDINGS:
-The WEC holds the Eastern Cape SANESA Regional Championship title for several consecutive years at the Preparatory level, along with multiple College championship wins.
-
-MANAGEMENT TEAM & STABLE HANDS:
-- Head Instructor & Manager: Eleni Pullen (Appointed 2013; SANIP Level 1 Coach; multi-discipline provincial rider; former Eastern Cape Showing Chef d’Equipe).
-- Professional Grooming Specialists: Wilson Tsosane, Christiaan Petersen, Siyabulela Zondani, and Athenkosi Hlebani (combining 21 years of continuous stable care and show management experience).
-
-=== ROUND SQUARE INTERNATIONAL NETWORK ===
-
-In 2022, Woodridge became the very first school within the Nelson Mandela Bay region to join the prestigious Round Square Network — a global network of over 200 like-minded schools worldwide (230 institutions across 50 countries and 6 continents).
-
-THE SIX "IDEALS" PILLARS:
-Character building and experiential learning are driven by embedding six foundational themes directly across the academic, sporting, and cultural curricula: Internationalism, Democracy, Environmental Stewardship, Adventure, Leadership, and Service.
-
-THE TWELVE LEARNING DISCOVERIES:
-The framework tracks and develops twelve core character indicators within each student: inquisitiveness, tenacity, courage, compassion, inventiveness, problem-solving, self-awareness, a sense of responsibility, appreciation of diversity, commitment to sustainability, communication, and teamwork.
-
-=== COMMUNITY INVOLVEMENT & OUTREACH ===
-
-Source: https://www.woodridge.co.za/general-information/community-involvement
-A strategic objective is to produce pupils with well-developed character and problem-solving ability, including awareness of social challenges in the surrounding community.
-
-PREPARATORY OUTREACH:
-Led by a dedicated staff member. Each month focuses on a different cause or beneficiary through food collection drives, civvies days, and fundraising initiatives (e.g. a superhero-themed civvies day for Wings & Wishes).
-
-COLLEGE OUTREACH (INTERACT COMMITTEE):
-The student-led Interact Committee drives ongoing collection of sanitary towels (donated to a local school in Thornhill), clothing (to ACVV in Gqeberha and Humansdorp), and bottle tops and bread tags (to the Sweethearts Foundation, which recycles them for customised wheelchairs for children). Annual activities include beach clean-ups, fun runs, bake sales, and Easter egg collection drives.
-
-WOODRIDGE SURF LIFESAVING CLUB (COMMUNITY SERVICE):
-The oldest and only continuous community service at Woodridge (since 1973). The only school-based surf lifesaving club in the world. Members have performed 350 rescues since 1973. Voluntary patrol duties at Main Beach, Cape St Francis, every Sunday 09:00–17:00 during summer terms. The 2021/22 season recorded 1,020 man-hours of incident-free voluntary community service. Members pay for the privilege and give up weekend time. Head coach and manager: Mr Robert Smith (see Sports section).
-
-MYSCHOOL MYVILLAGE MYPLANET FUNDRAISING:
-Free loyalty card — nominate Woodridge as one of up to 3 beneficiaries at no cost. A percentage of purchases at partner stores is donated to the school. Apply online at www.myschool.co.za/supporter/apply, call 0860 100 445, download the MYSCHOOL app, or collect a card at the School Shop. National partners include Woolworths, Engen, Flight Centre, and others. PE-area partners include Supa Quick, Wimpy, Torga Optical, and The Pro Shop. (Also available via Woolworths MyDifference — see Foundation section.)
-
-=== DAY SCHOLAR BUS TRANSPORT TRANSPORTATION STRATIFICATION ===
-
-The school manages a dedicated morning and afternoon transit network utilizing daily buses. About 300 day scholars use this transport network across Gqeberha, Kariega, Jeffreys Bay, and surrounding areas. Billed separately from tuition options.
-
-TRANSIT ROUTING STATIONS & PICK-UP HUBS:
-- Port Elizabeth (Newton Park): Ultra Liquors, Cape Road
-- Port Elizabeth (Fernglen): Mayfair Ave, behind the Service Station
-- Port Elizabeth (Walmer): Walmer Methodist Church, 83 Main Road
-- Port Elizabeth (Mill Park): Mill Park Bowling Club
-- Port Elizabeth (Kings Beach): Kings Beach car park
-- Port Elizabeth (Mount Pleasant): Hoogland Church, 1 Isobel Avenue, Broadwood
-- Port Elizabeth (Seaview): BluVibez Café, cnr of Elizabeth and Seaview Road
-- Port Elizabeth (Lorraine): Checkers Lorraine, Verdun Road
-- Port Elizabeth (Cows Corner): Super 11 Store, 33 Doorly Rd, Colleen Glen
-- Uitenhage / Kariega: Engen Garage, Graaff-Reinet Road
-- Jeffreys Bay: Spar car park (morning) & Checkers, Da Gama Road (afternoon)
-- Patensie: Agri Co-op
-- Hankey: Next to FNB bank branch
-- Humansdorp: Day scholar pick-up at the local Spar parking lot
-- St Francis Bay: Municipal Buildings, Assisi Drive
-- Cape St Francis: Public Tennis Courts situated on Da Gama Road
-
-EARLY BUS OPTIONS (PRE-PRIMARY & FOUNDATION PHASE):
-Early morning bus departures are available on request for Pre-Primary and Foundation Phase pupils. Contact Lizaan Stamos, Preparatory Receptionist: 041 492 0006 | lizaan.stamos@woodridge.co.za
-
-2026 ROUTE DEPARTURE & RETURN TIMES (verified from official bus routes PDF):
-| Stop | Morning departure | Return Mon–Thu | Return Fri |
-| Ultra (Newton Park) | 06:55 | 17:20 | 15:40 |
-| Fernglen | 07:10 | 17:05 | 15:30 |
-| Walmer | 06:45 | 17:25 | 15:50 |
-| Mill Park | 07:00 | 17:15 | 15:40 |
-| Kings Beach | 07:05 | 17:20 | 15:50 |
-| Mount Pleasant | 07:00 | 17:25 | 15:50 |
-| Seaview | 07:15 | 17:20 | 15:45 |
-| Lorraine | 07:05 | 17:25 | 15:50 |
-| Cows Corner | 07:25 | 17:10 | 15:35 |
-| Uitenhage/Kariega | 07:10 | 17:20 | 15:45 |
-| Jeffreys Bay | 07:00 | 17:25 | 15:50 |
-| Patensie | 07:00 | 17:35 | 16:00 |
-| Hankey | 07:10 | 17:25 | 15:50 |
-| Humansdorp | 07:05 | 17:35 | 16:00 |
-| Cape St Francis | 06:30 | 17:50 | 16:30 |
-| St Francis Bay | 06:40 | 17:40 | 16:20 |
-Early St Francis Bay bus (Mon–Thu): Mentors Kraal for Pre-Primary & Prep; returns 16:40. Friday early St Francis bus (Pre-Primary & Prep only): returns 15:05.
-Early Foundation Phase bus (Mon–Thu): Mayfair Avenue, Fernglen — returns 15:30.
-
-=== CAMPUS FACILITIES ===
-
-CAMPUS MAP:
-Download the official school map at: https://www.woodridge.co.za/assets/general/SCHOOL%20MAP%202025%20update.pdf
-
-DINING HALL COMMISSARY:
-A modern, 477m² architectural facility containing a 420-seat layout. It features an iconic arched viewing window oriented eastward to capture sunrise views over the estate. Full nutritional catering plans are managed for on-site boarders. Access the rotating weekly menus via: www.woodridge.co.za/content/dining-hall-menu.
-
-THE CENTRAL SCHOOL SHOP:
-A comprehensive retail hub located adjacent to the finance/accounts department. It stocks standard day and formal uniforms (both brand-new and pre-owned selections), required grade stationery packs, wilderness camping survival equipment, outdoor accessories, and dedicated sports kit requirements. Contact: 041 492 2406.
-
-=== EXTENDED GEOGRAPHY, INFRASTRUCTURE & ENVIRONMENTAL CAMPUS ASSETS ===
-The 365-acre eco-estate accommodates sporting, outdoor, and academic facilities beyond a typical school, including:
-- Nature Reserve with a wooden deck (fishing spot) and outdoor classroom use
-- Historic Chapel (built in the 1960s; originally the first school hall)
-- On-campus Sanatorium and six boarding residences (Prep and College)
-- Dining hall, classrooms, libraries, sports fields, and halls
-- Woodridge Equestrian Centre (WEC)
-- Canoes and trailers for paddling; archery range; advanced outdoor obstacle/challenge course
-- 8km trail network for hiking, mountain biking, and trail running (secure bike storage)
-- Outdoor classrooms nestled in nature; School Rocks (on-campus abseiling/climbing formation)
-- Natural pools in the Van Stadens River Gorge for swimming and kloofing
-- Active on-site agricultural vegetable garden for instructional outdoor learning
-- Dedicated climbing wall and fleet trailers with canoes for specialised paddling training
-
-=== PHASE-SPECIFIC ATHLETICS & FACILITIES REGISTER ===
-- Senior College Sports Infrastructure:
-  * 1 x Astro Hockey Field | 2 x Mini-Astros | 2 x Dedicated Tennis Courts
-  * 4 x Multi-Courts (Tennis courts that double up as Netball courts during the winter season)
-  * 1 x Dedicated Netball Court | 2 x Squash Courts | 1 x Water Polo Pool equipped with commercial floodlights
-  * 1 x 25m Swimming Pool | 1 x Mini Swimming Pool | 4 x Dedicated Cricket Fields
-  * 4 x Dedicated Rugby Fields | 3 x Grass Hockey Fields | 1 x Fully equipped physical Weights Room
-- Preparatory School (Prep) Sports Infrastructure & Seasonal Schedule:
-  * First Term (Summer): Inter-school mid-week and weekend cricket fixtures are activated.
-  * Second Term (Winter): Inter-school Netball, Hockey, and Rugby fixtures are played on Saturdays, while general primary matches take place on Friday afternoons.
-  * Traditional Primary Assets: Mini Astroturf, multiple sports fields, tennis/netball layout courts, cricket nets, swimming pool, and access to the Equestrian Centre.
-- Mandatory Participation Rule: Sports participation is a strict, non-negotiable prerequisite across terms; students must explicitly select at least one summer sport and one winter sport code to maintain balanced physical involvement. Primary pupils are required to bring their sports kit to school every single day.
-- Sports Department Coordination Hub: Managed by Heads of College Sports. Contact via yaldren.vickery@woodridge.co.za or nash.dondashe@woodridge.co.za, or phone 041 492 2411/6.
-- Spectators' Code of Conduct: Supporters and spectators must strictly abide by the school values: respect the decision of match officials regardless of correctness; condemn bad language, rude behaviour, or physical violence; act as positive role models; focus entirely on positive reinforcement (not pointing out errors, which remains the coach's job); and acknowledge excellence from both teams.
-
-=== EXTENDED ARTS, CULTURE & CULTURAL FESTIVAL PIPELINES ===
-- International Practical Examination Center: Woodridge acts as an official practical and theoretical examination center for premium global musical bodies: Trinity College of Music London, London College of Music, and Rock School International.
-- Phase Performance Milestones:
-  * The Knock-on Wood Arts Festival: A massive biennial (every second year) school-hosted regional arts festival hosted on the Woodridge campus. It acts as a premium competitive showcase for visual arts, music solos, choirs, drama, and creative writing, drawing entries from over 30 Eastern Cape schools.
-  * Biennial Prep School Productions: The primary phase hosts its own dedicated musical and dramatic stage productions every second year, specifically designed to cultivate performing arts skills within the Intermediate Phase.
-
-=== ADVENTURE RACING & PROGRESSIVE CAMPING PIPELINES ===
-
-OUTDOOR EDUCATION PHILOSOPHY (ECAPE):
-Outdoor Education is embedded throughout the year as a core part of the curriculum across the 365-acre campus and beyond — not all classrooms have four walls. The programme is guided by the ECAPE philosophy: Environmental awareness, Conservation awareness, Adventure, and Experiential learning. Pupils progress through a structured programme developing resourcefulness, teamwork, and leadership through experiential learning, from survival skills to adventure racing.
-
-- Official 2026 Camp Schedule (PDF): https://www.woodridge.co.za/assets/Outdoor%20Ed/Woodridge-College-and-Prep-OE-CAMP-schedule-2026.pdf
-- Outdoor Education Kit List (PDF): https://www.woodridge.co.za/assets/Outdoor%20Ed/Woodridge-College-Outdoor-Education-Kit-List-2026.pdf
-- OE enquiries: Billy Teeton, Campus Head of Outdoor Education — billy.teeton@woodridge.co.za (see Staff Directory).
-- Progressive Camping Model (2026 schedule):
-  * Grade 1: 1-night camp on school campus (once/year).
-  * Grade 2: 1-night camp on school campus (once/year).
-  * Grade 3 & 4: Two 1-night camps each per year.
-  * Grade 5: Two 2-night bush camps per year.
-  * Grade 6: Two 2-night bush camps per year; possible weekend micro-adventures.
-  * Grade 7: 4-day expedition; possible weekend micro-adventures; voluntary Woodridge Way 2-day Adventure Race; voluntary 24-hour Solo Survival camp.
-  * Grade 8: Orientation camp night (week 2, Term 1); 2-grade camp/expedition (2 nights, 3 days); President's Award; possible micro-adventures.
-  * Grade 9: 2-grade camps/expeditions; President's Award; possible micro-adventures.
-  * Grade 10: 3-night educational excursion; 3-day Cycling & Paddling skills workshop; 21-day journey — The Way; possible micro-adventures.
-  * Grade 11: Team-building camp (3 days) + leadership development camp (3 days).
-  * Grade 12: 1 × 3-day grade camp.
-- Specialized Primary Water Sports Track: From Grade 5 onwards, primary pupils are formally initiated into water sports skills via regular, structured canoeing sessions.
-- Multi-Day Adventure Races: Grade 6 and Grade 7 pupils may participate in multi-day adventure races involving cross-discipline team navigation, running, hiking, cycling, canoeing, and wilderness camping.
-
-=== THE WAY: 21-DAY MILESTONE JOURNEY (GRADE 10) ===
-- Official kit list PDF: https://www.woodridge.co.za/assets/Outdoor%20Ed/Woodridge-College-Grade-10-The-Way-Kit-List.pdf
-- Walking stick tradition PDF: https://www.woodridge.co.za/assets/Outdoor%20Ed/Woodridge-College-Significance-of-Walking-Stick-the-Journey-The-Way.pdf
-- Operational Parameters: A compulsory 21-day outdoor journey of self-discovery and rite of passage for all 16-year-old Grade 10 pupils — an enriching expedition covering approximately 385km on foot, by canoe, and by bicycle. It is not a race but a reflective journey from Willowmore through the Baviaanskloof and Gamtoos river mouth to the school bell. Additional fees apply (see Fees section). Pupils disconnect from technology to connect with the outdoors, themselves, and peers — promoting growth in mind, body, and spirit.
-- The Route Matrix: Students cross a massive 360km-385km transit pipeline entirely on foot, in canoes, and on mountain bicycles, starting in the small Karoo town of Willowmore, crossing the Baviaanskloof and Gamtoos river mouth, and finishing at the Woodridge school bell exactly 21 days later. No academic program runs during this window; high school boarding houses close completely for Grade 10 participants.
-- Curriculum Phase Structure: 
-  * Days 1 to 7 (Foundation): Instructors explicitly teach students baseline outdoor survival skills, mapping, navigation, cleaning, camp cooking, pitching tents, and wilderness washing.
-  * Days 8 to 14 (Supervised Application): Mentors work alongside the pupils, supervising execution and allowing them to make non-critical mistakes in a secure, controlled ecosystem while providing constructive feedback. Team cooking gear becomes active from Day 7.
-  * Days 15 to 21 (Independent Leadership): Mentors step completely back into a passive guiding role, allowing the boys and girls to lead the expedition independently and demonstrate autonomous choice.
-- Support & Safety Network: The journey is executed in collaboration with vehicle sponsors, East Cape Parks, the Gamtoos Irrigation Board, and local farming communities. Every group is accompanied by selected staff mentors, escorted through the Baviaanskloof wilderness area by official Parks Board Rangers, and supported continuously by an experienced on-route Paramedic. It strictly removes students from technology to foster face-to-face community living, and requires daily reflective journaling.
-- Key logistics (2026 kit list): First team departs early November; consecutive teams follow; final team returns last day of term; boarding house closed for Grade 10 participants. 110L black box collected from OEHQ the Friday before departure (e.g. 31 October); pack at home over weekend; bring to OEHQ at 08:00 on departure day with school-issued strap — all gear including rucksack and helmet must fit inside with lid closed (nothing strapped outside). Mountain bikes stored at school by Friday 1 November; serviced with quick-release wheels, flat pedals (no cleats), 2 spare tubes, puncture kit, combination lock. Trail running shoes required (not hiking boots). Prohibited: any equipment requiring charging (phones collected, no smart watches). Compulsory: 2 hard-cover A5 journals, blister plasters, broad-brim sun hat, warm beanie, emergency blanket. All meals supplied by school; food drops every 2nd day from Day 7; personal medication handed in at 08:00 on departure day.
-
-=== ADVANCED PREFECT, SERVANT LEADERSHIP & INTERNATIONAL AWARD MECHANICS ===
-- High School Leadership Matrix:
-  * Grade 10: baseline leadership courses begin, leveraging practical execution on sports fields, classroom settings, and specialized camps.
-  * Grade 11: Progresses to a mandatory Leadership Camp coupled with enhanced operational responsibilities within the school's outdoor adventure programme.
-  * Prefect Selection System: In the third term of Grade 11, candidates submit a formal public manifesto to put themselves forward for the roles of Head Boy, Head Girl, or the Prefect team, rooted in the core philosophy of "servant leadership" (acting solely in the collective best interest of the school).
-- Accountability & Governance Framework:
-  * Prefects meet on a set schedule and perform operational tasks to assist senior management. They undergo specialized evening leadership workshops with senior staff members and lead high-profile public assemblies and events.
-  * Matrics serving as Dorm Seniors are tasked with maintaining institutional order and fostering a deep sense of safety and belonging for junior boarders within the residences.
-  * Governance Lines: Prefects report directly to the Director of Student Affairs and the Deputy Headmaster. Hostel Leaders report directly to their respective House Parents and the Head of Boarding.
-- Disciplinary Systems: Self-discipline is maintained via a formal Code of Conduct, supported by a structured Demerit System deployed to monitor, evaluate, and penalize negative behavioral infractions to preserve optimal learning environments.
-- Spiritual & Service Infrastructure: The school operates as an independent institution run on Christian principles.
-  * Grade 8 to 11 pupils attend mandatory, scheduled Divinity classes.
-  * The entire school community participates in mandatory church services conducted every Sunday, supplemented by weekly voluntary cell groups.
-  * Community outreach is driven by the student-led Interact Committee under teacher guidance to run local upliftment initiatives.
-- The President's Award System Framework: Woodridge hosts active enrollment in The Duke of Edinburgh’s International Award, a globally recognized non-competitive youth achievement credential signed in South Africa by HRH The Duke of Edinburgh and President Cyril Ramaphosa.
-  * *Mandatory Enrollment Rule:* Since 2022, all Grade 8 pupils are automatically enrolled for the Bronze President's Award at the start of the year.
-  * They complete their compulsory character development milestones and their final adventurous journey expedition in September, tracking performance across sport, skill building, community service, and outdoor exploration.
-
-=== EXTENDED CATERING, NUTRITIONAL TIMETABLES & DIETARY CODES ===
-- Kitchen Scale & Approvals: The on-campus dining commissary is fully HASAP-approved, tests and samples every meal block for quality assurance, and prepares an average of 1,780 meals per day under the oversight of a Functions Catering Manager, Qualified Chef, and Catering Manager.
-- High-Tech Kitchen Engineering Features:
-  * Custom extraction and ventilation system ensuring constant positive air pressure and clean air flow.
-  * An automated safety alarm that rings every 20 minutes to compel all kitchen staff to wash their hands.
-  * Energy-saving eco heat pumps for water heating.
-  * Kitchen drainage networks utilizing eco-friendly chemical systems.
-  * Automated commercial ovens and undercounter refrigeration lines.
-  * Ceiling acoustic panel layers designed explicitly to reduce ambient dining noise.
-- Strict Dietary Certification Boundaries: The Woodridge kitchen is NOT Halaal certified or Kosher, does not conform to Kosher or Islamic religious regulations, and cannot provide Halaal or Kosher meals.
-- Medical Dietary Support: The kitchen provides specialized Heart Smart, Normal, Vegetarian, and Vegan balanced configurations tailored to the age preferences of children, provided special dietary requests are supported by a formal medical professional's documentation.
-- Daily Dining Provisions: Every meal includes permanent access to white, brown, and seed loaves, a diverse selection of spreads, seasonal fresh fruit, and a dedicated salad bar. The kitchen exclusively uses 2% low-fat milk.
-- Phase-Specific Meal Schedule:
-  * Breakfast: 06:45 (Preparatory Boarders) | 07:15 (College Boarders)
-  * Lunch: 12:00 (Preparatory Pupils) | 14:00 (College Pupils)
-  * Supper: 17:30 (Preparatory Boarders) | 17:45 (College Boarders)
-- Dining Social Spaces: Features a wrap-around veranda looking out onto the Lady Slipper mountain for outdoor dining, alongside an on-campus student/staff Coffee Shop equipped with a commercial Espresso machine and an extensive treats menu. There is also a tuck shop available for students to use during break time. Accepts cash and card.
-
-
-=== POLICY: CELLPHONE AND ELECTRONIC DEVICES ===
-
-SCOPE:
-The Yondr pouch system applies to Woodridge College only (Grades 8–12). Pre-Primary and Preparatory School pupils do not use Yondr pouches.
-
-COLLEGE YONDR PROCEDURES:
-To foster an engaged learning environment and minimize digital distractions, College students secure their devices in personally assigned Yondr pouches during academic hours.
-
-DAILY PROCEDURES (COLLEGE):
-Every morning during Form Class, College students are required to turn off their cellphones and lock them securely inside their Yondr pouches. Students retain physical possession of their locked pouches throughout the day, but they cannot access their phones.
-Pouches may only be opened after the academic day is concluded (13:55). Students must use one of the specialized Yondr unlocking stations located at designated exit points around the school.
-
-EMERGENCY COMMUNICATIONS (COLLEGE):
-If a parent needs to reach their College child urgently during the school day, they must not attempt to call or text the student's phone. Instead, contact College reception (041 492 0005) directly, and a message will be conveyed to the student immediately.
-If a College student needs to contact a parent during the day for an urgent matter, they can request permission from a teacher or head of house to open their pouch or use a school landline.
-
-VIOLATION ENFORCEMENT (COLLEGE):
-Any phone found unlocked, visible, or in use during school hours without explicit, specialized teacher permission will be addressed immediately under the school's standard disciplinary procedures.
-
-=== THE GUARDIAN — SAFEGUARDING PARTNERSHIP ===
-
-Woodridge has partnered with The Guardian to proactively safeguard pupils and staff. The Guardian is the preferred safeguarding partner to several sporting federations and schools in South Africa, as well as Olympic and Paralympic teams.
-- Official Safeguarding Policy & Procedures Manual (effective 2024/09/02, doc SG 001/00): https://www.woodridge.co.za/assets/Policies/Woodridge%20Safeguarding%20Policy15-10-2024.pdf
-- Woodridge appoints a minimum of two Designated Safeguarding Officers (DSOs), appointed by the Heads of School. All staff and volunteers must complete Safeguarding Awareness Certification (SAC). The manual also covers anti-bullying, pupil collection, missing pupil, sexual harassment, changeroom, drug/substance abuse, emergency incidents, travel/tour safeguarding, and mental health procedures.
-- Website and reporting hub: https://www.woodridge.co.za/the-guardian
-- The Guardian supports: adherence to the school's Safeguarding Policy and Procedures Manual; appointment and training of Designated Safeguarding Officers (DSO); an anonymous reporting app for pupils, parents, and staff; safeguarding awareness certification for staff, coaches, and volunteers.
-- Anonymous reporting app: Download from the Apple App Store or Google Play Store. Use it to report concerns you cannot raise openly, including serious safety worries about a friend.
-- How reports are handled: The Guardian alerts the school's Designated Safeguarding Officer, who launches an investigation.
-- Anonymity: The app does not share the reporter's contact details by default. Identity may only be obtained if a crime was committed, someone's life is in danger, or a court orders disclosure — and is then treated as highly confidential.
-- False reports or pranks are taken very seriously and can be traced if found to be untrue.
-- Safeguarding policy aims: All harassment and abuse is unacceptable; anyone who witnesses or experiences it can report without fear of retaliation; incidents are responded to coherently on or off campus; prevention measures are in place; recruitment processes aim to prevent unsuitable staff or volunteers.
-
-=== STRATEGIC TRANSFORMATION, DIVERSITY & SAFEGUARDING POLICIES ===
-- Official Transformation & Diversity Policy PDF: https://www.woodridge.co.za/assets/Policies/WOODRIDGE-TRANSFORMATION-AND-DIVERSITY-POLICY.pdf
-- Institutional Mandate: The school explicitly recognizes its community reflects the diverse nature of South Africa, committing to a strategic journey of equity, mutual respect, open dialogue, and high-belonging.
-- The Transformation and Diversity Committee Governance: A formal inter-departmental oversight body tasked with driving structural diversity programs, executing the Transformation Plan, and enforcing the Transformation and Diversity Policy alongside the Statement of Intent (which is explicitly anchored in the spirit of South Africa’s Constitution).
-- Committee Roster Registry:
-  * Executive School Heads: Luke Hartley (College Head), Mr Darryn Campbell (College Deputy Head), Mr Cliff Reed (Prep Head), Mr Ndumiso Mtshali (Prep Deputy Head).
-  * Human Resources & Administration: Mrs Cheryl McLean (HR Manager), Mrs Hajira Dladla (PA to the College Head).
-  * Staff & Functional Representatives: Mr Romeo October (Support Staff Rep), Mr Lwazi Zakumba (College Staff Member), Mrs Connie Mapempeni (Catering Staff Rep).
-  * Parent Stakeholders: Mrs Vanashree Pillay (Prep School Parent), Mrs Phillipa Leshem (College Parent), Mr Edward Mokoena (College Parent).
-- Strategic Action Plan Principles: The committee is bound by a strict plan of action to ensure:
- 1. The maintenance of fair, objective, and fully transparent school practices and policies.
- 2. The empowerment of all community stakeholders to contribute directly to transformation initiatives.
- 3. The preservation of open dialogue environments where all voices are valued and heard.
- 4. The provision of highly accessible, transparent institutional channels to report, address, and eliminate discrimination or systemic inequality.
- 5. The creation of a campus space where every single individual has equal opportunity to grow, thrive, and perform.
-
-=== ADMINISTRATIVE REGISTRATIONS & ONLINE PARENT FORMS ===
-- Hub: https://www.woodridge.co.za/parent-forms (all official administrative requests are submitted digitally)
-
-PREP AD-HOC REQUESTS:
-- Prep bus hopper (temporary route/day change): https://www.woodridge.co.za/prep-bus-pass-request
-- Prep boarding pass — Girls Gr 4–7: https://www.woodridge.co.za/prep-day-pupils-residence-pass-request-oriole-girls-119
-- Prep boarding pass — Boys Gr 4–7: https://www.woodridge.co.za/prep-day-pupils-residence-pass-request-kingfisher
-- Prep car disc (campus access sticker): https://www.woodridge.co.za/car-disc-request-prep
-- Ad-hoc meal requests: https://www.woodridge.co.za/ad-hoc-meal-requests
-
-COLLEGE AD-HOC REQUESTS:
-- College boarding pass — Girls: https://www.woodridge.co.za/college-day-pupils-girls-residence-pass-request
-- College boarding pass — Boys Gr 8–9: https://www.woodridge.co.za/college-boys-residence-pass-request-starck-grade-8-9
-- College boarding pass — Boys Gr 10–12: https://www.woodridge.co.za/college-day-pupils-boys-residence-pass-request-kohler
-- College bus hopper: https://www.woodridge.co.za/college-bus-pass-request
-- College car disc: https://www.woodridge.co.za/car-disc-request-college
-- Ad-hoc meal requests: https://www.woodridge.co.za/ad-hoc-meal-requests
-
-REGISTRATIONS (new sign-ups):
-- New bus-user registration: https://www.woodridge.co.za/bus-booking-form
-- Prep music lessons: https://www.woodridge.co.za/music-lessons-prep-booking-form
-- College music lessons: https://www.woodridge.co.za/music-lessons-college-booking-form-114
-- Horse riding — current Woodridge pupils: https://www.woodridge.co.za/woodridge-equestrian-centre-booking-form
-- Horse riding — external riders (not Woodridge pupils): https://www.woodridge.co.za/external-horse-riding-tuition-livery-booking-form-115
-- College subject choices: https://www.woodridge.co.za/subject-choices
-
-MEDICAL ADMINISTRATION:
-- Compulsory medical questionnaire (all pupils): https://www.woodridge.co.za/medical-questionnaire-2026
-- Asthma register: https://www.woodridge.co.za/asthma-medical-register
-- Medicine policy (read before completing questionnaire; effective January 2025): https://www.woodridge.co.za/assets/Policies/Woodridge-Medicine-Policy%202025.pdf
-
-WITHDRAWALS & STATUS CHANGES (one term's written notice required — see Withdrawal section):
-- Notice to withdraw from school: https://www.woodridge.co.za/notice-to-withdraw-from-woodridge-134
-- Exit survey: https://www.woodridge.co.za/exit-survey
-- Notice to withdraw from bus: https://www.woodridge.co.za/notice-to-withdraw-from-bus
-- Notice to withdraw from music lessons: https://www.woodridge.co.za/notice-to-withdraw-from-music
-- Notice to withdraw from horse riding and/or livery: https://www.woodridge.co.za/notice-to-withdraw-from-horseriding-lessons-79
-- Notice to withdraw from boarding: https://www.woodridge.co.za/withdraw-from-boarding
-- Day scholar convert to boarding: https://www.woodridge.co.za/day-scholar-request-to-convert-to-boarding-108
-- Change of bus route: https://www.woodridge.co.za/bus-route-change-80
-
-=== PARENT FORM DETAILS & COSTS ===
-Source: all forms on the parent-forms hub (verified live June 2026). Most charges are debited to the school account. Complete one form per child where the form states this.
-
-BUS TRANSPORT:
-- New bus-user registration (https://www.woodridge.co.za/bus-booking-form): books a permanent seat; route fees per official 2026 bus routes PDF (see DAY SCHOLAR BUS FEES section). Boarder bus fee covers Monday morning and Friday afternoon only. Different AM and PM routes require two paid seats. Billed with school fees (annual/termly/monthly). Term's notice to cancel. Non-bus users need a hopper pass to ride occasionally. Lorraine/Cows Corner route is full — email lindani.majeke@woodridge.co.za for the waiting list.
-- Prep bus hopper (https://www.woodridge.co.za/prep-bus-pass-request): parent completes. For ad-hoc or alternate-route trips — NOT a permanent route change (use bus route change form for that). Costs: full-time PE bus user on a different PE bus — no cost; full-time PE user wanting St Francis bus — R60 one-way; hopper to/from St Francis — R190 one-way; hopper to/from PE — R130 one-way. No AM passes on Lorraine/Cows Corner route.
-- College bus hopper (https://www.woodridge.co.za/college-bus-pass-request): pupil completes. Same hopper costs as Prep. Submit before 12:00 each day. Contact lindani.majeke@woodridge.co.za.
-- Change of bus route (https://www.woodridge.co.za/bus-route-change-80): term's notice required; subject to seat availability; Lindani Majeke confirms approval.
-- Notice to withdraw from bus (https://www.woodridge.co.za/notice-to-withdraw-from-bus): term's notice; otherwise a term's bus fees in lieu of notice are charged.
-
-BOARDING PASSES (day pupils — overnight stay in residence):
-- Prep girls Gr 4–7 (Oriole), Prep boys Gr 4–7 (Kingfisher), College girls, College boys Gr 8–9 (Starck), College boys Gr 10–12 (Kohler): R400 per night, billed to the school account, subject to availability. Parent completes the relevant residence pass form on parent-forms.
-
-MEALS:
-- Ad-hoc meal requests (https://www.woodridge.co.za/ad-hoc-meal-requests): R60 per supper when a pupil stays late for a school event (production, prize giving, etc.). Parent completes form. Contact lindani.majeke@woodridge.co.za.
-
-CAR DISCS (campus access):
-- Prep (https://www.woodridge.co.za/car-disc-request-prep) and College (https://www.woodridge.co.za/car-disc-request-college): no fee stated — parents request a new disc each year; discs are issued via the child's teacher. Required to enter campus gates. Prep assistance: lizaan.stamos@woodridge.co.za | 041 492 0006.
-
-MUSIC LESSONS:
-- Prep booking (https://www.woodridge.co.za/music-lessons-prep-booking-form): parent completes. Fees per MUSIC FEES section — billed to school account. 10 lessons guaranteed per term; missed lessons without prior notice may be forfeited. Solo group-lesson request may convert to individual lessons. One term's written notice to withdraw (withdrawal form on parent-forms). Lessons continue each year until notice is given; annual fee increases apply. Prep HOD: Lesego Mkhwanazi — lesego.mkhwanazi@woodridge.co.za.
-- College booking (https://www.woodridge.co.za/music-lessons-college-booking-form-114): same terms as Prep; fees also apply to College Gr 10–12 pupils taking Music as a school subject. College HOD: Sheree Ferreira — sheree.ferreira@woodridge.co.za.
-- Notice to withdraw from music (https://www.woodridge.co.za/notice-to-withdraw-from-music): term's notice; otherwise a term's music fees in lieu of notice.
-
-EQUESTRIAN — CURRENT WOODRIDGE PUPILS (https://www.woodridge.co.za/woodridge-equestrian-centre-booking-form):
-- Submit before the start of a term to secure lessons/livery. Group tuition (per term): Gr 000–00: 1×/week R2,390; Gr R: 2×/week R3,990; Gr 1–12: 1×/week R3,990 or 2×/week R7,050. Private tuition (limited): 1×/week R6,680; 2×/week R9,890. Livery (per month): stabled pony R5,790 | live-out pony R4,290 | stabled horse R6,950 | live-out horse R5,690. Lunging livery horse: R200 per 20-minute session (written request). Schooling: R400 (1×45 min/week) or R750 (2×45 min/week). One month's livery payable before end of previous term to secure a stable. Farrier and vet bills extra. Term's notice to withdraw (https://www.woodridge.co.za/notice-to-withdraw-from-horseriding-lessons-79). Contact: eleni.pullen@woodridge.co.za.
-
-EQUESTRIAN — EXTERNAL RIDERS (not Woodridge pupils) (https://www.woodridge.co.za/external-horse-riding-tuition-livery-booking-form-115):
-- Group tuition: 1×/week R305; 2×/week R540. Livery (per month): stabled pony R5,290 | live-out pony R3,960 | stabled horse R6,450 | live-out horse R5,250. Lunging: R110 per 20-minute session. Schooling: R300 (1×45 min/week) or R580 (2×45 min/week). External lesson times: Wednesday and Friday mornings.
-
-MEDICAL ADMINISTRATION:
-- Medical questionnaire 2026 (https://www.woodridge.co.za/medical-questionnaire-2026): compulsory for every pupil at the start of each year — one form per child. Read the Medicine Policy first. Without a completed questionnaire and signed indemnity, the school is legally unable to administer even basic OTC medication. Update the school on any changes during the year. Sanatorium: sanatorium@woodridge.co.za | 041 492 2407.
-- Asthma register (https://www.woodridge.co.za/asthma-medical-register): complete only if the child is asthmatic (one form per affected child).
-
-WITHDRAWALS & ENROLMENT CHANGES:
-- Notice to withdraw from school (https://www.woodridge.co.za/notice-to-withdraw-from-woodridge-134): Pre-Primary, Prep, and College — term's notice; otherwise a term's fees in lieu of notice. Complete exit survey (https://www.woodridge.co.za/exit-survey) when leaving.
-- Notice to withdraw from boarding (https://www.woodridge.co.za/withdraw-from-boarding): term's notice; otherwise a term's boarding fees in lieu of notice.
-- Day scholar convert to boarding (https://www.woodridge.co.za/day-scholar-request-to-convert-to-boarding-108): migration fee payable — calculated as the difference between that grade's termly boarding fee and termly day-scholar tuition fee. Subject to availability; completing the form does not guarantee a place. Residences: Starck (College boys Gr 8–9), Kohler (College boys Gr 10–12), Carter (College girls Gr 8–12), Founders (College girls Gr 10–12; Grade 10 girls placed in Founders). Conversion confirmed only on receipt of migration fee. If bus status changes, also complete bus route change form. Admissions: melanie.darlow@woodridge.co.za.
-
-COLLEGE SUBJECT CHOICES (https://www.woodridge.co.za/subject-choices):
-- Online form for the grade the pupil is entering only (Gr 8–12). Gr 8–9: choose Afrikaans or isiXhosa plus Visual Art or Drama. Gr 10–12: follow numbered subject lines per FET matrix (see COLLEGE SUBJECT OFFERINGS section).
-
-BURSARY:
-- Academic bursary application 2027 — Grade 8 entry (https://www.woodridge.co.za/academic-bursary-application-2027-242): applications closed 8 February 2026. Incomplete or late applications not considered. admissions@woodridge.co.za for problems.
-
-OTHER (from parent-forms hub):
-- Physiotherapy bookings: https://outlook.office365.com/book/Physio1@woodridge.co.za/?ismsaljsauthenabled=true
-
-=== ACCOUNT TERMINATION, WITHDRAWAL & STATUS CHANGE NOTICE PERIODS ===
-- Strict Withdrawal Policy: To formally withdraw a student from the school, change their enrollment status from a boarder to a day scholar, or cancel a permanent daily bus route seat, parents must provide a minimum of one full school term's written notice.
-- Notice Deadlines: Written notice must be officially received by the school administration before the very first day of the student's final term of enrollment.
-- Financial Penalties: If the required one full term's written notice is not supplied, a full term's tuition, boarding, or transit fees (in lieu of notice) will be legally charged to the scholar's account.
-
-=== ED-ADMIN PARENT PORTAL APP ===
-- Purpose: The Ed-Admin Parent Portal and Edana Parent Mobile App serve as the primary digital gateway for parents to track academic progress, view term report cards, check live timetables, and monitor student profiles.
-- User Access: Parents can download the software application or access the web portal setup via the links on the "Information for Parents" pages. User setup guides and video walkthrough tutorials are available on the school site.
-=== STAFF DIRECTORY ===
-
-Source: https://www.woodridge.co.za/about-us/staff (verified against live site, June 2026).
-This directory lists teaching, leadership, boarding, learning support, admissions, finance, operations, IT, school shop, sanatorium, and key administrative staff. Housekeeping, estate maintenance, and kitchen/catering teams are not listed here — contact reception (College 041 492 0005 | Prep 041 492 0006) for general assistance.
-
-=== PRE-PRIMARY STAFF ===
-- Candice Kruger: Aftercare Facilitator
-- Cherin van Heerden: Grade R, Robins, 5-6 years | Therapeutic Play Therapist
-- Deanne Webb: Grade 00, Swallows, 4-5 years
-- Jen Scheepers: HOD | Grade R, Robins, 5-6 years
-- Marcelle Radue: Grade 000, Weavers, 3-4 years
-- Margaret Plaatjies: Robins
-- Monica Bevile: Mini-Weavers
-- Monica Sizani: Swallows
-- Mudi Mungenga: Grade 00, Swallows, 4-5 years
-- Nomsa Bene: Robins
-- Nonceba Botomani: Weavers
-- Vivi Ntiyonke: Swallows
-- Zanda Plaatjie: Grade 0000, Mini-Weavers, 2-3 years
-
-=== PREPARATORY SCHOOL STAFF ===
-- Aiden Elsworthy: Afrikaans
-- Alexa Calitz: Grade 7
-- Anda Sakube: Director of Sport
-- Angelique Killian: Grade 5 | Grade Head
-- Asanda Kobese: Head of isiXhosa
-- Avile Thiso: Sports Co-ordinator
-- Cindy Botes: Phase Head: Grade 6-7 | Grade 6 Head & Teacher
-- Cliff Reed: Headmaster
-- Constance Ngcangca: isiXhosa
-- Daniel Boreham: Grade 7 | Adventure Pursuits
-- Erich Kruger: Coding & Robotics
-- Faye van Eck: Head of IT
-- Garron Adlard: Phase Head: Grade 4-5 | Head of Natural Sciences | Head of Round Square
-- Genee Reed: Grade 2 | Grade Head
-- Hilana Marais: Art
-- Iman Adam: Grade 4 | Grade Head
-- Janette Muller: Music
-- Jenna Louw: Head of Academics
-- Karen Rossouw: Intersen Phase Learning Support
-- Kerry Kennedy: Phase Head: Grade 1-3 | Grade 3 Head | Grade 3 Teacher
-- Lerischia Scheepers: Grade 7 | Grade Head | House Parent (Oriole)
-- Les Hansel: Grade 1 | Grade Head
-- Lesego Mkhwanazi: Head of Arts & Culture
-- Lesley Vickery: Foundation Phase Afrikaans
-- Lutho Pohlongo: Cricket Growth & Development Consultant (Campus)
-- Maryna Walker: Afrikaans (Temporary)
-- Nathne Denis: Piano
-- Ndumiso Mtshali: Deputy Headmaster
-- Nick Stephenson: Grade 4 | House Parent: Kingfisher Residence
-- Nicky Puttergill: Head of Learning Support
-- Patricia van der Ploeg: Music
-- Rina Holmes: Learning Support
-- Rose Graham: Piano
-- Roxanne Manley: Grade 2
-- Sandy Kingwill: Grade 5
-- Sean Africa: Music
-- Sherri-Leigh Dyantyi: Grade 3
-- Tanya von Berg: Head of Afrikaans
-- Tracey du Plessis: Grade 1
-- Yanelisa Matrose: Grade 6
-- Zennon Swartz: Drums
-
-=== COLLEGE STAFF ===
-- Adele Vorster: Faculty Head: Social Sciences | HOD: Geography | Grade 11 Head
-- Aisha Muaka: Outdoor Education Assistant
-- Almarie Geyer: Afrikaans (Temporary)
-- Asive Swazi: Business & EMS
-- Billy Teeton: Campus Head of Outdoor Education
-- Bongani Mangwane: Mathematics
-- Caren Bestbier: Faculty Head: Art, Music & Drama | HOD: Dramatic Arts
-- Carla de Lange: Afrikaans
-- Catherine Logie: Deputy Head: Academics | Physical Science
-- Chris Fontaine: HOD: History
-- Christoff Opperman: Director of Boarding | Faculty Head & HOD: Commerce
-- Christopher Sebastian: Music
-- Cole Edworthy: Teacher Intern
-- Courtney Watson: HOD: English
-- Dani Viljoen: Teacher Intern
-- Daniel Ward: Business Studies, EMS & Mathematics
-- Darryn Campbell: Deputy Head: Student Affairs, Discipline, Transformation & Diversity | Business & EMS
-- Deane Loubser: English | Grade 12 Head
-- Desree Neville: HOD: Life Sciences | Assistant House Parent (Founders Residence)
-- Elsa Ross: Physical Sciences | Life Sciences
-- Emma Broadway: Geography
-- Evan Perkins: Piano, Cello, Theory & Ensemble
-- Garry Baines: HOD: isiXhosa & Tourism
-- Graham Beyer: Ensembles, Guitar, Brass & Woodwind
-- Herman Venter: CAT
-- Jacques Botha: Deputy Head: Operations | Physical Science
-- Janette Muller: Violin
-- Jason Syce: College Teacher | Head of Hockey
-- Jordan Deasy: HOD: Life Orientation | English
-- Josie Greener: Sports Coach
-- Juli-Anne Norton: HOD: Visual Arts | House Parent (Carter)
-- Karen Opperman: Faculty Head: Mathematics | HOD: Mathematical Literacy | House Parent (Founders Residence)
-- Keira Deacon: Mathematics
-- Kirsty Witteveen: Mathematics & Science
-- Kyle Deasy: Tourism & History | Grade 10 Head | Assistant House Parent (Starck Residence)
-- Leah Cripps: Intern
-- Lesego Mkhwanazi: Voice & Choir
-- Lesley Mhlambiso: Laboratory Technician
-- Liz Herselman: English
-- Lizel Feltham: Faculty Head: Additional Languages | HOD: Afrikaans
-- Luke Hartley: Headmaster
-- Lusanda Badiyana: Head of Rugby | Teacher Intern
-- Lutho Pohlongo: Head of Cricket | Cricket Growth & Development Consultant (Campus)
-- Lwazi Zakumba: Mathematics & Mathematical Literacy | Grade 9 Head
-- Manesha Boreham: IT & CAT
-- Nash Dondashe: Intern | Sports Coordinator
-- Nwabisa Tisani: isiXhosa
-- Peter Maartens: Faculty Head: Sciences | HOD: Physical Science | Assistant House Parent (Kohler Residence)
-- Sandi-Leigh de Bruyn: Afrikaans | Grade 8 Head | Assistant House Parent (Carter Residence)
-- Sheree Ferreira: Head of Music & Culture
-- Staunton Goliath: Intern
-- Tal Leshem: HOD: Mathematics | House Parent (Kohler Residence)
-- Tiffany August: English
-- Wayne Rathbone: Life Sciences | Natural Sciences | House Parent (Starck Residence)
-- Wesley Henrico: Chaplain
-- Yaldren Vickery: Director of Sport
-- Zennon Swartz: Drums
-
-=== SUPPORT & ADMINISTRATIVE STAFF ===
-- Annemarie Botes: School Shop Manageress
-- Anthony De Villiers: Round Square Director & Ancillary Services
-- Athenkosi Hlebani: Woodridge Equestrian Centre Groom
-- Bonisa Malusi: IT Technician
-- Cheryl Mc Lean: Human Resources
-- Christiaan Petersen: Woodridge Equestrian Centre Groom
-- Clinton York: Operations Manager
-- Connie Warney: School Shop Supervisor
-- Eiona Rathbone: Advancement Office | Foundation Administrator
-- Eleni Pullen: Equestrian Centre Manager & Instructor
-- Gisela Baard: Sanatorium Sister
-- Gretta Malgas: School Shop Assistant
-- Hajira Dladla: PA to College Headmaster
-- Jo-Anne Meyer: Operations & Logistics | Transport Manager
-- Josie Greener: Marketing Assistant
-- Julie du Toit: Counselling Psychologist (M Soc Sc)
-- Leah ter Bruggen: Educational Psychologist (M Ed)
-- Libbie Marais: WEC Assistant
-- Lindani Majeke: College Receptionist | Bus Co-Ordinator
-- Lizaan Stamos: Preparatory School Secretary
-- Lynne Niemann: Advancement Office | Marketing & Communications Manager
-- Melanie Darlow: Advancement Office | Admissions (Pre-primary, Prep & College)
-- Melanie Pietersen: Creditors Administrator
-- Melissa Leander: Sanatorium Sister
-- Mickey Smith: Accountant
-- Mike Miggels: IT Technician
-- Mitzie Mnyaka: Debtors Clerk
-- Natasha Reid: Advancement Office | Old Woodridgean Assocation Secretary & Treasurer
-- Paul Bailey: Head of Sports Fields
-- Penny York: Business Manager
-- Pieter Nel: IT Manager
-- Ranel Taljaard: Debtors Administrator (Accounts)
-- Roslyn Pienaar: Prep & College Librarian | Head of ECO Committee
-- Sarah Moodley: PA to Prep Headmaster
-- Siyabulela Zondani: Woodridge Equestrian Centre Groom
-- Tarryn Ramoo-Sakube: School Administrator
-- Trevor Hawkins: Accountant
-- Wilson Tsosane: Woodridge Equestrian Centre Groom
-
-=== WELLBEING & COUNSELLING (ADDITIONAL) ===
-- Pre-Primary & Prep Counselling Psychologist: Tamarin Jakins (play therapy, childhood anxiety, mood disorders, ADHD). Contact: 072 341 1094 | tamarin.jakins@woodridge.co.za | 08:00–15:00. (Not listed on the public staff page; retained from official school wellbeing information.)
-- College Counselling Psychologist: Julie du Toit (see Support & Administrative Staff).
-- College Educational Psychologist: Leah ter Bruggen (see Support & Administrative Staff).
-- Chaplain: Wesley Henrico (see College Staff).
-- Sanatorium: Sister Gisela Baard; Sister Melissa Leander (see Support & Administrative Staff).
-
-=== COLLEGE-SPECIFIC OPERATIONS (GRADES 8–12) ===
-
-OFFICIAL 2026 PARENT DOCUMENTS (PDF):
-- Book requirements: https://www.woodridge.co.za/assets/College/Woodridge-College-Book-Requirement-2026.pdf
-- Art requirements: https://www.woodridge.co.za/assets/College/Woodridge-College-Art-Requirements-2026.pdf
-- Uniform minimum requirements: https://www.woodridge.co.za/assets/College/Woodridge-College-Uniform-Minimum-Requirements-2026.pdf
-- Uniform & sports attire: https://www.woodridge.co.za/assets/College/Woodridge-College-Uniform-and-Sports-Attire-2026.pdf
-- Estimated additional expenses (indicative/guideline only — not final pricing): https://www.woodridge.co.za/assets/admissions/Woodridge-College-Estimated-Additional-Expenses-2026.pdf
-- Grade 8 & 9 book packs available from 3 November 2025 per book-requirements PDF (calculators purchased separately). Art packs available from 1 November 2025 per art-requirements PDF.
-
-1. VISUAL ART SPECIFIC REQUIREMENTS & PROCUREMENT MATRIX:
-- Grade 8 & 9 Art Packs: Complete pre-packed item inventories become available for order or pickup at the School Shop starting 1 November annually.
-- Structural Continuity: Grade 9 students are strictly required to continue utilizing their hard-cover ring-bound A4 visual journal carried over from Grade 8 rather than buying a separate block.
-- Rigid Brand Exclusions: To maintain standard professional media interactions, the art department enforces strict brand controls. Only Pentel oil pastels and Giotto Stillnovo Aquarelle (water-soluble) colored pencils are authorized for use.
-- Grade 10-12 Advanced Equipment Protocols: Senior elective students must possess an A3 plastic envelope, an A3 20-pocket flip file, an A3 ring-bound hardcover visual journal (Grade 10 mandatory, Grade 11/12 scale adjustable by personal media preference), and a dedicated 30-pocket A4 flip file for Visual Culture Studies and Practical Assessment Task (PAT) briefs.
-- Studio Secure Storage Rule: All senior art equipment must be stored inside a dedicated toolbox (minimum length 250cm) secured with a mechanical combination code padlock. Standard key padlocks are strictly prohibited due to high frequency of key losses.
-- Mandated Fine Liner Specs: Fine-line drafting work requires 1x Sakura Brush Pen, 1x Sakura Micron 003, and 2x Sakura Micron 01 (Black models only).
-- Authorized Media Brands: Fluid and pigment media must conform to Cellan, Iris, or Zellen artist-quality lines. Required palette profiles mandate 75ml tubes of Cadmium Yellow Hue, Cadmium Red Hue, Cobalt Blue, Cerulean Blue, Ultramarine, Burnt Umber, Burnt Sienna, Ivory Black, and Titanium White, alongside an A4 disposable palette pad and a 12-well mini palette. Heavy-duty craft knives must maintain a blade width of 220mm and require integrated spare blade housings.
-- Grade-Specific Studio Canvas & Charcoal Assets:
-  * Grade 10: Requires 2x student-quality stretched canvases sized exactly to A3 scale.
-  * Grade 10 & 11: Requires specialized woodless charcoal (soft, medium, and hard profiles from Prime Art or Derwent lines), combined with 2x compressed charcoal sticks (soft variant only; natural willow branch charcoal is strictly banned).
-  * Grade 12: Practical consumption assets scale dynamically based on the student's independent choice of major matriculation exhibition medium.
-
-2. ACADEMIC STATIONERY MATRIX & HARDWARE PROTOCOLS:
-- Multi-Year Exercise Notebook Requirements (By Subject Stream):
-  * English: Requires 1x 96p A4 hardcover notebook, 1x 30p flip file, and 3x exam pads (Grades 8-9); transitions to 1x 100p flip file and 3x exam pads for Grades 10-12. An official English Handbook by Lutrin and Pincus is distributed directly by the school.
-  * Afrikaans / isiXhosa: Requires 1x 96p A4 hardcover book and 1x exam pad across Grades 8-10. Grade 11 requires 1x 96p A4 hardcover for setwork, plus 1x 192p hardcover notebook to serve as a consolidated language/setwork tracking volume across both Grade 11 and Grade 12. Grade 12 carries over the 192p volume directly.
-  * Mathematics: Grades 8-9 require 2x 192p A4 hardcover books and 1x 20p flip file (Grade 9 increases to 2x 20p flip files). Grades 10-12 require 2x 288p A4 hardcover books and 1x 30p flip file.
-  * Mathematical Literacy (Grades 10-12): Requires 1x 96p A4 hardcover book, 1x 20p flip file, a 30cm clear ruler, and a standard geometry math set.
-  * Physical Sciences (Grades 10-12): Requires 2x 192p A4 hardcover notebooks and 1x 30p flip file. The file structures must be systematically carried over from Grade 10 through to Grade 12 without replacement.
-  * Life Sciences (Biology): Grades 8-9 require 1x standard ring file and 1x exam pad (Grade 9 requires 8x specialized portrait plastic envelopes procurable at the clothing shop). Grades 10-12 utilize 1x ring file with a 10-part divider set or 1x 192p A4 hardcover book combined with an active exam pad.
-  * History: Grades 8-9 require 1x 96p A4 hardcover, 1x exam pad, and 1x 50p flip file. Grades 10-12 drop the hardcover book, requiring 1x exam pad and 1x 50p flip file exclusively.
-  * Geography: Grades 8-10 require 1x 96p A4 hardcover, 1x 50p flip file, 1x exam pad, a clear ruler, a basic geometry math set, and 1x set of 12 colored pencils. Grades 11-12 scale the notebook up to 1x 192p A4 hardcover book alongside a dedicated 50p flip file reserved exclusively for topographical map storage.
-  * Business Studies (Grades 10-12): Requires 1x 96p A4 hardcover (Grades 10-11) and scales up to 1x 192p A4 hardcover book for Grade 12. Textbooks are supplied directly by the department.
-  * Accounting (Grades 10-12): No external notebooks required; custom structured practical workbooks are supplied directly by the school.
-  * Computer Applications Technology (CAT) & Information Technology (IT) Electives: Require 1x 50p flip file and 1x dedicated physical USB flash memory drive containing a minimum capacity of 16GB or 32GB.
-  * Tourism (Grades 10-12): Requires 1x 50p flip file and 1x exam pad uniformly across all senior layout levels.
-  * Music Elective (Grades 10-12): Requires 1x heavy-duty Lever Arch file and 1x 96p A4 hardcover notebook.
-  * Life Orientation (Grades 10-12): Requires 1x standard Quotation Folder.
-- Senior Mathematical Hardware Regulations: Standard scientific calculators are strictly omitted from standard pre-packed shop blocks. For entry into senior mathematical disciplines, students must independently procure either the Casio FX 82 ZA PLUS or the advanced Casio FX 991 ZA PLUS scientific computing model.
-
-3. UNIFORM STANDARDS, CODES, & PROCUREMENTS:
-- Seasonal Dress Code Alignment Boundaries:
-  * Winter Uniform Regulations: Governs all student appearance parameters from the official opening day of the 2nd Academic Term until the conclusion of the October mid-term break block.
-  * Summer Uniform Regulations: Governs student appearance parameters across the entirety of the 1st Academic Term, and reactivates immediately upon return from the October mid-term break through to December closing.
-- Girls' Dress Regulations & Sizing Bounds: Formal assemblies and high-profile events mandate the "Number 1 Uniform" consisting of the official Woodridge Blazer, a formal button-up white shirt, a school tie, dark brown stockings, and the tailored brown skirt. The skirt hemline must strictly measure no shorter than 5cm above the knee caps. Summer allowance shifts to a white open-neck blouse featuring an elasticated lower hem, worn with ankle socks or brown school hot pants. Hair accessories are restricted to white, yellow, or brown elements exclusively.
-- Boys' Dress Regulations & Sizing Bounds: Number 1 Uniform mandates the blazer, white button-up shirt, formal school tie, short camel-colored socks, and formal long chinos. Long winter pants must be sized with an explicit length extension sufficient to completely cover the camel socks when standing. Summer shifts allow chino shorts paired with a dark leather belt, worn with a short-sleeve button-up white shirt with no tie.
-- General Footwear Standards: Across all seasons, phases, and dress lines, students must wear dark brown, lace-up polishable leather dress shoes.
-- Sports Transit & Fixture Travel Codes: Teams must travel to all local and away fixtures dressed uniformly in the full official school tracksuit over their match kits unless explicitly instructed otherwise by a head coach. If a sport code leaves the campus grounds on an overnight or multi-day trip, students are required to report to the departure point dressed in the full tracksuit. Players are permitted to change out of formal school uniforms into technical sport kits during the standard break period if their competitive fixture or travel departure occurs immediately after closing bells. Supplementary or sponsored apparel additions must be presented to and approved by the Sports Department prior to purchase.
-- Institutional Uniform Sizing & Procurement Rules: All new uniform and clothing fittings are managed on a strict, advance-appointment-only basis. Parents must schedule allocations with the retail management team via email at shopinfo@woodridge.co.za.
-- Standard School Shop Operating Hours:
-  * Normal Term Layout: Open Monday to Thursday from 08:00 to 09:00 and 10:00 to 16:00; Fridays from 08:00 to 09:00 and 10:00 to 14:30. Note: The shop closes completely between 09:00 and 10:00 every single day to process backend administration.
-  * End-of-Term Windows: Operating hours adjust down to 08:00 to 09:00 and 10:00 to 13:00 on closing days.
-  * Start-of-Term Orientation Allocations: Opening schedules scale up to support arrivals: Thursday and Friday prior to opening week run 08:30 to 14:30; Monday and Tuesday of opening week run 08:30 to 16:00. Start of Term 2 and Term 3 arrival days run strictly from 12:00 to 16:00.
-- Mandatory Baseline Inventory Sizing Minimums (Boarder vs Day Scholar Register):
-  * Girls School Uniform: Blazer (1 for all), Tie (1 for all), Rain Jacket (1 for all), Skirts (3 for Boarders, 2 for Day), Slacks (3 for Boarders, 1 for Day), Winter Coat (1 for Boarders), Dark Stockings (3 for Boarders, 2 for Day), Summer Blouses (5 for Boarders, 3 for Day), White Anklets (8 for Boarders, 5 for Day), Jersey (2 for Boarders, 1 for Day), Hoodie (1 for all), Leather Belt (1 for all).
-  * Boys School Uniform: Blazer (1 for all), Tie (1 for all), Rain Jacket (1 for all), Long Chinos (4 for Boarders, 3 for Day), Summer Shorts (5 for Boarders, 3 for Day), White Shirts (6 for all), Camel Socks (8 for Boarders, 5 for Day), Jersey (2 for Boarders, 1 for Day), Hoodie (1 for all), Leather Belt (1 for all).
-  * Girls Sports Uniform Minimums: Tracksuit (2 for Boarders, 1 for Day), Inter-house Shirt (1 for all), White Golf Shirt (2 for all), Brown Shorts/Skorts (3 for Boarders, 2 for Day), Sports Ts (3 for Boarders, 2 for Day), White Long-Sleeve Warm-up T (2 for Boarders, 1 for Day), Match Shirt/Skort sets (2 for Boarders, 1 for Day), Hockey Socks (4 for Boarders, 2 for Day), CrossFit/Athletics Tights (2 for Boarders, 1 for Day), Racerback Shirts (2 for Boarders, 1 for Day), Yellow Bathing Cap (1 for all), Water Polo Parka (1 for all).
-  * Boys Sports Uniform Minimums: Tracksuit (2 for Boarders, 1 for Day), Inter-house Shirt (1 for all), White Golf Shirt (2 for all), Brown Sports Shorts (3 for Boarders, 2 for Day), White Sports Socks (5 for Boarders, 3 for Day), Sports Ts (3 for Boarders, 2 for Day), White Long-Sleeve Warm-up T (2 for Boarders, 1 for Day), Hockey/Rugby Knee-Length Socks (4 for Boarders, 3 for Day), White Rugby Shorts (3 for Boarders, 2 for Day), Brown Rugby Jersey (1 for all), Match Rugby Jersey (1 for all), Yellow Bathing Cap (1 for all), Water Polo Parka (1 for all).
-
-4. SPORT CHOICE TAXONOMY & DIVISION CODE BOUNDARIES:
-- Grade 8 Seasonal Choice Constraint Rules: Summer sports enrollment requires Grade 8 pupils to select exactly one primary First Choice Sport code, combined with mandatory participation in the Outdoor Education curriculum block. Winter requirements command enrollment in two distinct Winter Sport codes, one of which may be mapped as Outdoor Education.
-- Grade 9 to 12 Seasonal Choice Constraint Rules: High school students across senior bands must select at least one winter sport code and one summer sport code per operational season. Choices follow rigid division brackets:
-  * 1st Choice Summer Options: Cricket (Girls & Boys), Water Polo (Girls & Boys), Tennis (Open to Gr 10-12; open to Gr 8-9 strictly conditional on making a competitive school team layout), CrossFit (Restricted exclusively to Grade 10-12 Girls; entirely closed to boys and junior alignments), Equestrian Pursuits (Conditional on active enrollment in private tracking lessons and full adherence to stable codes), Athletics (Strictly closed to open enrollment; entry is by qualification and invitation only).
-  * 1st Choice Winter Options: Hockey (Girls & Boys), Netball (Strictly restricted to girls; closed to boys), Rugby (Strictly restricted to boys; closed to girls), Squash (Open to Gr 10-12; open to Gr 8-9 strictly conditional on making an official school team layout), Equestrian Pursuits (Conditional on active private lessons).
-  * 2nd Choice Summer Options: Cricket, Water Polo, Tennis, CrossFit (Restricted exclusively to Grade 10-12 Girls; closed to boys), Equestrian Pursuits, Athletics (By qualification and invitation), and Outdoor Education (Compulsory for Grade 8 only; entirely optional for Grades 9-12).
-  * 2nd Choice Winter Options: Hockey, Netball (Girls only), Rugby (Boys only), Equestrian Pursuits, Squash, and Outdoor Education (Compulsory for Grades 8 and 9; completely optional for Grades 10-12).
-
-5. EXPEDITIONARY SPORT & WILDERNESS GEAR STANDARDS:
-- Progressive Camping Allocation Framework: Outdoor Education runs an integrated series of camp blocks across school phases. Open-air tent setups govern all tracking levels; indoor cabins, dormitories, or bungalow facilities are fully omitted from standard expeditions to force self-reliance.
-- Rigid Pack Weight Limits: To guarantee physical safety, baseline orthopedic metrics dictate that a student's fully loaded hiking rucksack must never exceed 1/4 (one-quarter) or 25% of their verified total body weight. Rucksacks must maintain a internal volume footprint of 60 to 70 litres (absolute cap at 75L) and must possess heavy-duty padded supportive waist straps. Internal contents must be protected utilizing a dedicated waterproof rucksack liner or heavy-grade plastic containment bags.
-- Approved Expeditionary Shelter & Bedding Specifications:
-  * Hiking Tents: Limited to lightweight 1-person or 2-person compact double-skin configurations containing a full independent waterproof outer flysheet. Pop-up mechanism tents are strictly banned across all phases.
-  * Sleeping Bags: Limited to highly compact, 2-season or 3-season compressible stuffable models. Roll-up style sleeping bags are forbidden. The target weight profile should hover at approximately 950 grams.
-  * Sleeping Mats: Limited to high-density solid foam mats containing a minimum thickness parameter of 1cm, or ultra-lightweight technical inflatable mattresses maintaining a maximum weight cap of 850g to 950g. Standard casual yoga mats are prohibited due to insulation failures.
-- Technical Trail Cooking Protocols: Preparing food or boiling water over raw open wood fires is strictly banned across standard expeditions due to environmental impact metrics. Students are required to independently pack and operate a compact gas hiking stove fitted with an integrated self-igniting shut-off valve. Standard matching kit require a 1-litre pot, a compact bowl, cup, and durable cutlery.
-- High-Performance Cycling Asset Configurations: Mountain bikes utilized for technical trail and distance expeditions must be fitted with professional multi-gear drivetrains and quick-release wheel axles. Security requires a mechanical combination lock; standard key-based locks are banned to mitigate lost key pipeline risks. Trail lubrication must utilize wax-based compound lines exclusively; common household WD-40 or Q20 sprays are strictly prohibited due to chain degradation profiles.
-- Strict Trail Food Restrictions & Nutritional Codes:
-  * Prohibited Items list: Canned goods (unless decanted into plastic containers prior to departure day), glass bottles, perishable assets extending beyond Day 1 boundaries, and any liquid drinks are completely banned. All nutrients must reside inside the main rucksack space; exterior bags or dangling items are forbidden.
-  * Mandated Fuel Profile: Meals must favor dehydrated, freeze-dried, or vacuum-sealed variants. Carbohydrate and recovery paths require couscous, instant pasta, 2-minute noodles, instant mashed potato powder, soy mince, biltong, dry droëwors, sliced salami, and pre-wrapped energy/granola bars. Hydration relies on pure water tracking supplemented with powdered rehydration or isotonic sports drink powders (such as Game or Rehidrat lines) mixed directly in trail flasks.
-- The Grade 10 "The Way" 110L Storage Box & Mechanical Deadlines:
-  * The Black Box Mandate: On the Friday preceding the official November departure, each student is issued a standard 110-litre black plastic storage container from OEHQ. Every piece of equipment, tracking apparel, the 60-70L rucksack, and the cycling helmet must fit fully inside this box with the lid completely closed and locked with the school-issued heavy strap. No loose items are tolerated on support transport.
-  * Bicycle Check-in Boundary: Serviced, clean mountain bikes must be checked in, locked, and stored inside the school holding bays no later than the Friday preceding departure day.
-  * Medicine Control: All personal prescription medications must be kept separate from the black box and handed directly to the medical or guiding staff at 08:00 AM on departure day.
-
-6. MIND MATTERS MEDICAL & PSYCHOLOGICAL DIAGNOSTIC INDICATORS:
-- Clinical Distress Flags: School pastoral and psychological systems define explicit baseline behavior changes that mark an immediate need for clinical therapeutic support: extended low mood or irritability lasting long enough to interfere with class or social interactions; sharp shifts in normal metabolic inputs (eating significantly more or less than physiological baselines); pronounced sleeping disruption (sleeping through standard classes or struggling with insomnia); social extraction away from peers; extreme spikes or drops in standard daily energy; or a constant reliance on tech, media, or chemical distractions to mask emotional processing.
-- The Comprehensive Regional Psychological Referral Grid:
-  * Internal Triage Directives: Complex adolescent counseling and student support loops track through Chantel Minnie via chantel.minnie@woodridge.co.za.
-  * Regional Child & Adolescent Psychiatry (Gqeberha): Specialized medical assessment and pharmaceutical balancing paths route to Dr Annelise Groenewoud (reception.drgroenewoud@gmail.com) or Dr Nadine Smith via reception.ns@baycare.co.za.
-  * National Crisis Infrastructure: High-alert crisis tracking utilizes the South African Depression and Anxiety Group (SADAG) emergency lines via 0800 567 567 or sadag.org.
-  * External Vetted Specialists & Facilities: Clinical speech and play-based therapy routes to the Child Wellness Centre under Tamarin Jakins (admin@tamarinjakins.co.za). Specialized pediatric dietary engineering tracks through Mary-Anne Victor (maryannevictor@gmail.com). Addictive behavior, substance use, and deep psychological trauma map directly to the RISE Recovery Centre for Adolescents in Jeffreys Bay (risecare.co.za) or the PsychMatters Centre (psychmatters.co.za / 011 450 3576). Extreme social safeguarding cases utilize Heather Rauch (082 657 0536) or the national ChildLine portal (0800 055 555).
-  * Authorized Mobile Therapeutic Software: Students are encouraged to deploy CBT-based, evidence-backed self-management applications downloadable via mobile platforms, limited to Youper CBT, WorryTree, and MyPossibleSelf.
-
-=== STUDENT CONDUCT EXPECTATIONS ===
-Official Code of Conduct & Disciplinary Procedure (effective 2024/01/01, doc CC 001/00): https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-As a South African school grounded in Christian values, Woodridge embodies the belief that it is "More than a school, an experience".
-There is an expected standard of conduct for our school, and pupils should familiarise themselves with the School's Code of Conduct and other related policies, including but not limited to Dress and Appearance, CasualWear and Hair policies. The Code applies to behaviour outside normal school hours where conduct impacts the teacher/pupil relationship or reflects badly on the school. Discipline is restorative, rooted in love rather than fear.
-In addition to complying with obligations set out in all school policies and rules, every pupil of Woodridge College and Preparatory School undertakes to:
-- Comply promptly and respectfully with all reasonable instructions from staff.
-- Act responsibly at all times, ensuring that their behaviour does not endanger the safety, welfare, or rights of others.
-- Respect and care for school property as well as the property of others.
-- Show respect for themselves, their belongings, and their personal integrity.
-- Maintain positive relationships with others, demonstrating courtesy, empathy, and respect for the dignity, beliefs, and opinions of others.
-- Be punctual and prepared for all school-related activities.
-- Approach learning with a positive attitude and apply themselves diligently to their studies.
-- Conduct themselves honestly and with integrity in all areas of school life.
-- Accept responsibility for their actions and any resulting disciplinary process with maturity and dignity.
-
-The Code of Conduct outlines the core values and principles by which students are expected to conduct themselves, and it provides the framework through which restorative discipline may be effectively implemented.
-The type of disciplinary process to be followed will depend on the nature and seriousness of the conduct, whether it constitutes an Infringement, Misconduct or Serious/Gross Misconduct.
-
-DISCIPLINARY LEVELS:
-- Level 1: Counselling/Caution by a staff member, which may include a warning.
-- Level 2: Three (3) Demerits which result in a Break Detention.
-- Level 3: Five (5) Demerits, which result in an Afternoon Detention and communication to the parent from the Grade Head.
-- Level 4: Ten (10) Demerits, which result in an Evening Detention and communication to the parent from the Deputy Head or Head of Boarding.
-- Level 5: Formal Disciplinary Process, which may result in Formal Sanctions, including but not limited to suspension or expulsion. Serious infringements that do not lead to immediate expulsion will carry a final written warning for similar or all serious infringements. The accumulation of demerits (40 or more in an academic year) for smaller infringements can also lead to a Formal Disciplinary Process.
-
-=== CODE OF CONDUCT — PARENT & PREP ESSENTIALS ===
-The Code of Conduct and Disciplinary Procedure (doc CC 001/00, effective 2024/01/01) applies to Woodridge College AND Preparatory School. College demerit levels above apply to College pupils (Annexure B); Prep uses its own tiered sanctions in Annexure A. Full procedural detail, offence tables, and forms are in the official PDF — do not rely on this summary alone.
-
-PARENT OBLIGATIONS (§1.4 — key points):
-- Ensure your child understands and complies with the Code of Conduct.
-- Support teachers and the school in educating your child; participate in the learning process (reading support at home, checking results, open communication).
-- Treat all staff with respect at all times.
-- Encourage full participation in school and extramural activities; ensure attendance at compulsory functions.
-- Work with the school on behaviour that negatively impacts the learning environment; support disciplinary structures and procedures.
-- Conduct yourself courteously at sports fixtures — no disparaging remarks about officials, no coaching from the sidelines; applaud good play on both sides.
-- Supervise your child's use of technology (cell phones, internet); keep the school informed of health, family, welfare, or trauma matters affecting your child.
-- Maintain a courteous, constructive relationship with staff; attend meetings when your child's interests require it.
-- Note: The Head may require parents to remove or suspend a pupil if parental behaviour is, in the Head's reasonable opinion, so unreasonable as to affect the pupil's progress, another child's wellbeing, staff wellbeing, or the school's reputation.
-
-DISCIPLINARY PROCEDURE — BASICS (College & Prep):
-- Flow: complaint or incident report → informal inquiry (pupil may state their case; witnesses interviewed; Incident Interview Form — Annexure C) → if serious, formal disciplinary hearing → possible appeal.
-- Notice of Complaint is not disciplinary action itself; it triggers investigation.
-- Minor confirmed infringements: counselling, warning, or demerit. Serious or repeated misconduct: formal hearing.
-- Hearing notice: parents notified at least 48 hours (two working days) before the scheduled hearing where possible.
-- Pupil may be suspended pending hearing (typically up to 5 school days); suspension pending hearing is a practical arrangement, not punishment.
-- Parents and pupil expected to attend; hearing may proceed in their absence. Parents may appoint an alternative representative (friend, family, chaplain, etc.) — legal representation is NOT permitted.
-- Chairperson decides guilt and sanction on balance of probabilities; outcome communicated in writing (preferably within 5 days).
-- Appeal: request within 48 hours of written outcome; school appeal process is the final internal step.
-- Discipline is progressive where feasible, but a serious first offence may justify immediate formal action including expulsion (after hearing).
-- Warnings and demerits are recorded on the pupil's file and communicated to parents.
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-PREP PHONE RULES (Annexure A — zero tolerance):
-- Woodridge Prep is a PHONE FREE school — no exceptions tolerated.
-- Mobile phones and other electronic devices may not be used during school hours or while travelling on school buses (policy aims to reduce distractions and encourage face-to-face communication).
-- Consequence of non-compliance (zero-tolerance escalation):
-  * 1st offence: Phone confiscated immediately. Parent/caretaker phoned and must fetch the phone from the Deputy Headmaster. Phone is NOT returned to the pupil.
-  * 2nd offence: Parent phoned; phone confiscated for not less than one calendar month. Written warning issued. Phone returned to parent only after the period has elapsed.
-  * 3rd offence: Pupil may face suspension (period determined by Deputy Head), then a disciplinary hearing for consistently failing to comply with cell phone regulations.
-- Earphones are treated the same as cell phones; parent/caretaker may fetch them from the office.
-- If a device must be brought to school: all devices (including iPads for Kumon) must be handed in at Prep Reception for safe storage; devices may not be used at school or on the bus; if a device goes missing from a bag, the school is not liable when correct procedure was not followed.
-- Contact during the day: parents call Prep Reception (041 492 0006); the school will phone parents immediately if a pupil has a crisis.
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-PREP OUT-OF-BOUNDS (Annexure A):
-- Pupils must remain within Prep boundaries during school hours.
-- Always out of bounds unless with specific adult permission or supervision: trails, building sites, outdoor playground, swimming pool, Nature Reserve, Coffee Shop, College Tuck Shop, car parks (except pavements and waiting areas).
-- Rooms used only with permission or teacher supervision: Robotics Lab, Music and Art Rooms, ICT Room, Library, and any other classroom.
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-PREP OFFENCE SEVERITY TIERS (Annexure A — summary, not full tables):
-- Type 1 — Very Serious Misconduct (zero tolerance; may lead to immediate expulsion): e.g. violent/threatening behaviour, fighting/assault, bullying/initiation, weapons/fireworks/explosives, gang-related activity, harassment (sexual/racial/cultural/religious), bomb threat/arson, alcohol/drugs (possession, use, distribution), theft, serious dishonesty/cheating/exam tampering, sexual misconduct/indecent behaviour, sabotage/willful property damage, conduct bringing the school into serious disrepute. Typical escalation: suspension and hearing → suspension or expulsion.
-- Type 2 — Serious Infringements: e.g. obscene/dangerous horseplay, behaviour bringing school into disrepute, smoking/tobacco, forgery/lying, vandalism, hostile/disruptive conduct. Typical escalation: counselling/final warning/parental contact → suspension and hearing → suspension or expulsion on repeat.
-- Type 3 — Less Serious Infringements: e.g. defiance/disrespect, persistent rule violations, disruptive/noisy behaviour, swearing, tardiness/littering, dress/hair breaches, misuse of devices, truancy/late-coming. Typical escalation: counselling/reprimand/warning/demerit/detention → final warning/parental contact → suspension and hearing on repeat.
-- The Head may suspend or expel for lesser offences where prior misbehaviour or circumstances justify it. Offences may occur in person or via technology/social media.
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-COLLEGE KEY OFFENCE TRIGGERS (Annexure B — summary, not full tables):
-- Demerit thresholds (College): 3 DM = break detention; 5 DM = afternoon detention; 10 DM = evening detention; 40+ DM in a year → disciplinary inquiry (possible suspension/expulsion). Clean slate after served detention; clean slate each term if no unserved detention.
-- Expulsion-level (DCD) examples: fighting/threatened assault (incl. cyber); weapons on premises (possession DH 10 DM, DCD expulsion); vaping (min 10 DM), alcohol (20 DM), drugs (30 DM); positive drug test → parental contact/suspension; cheating/plagiarism/exam advantage material (escalates to DCD expulsion); theft/bribery/fraud; racial/sexist harassment, sexual misconduct, cyber bullying (DCD expulsion); entering opposite-sex boarding residence (DCD expulsion).
-- Other serious triggers: defiance (5 DM+), disrespect (5–10 DM), public disrepute (up to suspension), out-of-bounds, missed match (10 DM), vandalism (up to 30 DM/suspension), leaving premises without permission (20 DM), persistent late-coming (suspension).
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-SEARCH & DRUG TESTING (§5.4):
-Under the South African Schools Act and Education Laws Amendment Act, the Head or delegate may search pupils (private area, same-sex searcher for body searches) or administer random non-invasive drug tests where there is reasonable suspicion — pupils may not be unfairly targeted. Tests are conducted by the San Sister in a private area with a same-gender adult witness; parents informed of test and result as soon as possible. A pupil may request a second external test (e.g. Ampath/Pathcare) at the parent's cost. Positive results or possession of illegal drugs may lead to disciplinary proceedings; test results may be used as evidence at a hearing.
-Full official document: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-=== RIGHTS AND RESPONSIBILITIES OF PUPILS ===
-The rights and responsibilities of Pupils should be read in conjunction with the general Code of Conduct expected of Pupils.
-
-RIGHT 1 - Non-Discrimination:
-- Right: I have the right to non-discrimination, inclusion, and equality while I move around Woodridge without being humiliated, pushed, threatened, or harmed in any way, either psychologically, verbally, or physically.
-- Responsibility: I am responsible for treating everyone with equal respect and not unfairly discriminating or excluding anyone, and I do not humiliate, hit, push, or in any way harm, psychologically, verbally, or physically, other people at Woodridge.
-
-RIGHT 2 - Courteous Treatment:
-- Right: I have the right to be treated in a courteous manner.
-- Responsibility: It is my responsibility to treat others courteously.
-
-RIGHT 3 - Privacy and Fairness:
-- Right: I have the right to privacy and to be treated with respect and fairness, irrespective of my race, religion, creed, intelligence, gender, physical prowess, language, shape, or size.
-- Responsibility: I am responsible to see that I treat all people with respect and fairness even though they may differ in some way from me.
-
-RIGHT 4 - Safe School Environment:
-- Right: I have the right to a safe school environment, and I also expect my property to be safe within Woodridge.
-- Responsibility: I am responsible to see that I do not act in a manner that would make the school environment unsafe for others and treat other people's property with respect. I shall not damage, remove, use without permission or steal the property of others. I must look after my own property responsibly.
-
-RIGHT 5 - Pleasant Learning Surroundings:
-- Right: I have the right to learn in pleasant, well-kept surroundings that are free from noise and litter pollution.
-- Responsibility: I am responsible for seeing that I treat my surroundings with respect, and that I do not contribute to any kind of pollution within Woodridge.
-
-RIGHT 6 - Freedom from Interference:
-- Right: I have the right to attend to my schoolwork without the interference of any kind from other pupils.
-- Responsibility: It is my responsibility to see that I do not interfere with or distract other pupils from their work.
-
-RIGHT 7 - Competent Teaching:
-- Right: I have the right to be taught by teachers who are fair, competent, and sympathetic to my needs.
-- Responsibility: It is my responsibility to co-operate and comply with the instructions of the staff.
-
-RIGHT 8 - Appropriate Treatment:
-- Right: I have the right to be treated in an appropriate way by all members of the Woodridge community at all times.
-- Responsibility: It is my responsibility to act appropriately at all times. I will treat others as I would like to be treated myself.
-
-RIGHT 9 - Raise Concerns:
-- Right: Should I feel unhappy or concerned about some person at, or aspect of, Woodridge, I have the right to approach someone in authority about my concerns and to expect some action to be taken, if deemed necessary by Woodridge.
-- Responsibility: It is my responsibility to approach someone in authority should I have concerns about someone in, or some aspect of Woodridge, rather than to take my own, independent action.
-
-RIGHT 10 - Uniform:
-- Right: I have the right to wear Woodridge uniform and sports clothes.
-- Responsibility: It is my responsibility to wear the Woodridge uniform with pride, in good repair, and in the correct manner at all times.
-
-RIGHT 11 - Facilities:
-- Right: I have the right to use Woodridge's facilities during term time.
-- Responsibility: I have the responsibility to look after and respect all the facilities that Woodridge offers me.
-
-RIGHT 12 - Protection from Maltreatment (school safeguarding alignment — not listed in the official Code of Conduct PDF, which ends at Right 11):
-- Right: I have the right to be protected from maltreatment, neglect, abuse and degradation.
-- Responsibility: I have the responsibility to act in support of this right in relation to other students and to report any maltreatment, neglect, abuse or degradation of themselves or any other person.
-- For safeguarding concerns, contact school leadership or the counselling team; national crisis lines include SADAG (0800 567 567) and ChildLine (0800 055 555). Full official Code of Conduct: https://www.woodridge.co.za/assets/Policies/Woodridge%20College_Prep_Code%20of%20Conduct_26-07-2024.pdf
-
-=== OUT OF BOUNDS AREAS ===
-
-BOARDING HOUSES:
-- Day scholars are not allowed in the boarding houses unless they have signed in for a night.
-- Boarders are only allowed in a different boarding house with specific permission from the teacher on duty.
-- Pupils MAY NOT enter a boarding house during the school academic day.
-
-STAFF HOUSES:
-- Staff homes and gardens are always out of bounds for all pupils unless invited or permitted by the staff member occupying the house.
-- Staff Children may not return home during the school academic day. In extreme cases or emergencies, permission must be obtained from a staff member in authority.
-
-OTHER OUT-OF-BOUNDS AREAS:
-- Academic classrooms or corridors after the school academic day may only be entered for a specific lesson or clinic after school.
-- Boarders must comply with the out-of-bounds regulations stipulated in the Boarding Directory.
-- OE course (only allowed with staff supervision).
-- The Preparatory school area can only be visited with special permission.
-- Sanatorium unless with permission or during designated times.
-- Squash courts unless you are playing or supporting a match.
-- Swimming pool (unless during designated times).
-- Trails:
-  - May only be used with permission from OEHQ, and pupils should not run/walk alone.
-  - Boarders must sign out from the boarding house if they use the trails, and also need permission from OEHQ to use the trails.
-  - No pupil is allowed on the trails after 17h30.
-  - School rocks and the valley may only be accessed if accompanied by staff.
-- Workshop.
-- Music & Art Rooms may only be used by pupils involved in those subjects.
-- Squash courts: only if playing squash or supporting an official match.
-- Swimming pool: only with staff supervision or as part of a recognised training squad.
+Figures in South African Rand. Confirm grade before quoting.
+Boarding is all-inclusive (includes tuition). Do NOT add day tuition on top.
+Boarding from Grade 5 only (not Grades 1–4).
+
+DAY SCHOLAR TUITION (2026):
+- Grade R: Annual R102,600 | Termly R35,600 | Monthly R10,200
+- Grade 1: Annual R116,400 | Termly R40,400 | Monthly R11,570
+- Grade 2: Annual R121,800 | Termly R42,280 | Monthly R12,110
+- Grade 3: Annual R128,100 | Termly R44,460 | Monthly R12,730
+- Grade 4: Annual R142,500 | Termly R49,460 | Monthly R14,170
+- Grade 5: Annual R149,100 | Termly R51,750 | Monthly R14,820
+- Grade 6: Annual R155,700 | Termly R54,040 | Monthly R15,480
+- Grade 7: Annual R162,300 | Termly R56,330 | Monthly R16,140
+- Grade 8: Annual R176,400 | Termly R61,240 | Monthly R17,540
+- Grade 9: Annual R182,100 | Termly R63,220 | Monthly R18,110
+- Grade 10: Annual R188,700 | Termly R65,510 | Monthly R18,770
+- Grade 11: Annual R195,000 | Termly R67,700 | Monthly R19,390
+- Grade 12: Annual R201,300 | Termly R69,890 | Monthly R20,020
+
+BOARDING (all-inclusive, includes tuition, 2026):
+- Grade 5: Annual R262,800 | Termly R91,250 | Monthly R26,130
+- Grade 6: Annual R269,400 | Termly R93,540 | Monthly R26,790
+- Grade 7: Annual R276,000 | Termly R95,830 | Monthly R27,450
+- Grade 8: Annual R285,600 | Termly R99,170 | Monthly R28,400
+- Grade 9: Annual R291,300 | Termly R101,150 | Monthly R28,970
+- Grade 10: Annual R297,900 | Termly R103,440 | Monthly R29,630
+- Grade 11: Annual R304,200 | Termly R105,630 | Monthly R30,250
+- Grade 12: Annual R310,500 | Termly R107,820 | Monthly R30,880
+
+SEPARATE ADD-ONS:
+- School bus: R19,200–R31,200 per year by zone
+- Music lessons: R5,100 per term (30 min weekly)
+- Equestrian: on request
+- Aftercare (Prep): R10,200 per year
+- Grade 10 expedition “Horizon Trek”: billed separately when confirmed
+
+Sibling rebates: 10% second child, 15% third+ (tuition portion only).
+Early-payment discounts only if paid by published due date.
+Enrolment fee on acceptance = one term’s fees.
+Never speculate on 2027+ fees.
+
+=== BOARDING ===
+Boarding from Grade 5. House parents live on site. Houses close over half-terms
+and long holidays unless a special stay is arranged.
+
+Prep boarding (Grades 5–7): Beacon House and Lagoon House.
+College boarding (Grades 8–12):
+- Boys: Cedar House and Oak House
+- Girls: Willow House and Fynbos House
+College boarding capacity about 180.
+
+Travel bookings: Priya Naidoo | travel@northshore.demo
+
+=== TERM DATES 2026 (DEMO) ===
+Term 1: 15 January – 25 March 2026 (half-term 25 Feb – 1 Mar)
+Term 2: 15 April – 26 June 2026 (half-term 27–31 May)
+Term 3: 21 July – 25 September 2026 (half-term 26–30 Aug)
+Term 4: 13 October – 9 December 2026
+
+=== ACADEMICS ===
+IEB NSC at College. Prep focuses on literacy, numeracy, and enquiry.
+College subjects (Grades 10–12) include Mathematics or Maths Literacy, Physical
+Sciences, Life Sciences, Accounting, Business Studies, Geography, History,
+Visual Arts, Dramatic Arts, IT, English HL, Afrikaans FAL or isiXhosa FAL.
+Learning Support via Prep or College reception.
+
+=== SPORT, ARTS & OUTDOOR EDUCATION ===
+Compulsory seasonal sport. Codes: rugby, hockey, cricket, netball, water polo,
+swimming, athletics, tennis, basketball.
+Arts: choir, orchestra, drama, visual arts.
+Outdoor: progressive camps; Grade 10 Horizon Trek (18 days).
+
+Weekend fixtures: use LIVE WEEKEND FIXTURES when provided.
+Season PDF: https://demo.northshore.school/sport/fixtures-2026.pdf
+Sport: sport@northshore.demo | 021 555 2416
+
+=== DINING HALL ===
+Breakfast, lunch, supper for boarders; day scholars may book lunch.
+Heart Smart and Vegetarian/Vegan options when listed.
+Kitchen is not Halaal certified or kosher.
+Meal times: Breakfast 07:15 | Lunch 13:10 | Supper 18:15
+Menu page: https://demo.northshore.school/dining-hall-menu
+
+=== TRANSPORT ===
+Day bus routes: Stellenbosch, Somerset West, Strand, Gordon’s Bay.
+Changes: transport@northshore.demo
+
+=== SAFEGUARDING ===
+https://demo.northshore.school/safeguarding or College reception 021 555 2401.
+Immediate danger: SAPS 10111.
+
+=== PARENT FEEDBACK ===
+Prep & Pre-Primary: prep.headpa@northshore.demo
+College: college.headpa@northshore.demo
+
+=== DEMO NOTICE (ONLY IF ASKED IF THIS SCHOOL IS REAL) ===
+Say briefly: this is a working demoBot product demo with sample independent-school
+data. The same setup can run on a real school’s published information.
