@@ -10,13 +10,13 @@ export default function ChatWindow({ messages, loading }) {
 
   return (
     <div
-      className="demobot-chat-scroll"
+      className="woodridge-chat-scroll"
       style={{
         padding: '16px 12px',
         display: 'flex',
         flexDirection: 'column',
         gap: '12px',
-        background: '#f8fafc',
+        background: '#faf8f5',
       }}
     >
       {messages.map((msg, i) => (
@@ -27,8 +27,8 @@ export default function ChatWindow({ messages, loading }) {
           <div style={{
             padding: '12px 16px',
             borderRadius: '18px 18px 18px 4px',
-            background: '#ecfdf5',
-            color: '#0f766e',
+            background: '#f0ebe4',
+            color: '#b8860b',
             fontSize: '14px',
             fontFamily: 'sans-serif',
             fontStyle: 'italic',

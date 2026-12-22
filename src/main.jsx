@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.jsx'
 
 if (typeof window !== 'undefined' && window.self !== window.top) {
-  document.documentElement.classList.add('demobot-embed-view')
+  document.documentElement.classList.add('woodridge-embed-view')
 }
 
 createRoot(document.getElementById('root')).render(

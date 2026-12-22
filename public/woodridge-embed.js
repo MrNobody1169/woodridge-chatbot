@@ -1,11 +1,12 @@
 /**
- * demoBot — embed loader
- * <script src="https://demobot.vercel.app/demobot-embed.js" async></script>
+ * Woodridge Assistant — embed loader
+ * Add to woodridge.co.za before </body>:
+ * <script src="https://woodridge-chat.vercel.app/woodridge-embed.js" async></script>
  *
  * Optional: data-position="left" | "right" (default: right)
  */
 (function (win, doc) {
-  var CHAT_URL = '/';
+  var CHAT_URL = 'https://woodridge-chat.vercel.app/';
   var POSITION = 'right';
 
   try {
@@ -13,7 +14,7 @@
     if (!script || !script.src) {
       var scripts = doc.getElementsByTagName('script');
       for (var i = scripts.length - 1; i >= 0; i--) {
-        if (scripts[i].src && /demobot-embed\.js(?:\?|$)/.test(scripts[i].src)) {
+        if (scripts[i].src && /woodridge-embed\.js(?:\?|$)/.test(scripts[i].src)) {
           script = scripts[i];
           break;
         }
@@ -21,7 +22,9 @@
     }
     if (script && script.src) {
       var origin = new URL(script.src).origin;
-      CHAT_URL = origin + '/';
+      if (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) {
+        CHAT_URL = origin + '/';
+      }
       if (script.getAttribute('data-position') === 'left') {
         POSITION = 'left';
       }
@@ -33,10 +36,11 @@
     chatOrigin = new URL(CHAT_URL).origin;
   } catch (_) {}
 
-  var IFRAME_ID = 'demobot-chat-embed';
-  var VIEWPORT_MESSAGE_TYPE = 'demobot-viewport';
-  var WIDGET_MESSAGE_TYPE = 'demobot-widget-state';
+  var IFRAME_ID = 'woodridge-chat-embed';
+  var VIEWPORT_MESSAGE_TYPE = 'woodridge-viewport';
+  var WIDGET_MESSAGE_TYPE = 'woodridge-widget-state';
 
+  /** Launcher footprint when chat is closed — must stay small so the iframe does not block site menus. */
   var CLOSED_SIZE = 80;
   var OPEN_WIDTH = 400;
   var OPEN_HEIGHT = 680;
@@ -45,7 +49,7 @@
 
   var iframe = doc.createElement('iframe');
   iframe.id = IFRAME_ID;
-  iframe.title = 'demoBot';
+  iframe.title = 'Woodridge Assistant';
   iframe.src = CHAT_URL;
   iframe.setAttribute('allow', 'clipboard-write');
   iframe.setAttribute('frameborder', '0');
